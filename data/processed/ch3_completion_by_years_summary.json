@@ -1,0 +1,30 @@
+{
+  "share_completed_mw_by_years_from_list":{
+    "<=1":38.4,
+    "1-2":23.2,
+    "2-3":12.7,
+    "3-4":11.8,
+    "4-5":6.3,
+    "5-6":3.2,
+    ">6":4.4
+  },
+  "median_years_list_to_cod_unit":0.92,
+  "mean_years_list_to_cod_mw_weighted":2.12,
+  "p90_years_list_to_cod_unit":3.84,
+  "median_planned_lead_years_at_list":0.91,
+  "p75_planned_lead_years_at_list":1.91,
+  "lists_2016_2020_pct_completed":62.5,
+  "lists_2016_2020_pct_cancelled_or_dropped":34.4,
+  "lists_2016_2020_pct_still_planned":3.1,
+  "lists_2016_2020_cum_share_completed_mw_within_k_years":{
+    "1":39.2,
+    "2":63.2,
+    "3":75.7,
+    "4":81.9,
+    "5":86.9,
+    "6":92.3
+  },
+  "lists_2016_2020_median_years_list_to_cod_unit":0.92,
+  "lists_2016_2020_mean_years_list_to_cod_mw_weighted":2.23,
+  "lists_2016_2020_p90_years_list_to_cod_unit":4.33
+}

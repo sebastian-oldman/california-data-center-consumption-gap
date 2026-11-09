@@ -1,0 +1,15 @@
+plant_id,plant_name,gen_id,technology,resource,mw,operating_year,eia_planned_retirement_year,otc_compliance_date,otc_milestone,schedule_year
+315,AES Alamitos LLC,3,Natural Gas Steam Turbine,Natural gas,310.0,1961,2026,2026-12-31,37,2026
+315,AES Alamitos LLC,4,Natural Gas Steam Turbine,Natural gas,310.0,1962,2026,2026-12-31,37,2026
+315,AES Alamitos LLC,5,Natural Gas Steam Turbine,Natural gas,495.0,1964,2026,2026-12-31,37,2026
+335,AES Huntington Beach LLC,2,Natural Gas Steam Turbine,Natural gas,218.0,1958,2026,2026-12-31,37,2026
+350,Ormond Beach,1,Natural Gas Steam Turbine,Natural gas,806.0,1971,2027,2026-12-31,37,2026
+350,Ormond Beach,2,Natural Gas Steam Turbine,Natural gas,806.0,1973,2027,2026-12-31,37,2026
+400,Haynes,1,Natural Gas Steam Turbine,Natural gas,230.0,1962,,2029-12-31,38,2029
+400,Haynes,2,Natural Gas Steam Turbine,Natural gas,230.0,1963,,2029-12-31,38,2029
+400,Haynes,8,Natural Gas Fired Combined Cycle,Natural gas,264.3,2005,,2029-12-31,38,2029
+399,Harbor,5,Natural Gas Fired Combined Cycle,Natural gas,75.0,1995,,2029-12-31,39,2029
+404,Scattergood,1,Natural Gas Steam Turbine,Natural gas,163.2,1958,2029,2029-12-31,41,2029
+404,Scattergood,2,Natural Gas Steam Turbine,Natural gas,163.2,1959,2029,2029-12-31,41,2029
+6099,Diablo Canyon,1,Nuclear,Nuclear,1159.0,1985,,2030-10-31,42,2030
+6099,Diablo Canyon,2,Nuclear,Nuclear,1164.0,1986,,2030-10-31,42,2030

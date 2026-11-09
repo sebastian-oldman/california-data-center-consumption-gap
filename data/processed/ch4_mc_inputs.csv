@@ -1,0 +1,14 @@
+input,distribution,low,mode,high,basis
+p_agreement,triangular,0.5,0.7,1.0,CEC 70% (Planning) to 100% (Local Reliability); lower bound above the ERCOT chain value for studies-approved projects (0.37)
+p_application,triangular,0.1,0.33,0.5,CEC 33% to 50%; lower bound above the ERCOT chain value for projects under review (0.06)
+p_inquiry,triangular,0.0,0.03,0.1,CEC 0% to 10% (0.02 effective in the Planning forecast with SVP exempt); mode above the ERCOT chain value for projects without studies (0.02)
+utilization,triangular,0.46,0.67,0.7,"ERCOT monthly observed peak over approved (4,316 of 9,456 MW, Aug 2026) to PJM's 70%; mode CEC 67%"
+ramp_2030,triangular,0.3,0.55,1.0,share of realized capacity on line by end-2030: the CEC's own ramp profile reaches 36% (Planning) and 60% (Local Reliability) of full demand by 2030; PJM's 36-month ramp gives 1.0
+load_factor,triangular,0.8,0.88,0.95,chapter 1 assumption range; CEC observed 85-90% (memo p. 11)
+gen_realization,per-unit Bernoulli,,,,"each planned unit completes with its chapter 3 logit probability p_2030 (229 units, 20.1 GW)"
+hydro_cf,triangular,0.15694696806853625,0.3415726480555871,0.48340364776114225,"hydro capacity factor 2010-2025 range 0.16-0.48, mode 2023-2025 mean"
+vre_scale,triangular,0.9,1.0,1.1,solar and wind capacity factors within 10% of their 2023-2025 means
+imports_twh,triangular,62.157,62.157,99.21,"CEC statewide net imports: 2019-2024 minimum 62, 2024 value 62, 2012-2024 maximum 99 TWh"
+iepr_case,categorical,0.0,1.0,2.0,"low = Planning, mid = Baseline, high = Local Reliability, equal weights"
+diablo_continues,Bernoulli(0.5),0.0,,1.0,"Diablo Canyon operating in 2030 or retired as in chapter 3 case C: the NRC renewed both licences on April 2 2026, but SB 846 authorises operation only through 2030 and any extension needs legislative action (gov_ca_diablo_license_2026_04_02, nrc_diablo_canyon_rod_2026)"
+prm,uniform,0.15,0.16,0.17,planning reserve margin applied to the peak: CPUC resource adequacy range 15-17%

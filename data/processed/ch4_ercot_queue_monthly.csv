@@ -1,0 +1,17 @@
+month,standalone_mw,colocated_mw,source,note,total_mw
+2025-01,72920,10710,ercot_board_2025_12_system_planning,"slide 3 chart, snapshots through Nov 18 2025",83630
+2025-02,85826,13221,ercot_board_2025_12_system_planning,,99047
+2025-03,96502,14703,ercot_board_2025_12_system_planning,,111205
+2025-04,121927,14698,ercot_board_2025_12_system_planning,,136625
+2025-05,144571,25044,ercot_board_2025_12_system_planning,,169615
+2025-06,147784,25043,ercot_board_2025_12_system_planning,,172827
+2025-07,155964,26443,ercot_board_2025_12_system_planning,,182407
+2025-08,163851,25477,ercot_board_2025_12_system_planning,,189328
+2025-09,168009,27413,ercot_board_2025_12_system_planning,,195422
+2025-10,180187,31907,ercot_board_2025_12_system_planning,,212094
+2025-11,193863,31953,ercot_board_2025_12_system_planning,as of Nov 18 2025,225816
+2025-11,198649,32150,ercot_tac_2026_03_large_load_status,slide 2 chart 'Large Load Queue - Past 12 Months'; later snapshot of November,230799
+2025-12,202475,34714,ercot_tac_2026_03_large_load_status,,237189
+2026-01,204448,28677,ercot_tac_2026_03_large_load_status,,233125
+2026-02,213105,28643,ercot_tac_2026_03_large_load_status,,241748
+2026-03,210114,28515,ercot_tac_2026_03_large_load_status,before the 137 new submissions (~140 GW) of March 2026,238629

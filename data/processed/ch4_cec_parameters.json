@@ -1,0 +1,19 @@
+{
+ "confidence": {
+  "Inquiry|mid": 0.0,
+  "Inquiry|high": 0.1,
+  "Application|mid": 0.33,
+  "Application|high": 0.5,
+  "Agreement|mid": 0.7,
+  "Agreement|high": 1.0
+ },
+ "utilization": 0.67,
+ "ramp_years": 7,
+ "group1_start_year": 2026,
+ "group23_start_year": 2028,
+ "load_factor_range": [
+  0.85,
+  0.9
+ ],
+ "basis": "cec_dc_methodology_memo_2026 Table 2 (p. 8-9): 67% utilization; confidence 70/33/0 (Planning) and 100/50/10 (Local Reliability); linear ramp over 7 years; Group 2 start dates without a signed agreement moved to 2028; hourly load factors 85-90% of annual maximum (p. 11)"
+}

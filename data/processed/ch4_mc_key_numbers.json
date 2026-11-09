@@ -1,0 +1,15 @@
+{
+ "base_supply": {
+  "capacity_mw": 107511.60000000002,
+  "in_state_energy_twh": 216.0536757298087,
+  "imports_twh": 62.157,
+  "elcc_mw": 68307.4742
+ },
+ "in_state_2025_actual_twh": 205.105814289,
+ "gas_capacity_2030_mw": 36256.2,
+ "gas_cf_2023_2025": 0.2439545640295861,
+ "gas_cf_to_close_p50_energy_gap": 0.400305437845379,
+ "gas_cf_to_close_p95_energy_gap": 0.48981969520583624,
+ "draws": 10000,
+ "seed": 20260922
+}

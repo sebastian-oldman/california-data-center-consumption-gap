@@ -1,0 +1,86 @@
+{
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "ciso_hours": 61368,
+ "ciso_valid_demand_hours": {
+  "2019": 8435,
+  "2020": 8783,
+  "2021": 8760,
+  "2022": 8760,
+  "2023": 8759,
+  "2024": 8757,
+  "2025": 8743
+ },
+ "lmp_hours": 28320,
+ "co2_valid_hours": {
+  "2019": 8759,
+  "2020": 8782,
+  "2021": 8759,
+  "2022": 8759,
+  "2023": 8759,
+  "2024": 8765,
+  "2025": 8759
+ },
+ "retail_sales_2024_TWh": 245.717145,
+ "retail_sales_2023_TWh": 239.480452,
+ "kollar_grady_california_points": 321,
+ "workshop_format": {
+  "period_2026": "2026-01-01 to 2026-09-20",
+  "hours_2026": 6311,
+  "flagged_hours_2026": 10,
+  "price_period": "2025-01-01 to 2026-09-22",
+  "emissions_period": "2026-01-01 to 2026-09-20",
+  "interchange_check": {
+   "hours_compared": 14949,
+   "mean_abs_diff_MW": 1.2962258164710392,
+   "correlation": 0.9999750673594752
+  },
+  "installed_ciso_mw": {
+   "solar": 25809.5,
+   "wind": 9994.0
+  }
+ },
+ "outputs": [
+  "ch1_battery_summary.csv",
+  "ch1_bottom_up_inputs.json",
+  "ch1_ca_retail_sales_eia861.csv",
+  "ch1_carbon_intensity_annual.csv",
+  "ch1_carbon_intensity_diurnal.csv",
+  "ch1_carbon_intensity_duration.csv",
+  "ch1_carbon_intensity_hourly_2026.csv",
+  "ch1_ciso_annual_summary.csv",
+  "ch1_dc_load_estimates.csv",
+  "ch1_egrid_camx_2023.json",
+  "ch1_eia930_fill_log.csv",
+  "ch1_eia930_flagged_hours.csv",
+  "ch1_finland_benchmarks.csv",
+  "ch1_gas_series_comparability_monthly.csv",
+  "ch1_hourly_2026_workshop.csv",
+  "ch1_ice_daily_hub_prices_negative_days.csv",
+  "ch1_imports_exports_monthly.csv",
+  "ch1_installed_wind_solar_2026_07.csv",
+  "ch1_kollar_grady_points_california_flag.csv",
+  "ch1_load_duration_curves.csv",
+  "ch1_negative_price_hours_by_month.csv",
+  "ch1_negative_price_hours_windows.csv",
+  "ch1_net_load_duration_curves.csv",
+  "ch1_price_by_hour_of_day.csv",
+  "ch1_price_duration_curves.csv",
+  "ch1_price_stats.csv",
+  "ch1_run_record.json",
+  "ch1_seasonal_profiles.csv",
+  "ch1_svp_fact_sheets.csv",
+  "ch1_top100_demand_hours.csv",
+  "ch1_top100_demand_timing.csv",
+  "ch1_top100_net_load_hours.csv",
+  "ch1_top100_net_load_timing.csv",
+  "ch1_workshop_stats.csv"
+ ]
+}

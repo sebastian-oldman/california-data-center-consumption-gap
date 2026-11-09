@@ -1,0 +1,4 @@
+item,mw,twh_flat,twh_cec_utilization,ev_million_flat,ev_million_cec,basis
+"Largest single SCE request (Mojave, active application)",1000.0,8.76,5.164896,2.92,1.721632,"flat: MW x 8,760 h; CEC case: MW x 0.67 utilization x 0.88 load factor x 8,760 h; 3 MWh per electric car per year (Manner 2026: 20 kWh/100 km, 15,000 km/y; assumption)"
+"Signed agreements, California",5086.0,44.55336,26.268661056000003,14.85112,8.756220352,"flat: MW x 8,760 h; CEC case: MW x 0.67 utilization x 0.88 load factor x 8,760 h; 3 MWh per electric car per year (Manner 2026: 20 kWh/100 km, 15,000 km/y; assumption)"
+"All December 2025 tiers, California",20677.0,181.13052,106.79455459200001,60.37684,35.598184864,"flat: MW x 8,760 h; CEC case: MW x 0.67 utilization x 0.88 load factor x 8,760 h; 3 MWh per electric car per year (Manner 2026: 20 kWh/100 km, 15,000 km/y; assumption)"

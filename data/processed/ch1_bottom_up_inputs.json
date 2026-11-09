@@ -1,0 +1,17 @@
+{
+ "n_california_facilities_kollar_grady": 321,
+ "n_within_12km_of_santa_clara": 102,
+ "n_epoch_california_sites": 0,
+ "svp_data_centers": 58,
+ "svp_dc_energy_GWh": 2463.7837724500005,
+ "avg_energy_GWh_per_facility_svp_anchor": 42.479030559482766,
+ "avg_load_MW_per_facility_svp_anchor": 4.849204401767439,
+ "size_scale_low_central_high": [
+  0.5,
+  0.75,
+  1.0
+ ],
+ "low_TWh": 6.817884404796984,
+ "central_TWh": 10.226826607195477,
+ "high_TWh": 13.635768809593968
+}

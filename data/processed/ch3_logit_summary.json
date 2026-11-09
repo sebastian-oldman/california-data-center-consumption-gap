@@ -1,0 +1,38 @@
+{
+ "n_obs": 925,
+ "n_units": 513,
+ "pseudo_r2": 0.17806233562984664,
+ "auc_in_sample": 0.7775877192982455,
+ "llf": -469.54024001387086,
+ "no_status": {
+  "pseudo_r2": 0.16642952253149645,
+  "auc_in_sample": 0.7738788377192982,
+  "coef": {
+   "Intercept": 0.5599561866213387,
+   "C(tech, Treatment('Solar'))[T.Batteries]": 0.18618668080732625,
+   "C(tech, Treatment('Solar'))[T.Biomass]": 0.04879376362330341,
+   "C(tech, Treatment('Solar'))[T.Geothermal]": -2.132087709953213,
+   "C(tech, Treatment('Solar'))[T.Natural gas]": -0.5875070154028066,
+   "C(tech, Treatment('Solar'))[T.Other]": -2.759787025412049,
+   "C(tech, Treatment('Solar'))[T.Small hydro]": -0.022200737439341763,
+   "C(tech, Treatment('Solar'))[T.Wind]": 0.06800913157337383,
+   "log_mw": 0.16211085704446235,
+   "lead_years": -0.9273435785175569,
+   "window_years": 0.16186979978179092
+  }
+ },
+ "completion_rate_overall_units": 0.6918918918918919,
+ "completion_rate_overall_mw": 0.6507058788632876,
+ "delay": {
+  "n_completed": 640,
+  "median_delay_months": 2.9894875164257555,
+  "mean_delay_months": 7.4342456471747695,
+  "share_on_time_or_early": 0.2640625,
+  "share_late_over_12m": 0.2375,
+  "p90_delay_months": 24.014454664914584,
+  "km_median_months_to_operation": 7.030223390275952,
+  "cif_complete_36m": 0.6755367642286133,
+  "cif_complete_60m": 0.705361499430717,
+  "cif_cancel_60m": 0.23209868320643134
+ }
+}

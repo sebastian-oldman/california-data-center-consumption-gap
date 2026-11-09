@@ -1,0 +1,222 @@
+year,resource,nameplate_mw,units
+2010,Biomass,1185.1,207
+2010,Coal and petcoke,587.2,17
+2010,Geothermal,2924.2,155
+2010,Large hydro,7924.3,119
+2010,Natural gas,45473.0,634
+2010,Nuclear,4577.0,4
+2010,Oil,681.4,34
+2010,Other,446.0,9
+2010,Pumped storage,3352.6,30
+2010,Small hydro,2122.0,317
+2010,Solar,482.7,59
+2010,Wind,2814.4,91
+2010,Total,72569.9,1676
+2011,Biomass,1200.3,216
+2011,Coal and petcoke,598.8,19
+2011,Geothermal,2924.2,155
+2011,Large hydro,7924.3,119
+2011,Natural gas,45644.2,640
+2011,Nuclear,4577.0,4
+2011,Oil,512.9,55
+2011,Other,116.5,5
+2011,Pumped storage,3358.0,33
+2011,Small hydro,2125.6,322
+2011,Solar,625.9,100
+2011,Wind,3770.7,103
+2011,Total,73378.4,1771
+2012,Biomass,1439.3,242
+2012,Coal and petcoke,390.9,10
+2012,Geothermal,3011.6,115
+2012,Large hydro,7924.3,119
+2012,Natural gas,45817.4,673
+2012,Nuclear,4577.0,4
+2012,Oil,517.5,58
+2012,Other,413.0,11
+2012,Pumped storage,3400.0,35
+2012,Small hydro,2129.3,322
+2012,Solar,1185.6,184
+2012,Wind,5521.1,126
+2012,Total,76327.0,1899
+2013,Batteries,6.0,2
+2013,Biomass,1497.6,241
+2013,Coal and petcoke,304.2,9
+2013,Geothermal,2975.6,102
+2013,Large hydro,7925.0,119
+2013,Natural gas,48294.4,715
+2013,Nuclear,2323.0,2
+2013,Oil,553.7,76
+2013,Other,236.4,13
+2013,Pumped storage,3751.0,35
+2013,Small hydro,2114.6,319
+2013,Solar,3399.8,296
+2013,Wind,5617.8,125
+2013,Total,78999.09999999999,2054
+2014,Batteries,8.0,3
+2014,Biomass,1520.2,247
+2014,Coal and petcoke,130.7,6
+2014,Geothermal,2940.9,102
+2014,Large hydro,7925.0,119
+2014,Natural gas,46412.2,701
+2014,Nuclear,2323.0,2
+2014,Oil,500.9,83
+2014,Other,503.20000000000005,17
+2014,Pumped storage,3751.0,35
+2014,Small hydro,2117.5,320
+2014,Solar,5829.2,433
+2014,Wind,5832.8,130
+2014,Total,79794.6,2198
+2015,Batteries,10.5,4
+2015,Biomass,1513.8,250
+2015,Coal and petcoke,128.0,5
+2015,Geothermal,2916.5,100
+2015,Large hydro,7925.8,119
+2015,Natural gas,45839.2,707
+2015,Nuclear,2323.0,2
+2015,Oil,512.4,88
+2015,Other,113.7,9
+2015,Pumped storage,3751.0,35
+2015,Small hydro,2117.8,320
+2015,Solar,7056.9,579
+2015,Wind,5740.7,132
+2015,Total,79949.29999999999,2350
+2016,Batteries,119.5,21
+2016,Biomass,1479.8,247
+2016,Coal and petcoke,89.8,4
+2016,Geothermal,2907.6,98
+2016,Large hydro,7932.1,119
+2016,Natural gas,45227.6,715
+2016,Nuclear,2323.0,2
+2016,Oil,512.5,88
+2016,Other,113.7,9
+2016,Pumped storage,3745.6,32
+2016,Small hydro,2123.2,324
+2016,Solar,9861.7,681
+2016,Wind,5670.7,127
+2016,Total,82106.8,2467
+2017,Batteries,161.5,26
+2017,Biomass,1423.7,240
+2017,Coal and petcoke,89.8,4
+2017,Geothermal,2788.0,88
+2017,Large hydro,7932.1,119
+2017,Natural gas,43693.9,708
+2017,Nuclear,2323.0,2
+2017,Oil,547.8,128
+2017,Other,113.7,9
+2017,Pumped storage,3745.6,32
+2017,Small hydro,2129.0,325
+2017,Solar,10760.0,749
+2017,Wind,5871.8,131
+2017,Total,81579.90000000001,2561
+2018,Batteries,233.6,34
+2018,Biomass,1394.3,240
+2018,Coal and petcoke,89.8,4
+2018,Geothermal,2792.0,86
+2018,Large hydro,7940.3,119
+2018,Natural gas,42065.7,712
+2018,Nuclear,2323.0,2
+2018,Oil,550.8,130
+2018,Other,113.7,9
+2018,Pumped storage,3745.6,32
+2018,Small hydro,2128.1,324
+2018,Solar,11837.6,795
+2018,Wind,6077.8,138
+2018,Total,81292.3,2625
+2019,Batteries,254.5,47
+2019,Biomass,1374.8,231
+2019,Coal and petcoke,89.8,4
+2019,Geothermal,2808.0,87
+2019,Large hydro,7940.3,119
+2019,Natural gas,40464.1,732
+2019,Nuclear,2323.0,2
+2019,Oil,550.8,130
+2019,Other,113.7,9
+2019,Pumped storage,3745.6,32
+2019,Small hydro,2133.8,324
+2019,Solar,12795.4,822
+2019,Wind,6162.6,136
+2019,Total,80756.4,2675
+2020,Batteries,535.3,59
+2020,Biomass,1366.4,209
+2020,Coal and petcoke,89.8,4
+2020,Geothermal,2824.0,88
+2020,Large hydro,7940.3,119
+2020,Natural gas,41232.8,750
+2020,Nuclear,2323.0,2
+2020,Oil,476.3,129
+2020,Other,131.6,10
+2020,Pumped storage,3745.6,32
+2020,Small hydro,2125.0,320
+2020,Solar,14473.4,883
+2020,Wind,5970.6,122
+2020,Total,83234.1,2727
+2021,Batteries,2339.1,92
+2021,Biomass,1296.9,205
+2021,Coal and petcoke,89.8,4
+2021,Geothermal,2824.0,88
+2021,Large hydro,7940.3,119
+2021,Natural gas,41234.3,766
+2021,Nuclear,2323.0,2
+2021,Oil,476.3,129
+2021,Other,132.6,11
+2021,Pumped storage,3745.6,32
+2021,Small hydro,2122.8,321
+2021,Solar,15580.6,960
+2021,Wind,6198.9,123
+2021,Total,86304.2,2852
+2022,Batteries,4875.8,130
+2022,Biomass,1280.1,206
+2022,Coal and petcoke,89.8,4
+2022,Geothermal,2862.9,79
+2022,Large hydro,7940.3,119
+2022,Natural gas,41358.8,773
+2022,Nuclear,2323.0,2
+2022,Oil,492.2,135
+2022,Other,98.6,10
+2022,Pumped storage,3745.6,32
+2022,Small hydro,2118.2,320
+2022,Solar,17691.6,1014
+2022,Wind,6176.0,123
+2022,Total,91052.9,2947
+2023,Batteries,8011.3,165
+2023,Biomass,1281.1,205
+2023,Coal and petcoke,62.5,3
+2023,Geothermal,2872.9,80
+2023,Large hydro,7940.3,119
+2023,Natural gas,40353.6,754
+2023,Nuclear,2323.0,2
+2023,Oil,492.2,135
+2023,Other,98.6,10
+2023,Pumped storage,3745.6,32
+2023,Small hydro,2091.2,318
+2023,Solar,19939.8,959
+2023,Wind,6314.6,124
+2023,Total,95526.7,2906
+2024,Batteries,11768.6,227
+2024,Biomass,1103.7,203
+2024,Coal and petcoke,62.5,3
+2024,Geothermal,2867.5,76
+2024,Large hydro,7972.3,119
+2024,Natural gas,40467.8,727
+2024,Nuclear,2323.0,2
+2024,Oil,519.2,144
+2024,Other,94.6,9
+2024,Pumped storage,3703.6,30
+2024,Small hydro,2041.9,302
+2024,Solar,22562.9,1048
+2024,Wind,6487.2,128
+2024,Total,101974.8,3018
+2025,Batteries,14924.3,281
+2025,Biomass,1096.5,210
+2025,Coal and petcoke,62.5,3
+2025,Geothermal,2935.5,76
+2025,Large hydro,7984.6,119
+2025,Natural gas,40395.2,722
+2025,Nuclear,2323.0,2
+2025,Oil,553.7,154
+2025,Other,102.6,10
+2025,Pumped storage,3703.6,30
+2025,Small hydro,2041.4,301
+2025,Solar,24831.3,1124
+2025,Wind,6478.8,129
+2025,Total,107432.99999999999,3161

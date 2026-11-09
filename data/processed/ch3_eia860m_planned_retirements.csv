@@ -1,0 +1,32 @@
+plant_id,plant_name,gen_id,Technology,resource,mw,operating_year,planned_retirement_month,planned_retirement_year,otc_unit
+315,AES Alamitos LLC,3,Natural Gas Steam Turbine,Natural gas,310.0,1961,12,2026,True
+315,AES Alamitos LLC,4,Natural Gas Steam Turbine,Natural gas,310.0,1962,12,2026,True
+315,AES Alamitos LLC,5,Natural Gas Steam Turbine,Natural gas,495.0,1964,12,2026,True
+335,AES Huntington Beach LLC,2,Natural Gas Steam Turbine,Natural gas,218.0,1958,12,2026,True
+350,Ormond Beach,1,Natural Gas Steam Turbine,Natural gas,806.0,1971,1,2027,True
+350,Ormond Beach,2,Natural Gas Steam Turbine,Natural gas,806.0,1973,1,2027,True
+389,El Centro Hybrid,4,Natural Gas Steam Turbine,Natural gas,81.6,1968,8,2029,False
+404,Scattergood,1,Natural Gas Steam Turbine,Natural gas,163.2,1958,12,2029,True
+404,Scattergood,2,Natural Gas Steam Turbine,Natural gas,163.2,1959,12,2029,True
+7526,Solano Wind,2,Onshore Wind Turbine,Wind,24.0,2006,3,2031,False
+7526,Solano Wind,2B,Onshore Wind Turbine,Wind,63.0,2007,3,2031,False
+10175,Childrens Hospital,0799,Petroleum Liquids,Oil,2.0,2000,6,2028,False
+10548,San Jose Cogeneration,GEN1,Natural Gas Fired Combustion Turbine,Natural gas,6.0,1984,6,2030,False
+57460,Caltech Central,CL00,Other Natural Gas,Natural gas,0.1,2010,3,2031,False
+57460,Caltech Central,CL01,Other Natural Gas,Natural gas,0.1,2010,3,2031,False
+57460,Caltech Central,CL02,Other Natural Gas,Natural gas,0.1,2010,3,2031,False
+57460,Caltech Central,CL03,Other Natural Gas,Natural gas,0.1,2010,3,2031,False
+57460,Caltech Central,CL04,Other Natural Gas,Natural gas,0.1,2010,3,2031,False
+57460,Caltech Central,CL05,Other Natural Gas,Natural gas,0.1,2010,3,2031,False
+57460,Caltech Central,CL06,Other Natural Gas,Natural gas,0.1,2010,3,2031,False
+57460,Caltech Central,CL07,Other Natural Gas,Natural gas,0.1,2010,3,2031,False
+57460,Caltech Central,CL08,Other Natural Gas,Natural gas,0.1,2010,3,2031,False
+57460,Caltech Central,CL09,Other Natural Gas,Natural gas,0.1,2010,3,2031,False
+57460,Caltech Central,CL10,Other Natural Gas,Natural gas,0.1,2010,3,2031,False
+57557,Sunnyvale City of WPCP,S-14,Other Waste Biomass,Biomass,0.8,1997,11,2028,False
+57971,SF Southeast Cogen Plant,COGEN,Other Waste Biomass,Biomass,2.1,2002,6,2028,False
+59948,Bakersfield 111,BF111,Solar Photovoltaic,Solar,1.4,2015,7,2035,False
+60790,"PVN Milliken, LLC",PV,Solar Photovoltaic,Solar,3.0,2017,7,2047,False
+63735,Silverstrand Grid Energy Storage System,SLV01,Batteries,Batteries,11.0,2021,4,2041,False
+64270,"ESCA-LL-COLTON, LLC",COLT1,Solar Photovoltaic,Solar,2.6,2021,12,2045,False
+64909,Luciana,TSC,Solar Photovoltaic,Solar,55.8,2022,4,2057,False

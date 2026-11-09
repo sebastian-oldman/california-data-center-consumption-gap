@@ -1,0 +1,33 @@
+scenario,year,data_center_gwh,scale_to_planning,basis
+Planning,2025,729.0524679591933,1.0,cec_tn268824 Form 1.1c data center deliveries
+Planning,2026,2198.998712832223,1.0,cec_tn268824 Form 1.1c data center deliveries
+Planning,2027,3180.2119205708836,1.0,cec_tn268824 Form 1.1c data center deliveries
+Planning,2028,6127.632824529462,1.0,cec_tn268824 Form 1.1c data center deliveries
+Planning,2029,8884.588295280333,1.0,cec_tn268824 Form 1.1c data center deliveries
+Planning,2030,12078.098704628888,1.0,cec_tn268824 Form 1.1c data center deliveries
+Planning,2035,30698.70821187942,1.0,cec_tn268824 Form 1.1c data center deliveries
+Planning,2040,32629.76994083134,1.0,cec_tn268824 Form 1.1c data center deliveries
+Baseline,2025,729.0524679591933,1.0,cec_tn268824 Form 1.1c data center deliveries
+Baseline,2026,2198.998712832223,1.0,cec_tn268824 Form 1.1c data center deliveries
+Baseline,2027,3180.2119205708836,1.0,cec_tn268824 Form 1.1c data center deliveries
+Baseline,2028,6127.632824529462,1.0,cec_tn268824 Form 1.1c data center deliveries
+Baseline,2029,8884.588295280333,1.0,cec_tn268824 Form 1.1c data center deliveries
+Baseline,2030,12078.098704628888,1.0,cec_tn268824 Form 1.1c data center deliveries
+Baseline,2035,30698.70821187942,1.0,cec_tn268824 Form 1.1c data center deliveries
+Baseline,2040,32629.76994083134,1.0,cec_tn268824 Form 1.1c data center deliveries
+Local Reliability,2025,926.5041780314748,1.2708333333333333,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability,2026,2855.6441618029567,1.2986111111111112,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability,2027,5216.462718634255,1.6402877697841727,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability,2028,14307.946620055145,2.334987593052109,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability,2029,23107.065783227084,2.600803212851406,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability,2030,30330.371790109377,2.5111876075731496,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability,2035,48368.62636976883,1.5755915863277827,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability,2040,49544.14310717052,1.518372430973635,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability plus known,2025,926.5041780314748,1.2708333333333333,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability plus known,2026,2855.6441618029567,1.2986111111111112,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability plus known,2027,5216.462718634255,1.6402877697841727,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability plus known,2028,14307.946620055145,2.334987593052109,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability plus known,2029,23107.065783227084,2.600803212851406,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability plus known,2030,30365.019233324034,2.5140562248995986,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability plus known,2035,48368.62636976883,1.5755915863277827,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)
+Local Reliability plus known,2040,49544.14310717052,1.518372430973635,cec_tn268824 Form 1.1c data center deliveries; scaled by CAISO data center peak ratio (cec_tn268124)

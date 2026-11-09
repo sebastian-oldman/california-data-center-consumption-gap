@@ -1,0 +1,33 @@
+column,resource,twh,source
+"2025 (EIA-923, in-state generation)",Nuclear,17.558394,eia923_2025
+"2025 (EIA-923, in-state generation)",Hydro,28.365504729999998,eia923_2025
+"2025 (EIA-923, in-state generation)",Solar,54.887978387000004,eia923_2025
+"2025 (EIA-923, in-state generation)",Wind,15.094716275000001,eia923_2025
+"2025 (EIA-923, in-state generation)",Geothermal,10.898667,eia923_2025
+"2025 (EIA-923, in-state generation)",Biomass,4.325704302999999,eia923_2025
+"2025 (EIA-923, in-state generation)",Natural gas,75.401032996,eia923_2025
+"2025 (EIA-923, in-state generation)",Other thermal,0.523641598,eia923_2025
+2030 A. Everything builds,Nuclear,17.885199,ch3_cases_2030.csv
+2030 A. Everything builds,Hydro,30.00734021462269,ch3_cases_2030.csv
+2030 A. Everything builds,Solar,69.593775920482,ch3_cases_2030.csv
+2030 A. Everything builds,Wind,15.952665667365778,ch3_cases_2030.csv
+2030 A. Everything builds,Geothermal,10.805149244640315,ch3_cases_2030.csv
+2030 A. Everything builds,Biomass,4.677841971757967,ch3_cases_2030.csv
+2030 A. Everything builds,Natural gas,86.73099397800064,ch3_cases_2030.csv
+2030 A. Everything builds,Other thermal,0.6715337853329856,ch3_cases_2030.csv
+2030 B. Model-weighted,Nuclear,17.885199,ch3_cases_2030.csv
+2030 B. Model-weighted,Hydro,29.998508096728578,ch3_cases_2030.csv
+2030 B. Model-weighted,Solar,64.71615215082574,ch3_cases_2030.csv
+2030 B. Model-weighted,Wind,15.778894413207391,ch3_cases_2030.csv
+2030 B. Model-weighted,Geothermal,10.805149244640315,ch3_cases_2030.csv
+2030 B. Model-weighted,Biomass,4.6405322285298665,ch3_cases_2030.csv
+2030 B. Model-weighted,Natural gas,86.47873732740338,ch3_cases_2030.csv
+2030 B. Model-weighted,Other thermal,0.5450995306436771,ch3_cases_2030.csv
+2030 C. Model-weighted minus retirements,Nuclear,0.0,ch3_cases_2030.csv
+2030 C. Model-weighted minus retirements,Hydro,29.998508096728578,ch3_cases_2030.csv
+2030 C. Model-weighted minus retirements,Solar,64.71615215082574,ch3_cases_2030.csv
+2030 C. Model-weighted minus retirements,Wind,15.778894413207391,ch3_cases_2030.csv
+2030 C. Model-weighted minus retirements,Geothermal,10.805149244640315,ch3_cases_2030.csv
+2030 C. Model-weighted minus retirements,Biomass,4.628593707260749,ch3_cases_2030.csv
+2030 C. Model-weighted minus retirements,Natural gas,77.59227565823034,ch3_cases_2030.csv
+2030 C. Model-weighted minus retirements,Other thermal,0.5449381149803524,ch3_cases_2030.csv

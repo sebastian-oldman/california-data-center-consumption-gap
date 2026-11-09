@@ -1,0 +1,2485 @@
+id,name,lat,lon,in_california,santa_clara_12km
+1,East US-Virginia,36.6770547,-78.3768307,False,False
+2,Des Moines Data Center,41.5160509,-93.7088467,False,False
+3,"PDX4 Boardman, OR",45.8409968,-119.652722,False,False
+4,"Mayes County, OK Data Center",36.307279,-95.271696,False,False
+5,West US 2-Washington,47.2390794,-119.8803073,False,False
+6,East US 2 - Virginia,36.6676413,-78.3874978,False,False
+7,Newton (Atlanta) Data Center,33.6056808,-83.7027177,False,False
+8,South Central US-Texas,29.4795314,-98.6927246,False,False
+9,IAD23 Ashburn,39.0041487,-77.4843702,False,False
+10,US East us-ashburn-1,39.0437567,-77.4874416,False,False
+11,North Central US-Illinois,41.9213686,-87.9192855,False,False
+12,"Montgomery County, TN Data Center",36.6205022,-87.2619951,False,False
+13,Switch Data Centers: CITADEL Campus,39.5142555,-119.4742431,False,False
+14,13600 EDS Drive,38.9224757,-77.4274961,False,False
+15,DC2 Ashburn Data Center,39.0163627,-77.4590225,False,False
+16,"The Dalles, OR Data Center",45.6317898,-121.2009427,False,False
+17,Maiden Data Center,35.5877572,-81.2569172,False,False
+18,Mesa Data Center,33.3468353,-111.6042155,False,False
+19,NY4 Secaucus Data Center,40.7772608,-74.0695593,False,False
+20,Prineville Data Center,44.2877145,-120.8701534,False,False
+21,Switch Data Centers: Keep Data Center,33.7535566,-84.5876453,False,False
+22,Silicon Valley SC1 Data Center,37.3617523,-121.9429336,True,True
+23,Richmond 1 Data Center,37.4880731,-77.2441773,False,False
+24,New Albany Ohio Data Center,40.0696366,-82.7506264,False,False
+25,IAD73 Manassas,38.7797838,-77.55709,False,False
+26,Switch Data Centers: CORE Campus,36.0599313,-115.2117926,False,False
+27,Waukee IA Data Center,41.6202799,-93.9270085,False,False
+28,MI1 Miami Data Center,25.782648,-80.193157,False,False
+29,CH3 Elk Grove Data Center,42.0010976,-87.9548634,False,False
+30,Los Lunas Data Center,34.8261326,-106.7752309,False,False
+31,"New Albany, OH Data Center",40.0613352,-82.7586278,False,False
+32,NYM1 Somerset Data Center,40.5382241,-74.5460186,False,False
+33,Huntsville Data Center,34.8426349,-86.6324363,False,False
+34,"Midlothian, TX Data Center",32.442994,-97.048836,False,False
+35,Forest City Data Center,35.3165738,-81.828809,False,False
+36,Dublin OH,40.0901528,-83.1999665,False,False
+37,SV1 San Jose Data Center,37.2415378,-121.783474,True,False
+38,US West us-phoenix-1,33.4483771,-112.0740373,False,False
+39,DA1 Dallas Data Center,32.8961438,-96.8985286,False,False
+40,NY5 Secaucus Data Center,40.7785344,-74.0722373,False,False
+41,5113 Hayden Run,40.0623836,-83.1341444,False,False
+42,SV5 San Jose Data Center,37.2420037,-121.7817062,True,False
+43,New Albany OH,40.09341,-82.75018,False,False
+44,"Papillion, NE Data Center",41.1332915,-96.144178,False,False
+45,Reno Data Center,39.4542404,-119.7571763,False,False
+46,"Douglas County, GA Data Center",33.7761155,-84.5629011,False,False
+47,Atlanta 1 DC1 Data Center,33.7777175,-84.4208774,False,False
+48,"Loudoun County, VA Data Center",39.0522313,-77.5415829,False,False
+49,DA11 Dallas IBX Data Center,32.8013465,-96.8210738,False,False
+50,North Charleston Data Center,32.9648771,-80.1012081,False,False
+51,Phoenix Data Center,33.4623678,-111.9957938,False,False
+52,@Charlotte Data Center Campus,35.2499003,-81.3946643,False,False
+53,Henrico Data Center,37.4951422,-77.2538477,False,False
+54,AZP - 1 - Phoenix Data Center,33.454411,-111.976435,False,False
+55,West US 3-Arizona,33.5652953,-112.3377841,False,False
+56,Sarpy Nebraska Data Center,41.0832649,-96.1383748,False,False
+57,NY2 Secaucus Data Center,40.7778177,-74.0759086,False,False
+58,PDX80 Hermiston OR,45.8548306,-119.2925679,False,False
+59,Phoenix Data Center,33.4160099,-112.009445,False,False
+60,Ashburn-Broderick Data Center,38.9997731,-77.4496616,False,False
+61,Suwanee Data Center 1,34.0352587,-84.0611966,False,False
+62,DC6 Ashburn Data Center,39.015023,-77.4586097,False,False
+63,DFW3 - Plano Data Center,33.0871412,-96.8155962,False,False
+64,"Jackson County, AL Data Center",34.9204032,-85.7449262,False,False
+65,7400 Potranco Rd,29.450861,-98.638548,False,False
+66,IAD12 Sterling,38.9888426,-77.4476977,False,False
+67,Irving - Dallas DC1 & DC2 Data Center,32.8970897,-96.9829933,False,False
+68,IAD22 Chantilly,38.8979521,-77.4550506,False,False
+69,DC3 Ashburn Data Center,39.0219927,-77.4608979,False,False
+70,Chicago Data Center,41.8418945,-87.6679234,False,False
+71,2305 Mission College Blvd,37.3901746,-121.965992,True,True
+72,DFW1 Dallas Carrollton Data Center,32.9918474,-96.9300035,False,False
+73,IAD1 - Ashburn Data Center,39.0159656,-77.4815803,False,False
+74,"Lenoir, NC Data Center",35.898352,-81.547544,False,False
+75,ORD2 (Chicago) Elk Grove Village Data Center Campus,41.9922035,-87.9581676,False,False
+76,West Central US-Wyoming,41.1237962,-104.896036,False,False
+77,Altoona Iowa Data Center,41.6632643,-93.5100769,False,False
+78,CIN5 Cincinnati North Cincinnati Data Center,39.3905211,-84.2186408,False,False
+79,PDX2 Umatilla,45.9164638,-119.2682463,False,False
+80,Prineville Data Center,44.29578,-120.8870691,False,False
+81,Miami KeyCenter,25.7963944,-80.3798389,False,False
+82,Piscataway Data Center,40.5569046,-74.4847346,False,False
+83,DC12 Ashburn Data Center,39.0235565,-77.4508997,False,False
+84,New Albany Innovation Campus Way,40.0893154,-82.7369009,False,False
+85,AZ1 Phoenix Data Center,33.4463854,-112.374484,False,False
+86,ATL1 Atlanta Data Center Campus,33.744177,-84.5811904,False,False
+87,Fort Worth Data Center,32.9847763,-97.2619715,False,False
+88,Port of Morrow 3,45.8476688,-119.6315335,False,False
+89,CH1 Chicago Data Center,41.853701,-87.618252,False,False
+90,EWR2 Weehawken Data Center Campus,40.761484,-74.0253302,False,False
+91,"Henderson, NV Data Center",36.0561599,-115.009056,False,False
+92,IAD60  Ashburn,39.028606,-77.4585446,False,False
+93,"Council Bluffs, IA Data Center",41.2203545,-95.8642369,False,False
+94,"Berkeley County, SC Data Center",33.105486,-80.088472,False,False
+95,DC4 Ashburn Data Center,39.0167411,-77.4612922,False,False
+96,AT1 Atlanta IBX Data Center,33.7585633,-84.3877746,False,False
+97,West US-California,36.7377981,-119.7871247,True,False
+98,Texas 1 Data Center,30.2007648,-97.7110447,False,False
+99,Eagle Mountain Utah Data Center,40.2656944,-112.0150341,False,False
+100,LA4 El Segundo Data Center,33.9212395,-118.3837782,True,False
+101,Valley Forge Data Center,40.1469578,-75.311258,False,False
+102,DFW01  Dallas Data Center,33.0649358,-96.8106503,False,False
+103,Chicago (CH1-Lisle) Data Center,41.802407,-88.0946556,False,False
+104,CHI2 Chicago Aurora Data Center,41.796912,-88.245166,False,False
+105,SV10 San Jose Data Center,37.2412392,-121.7848263,True,False
+106,Dallas DFW10 Data Center,32.7872334,-96.7941604,False,False
+107,PHX1-PHX8 Phoenix Data Center,33.2707436,-111.8820562,False,False
+108,Houston 2 Data Center,29.9452456,-95.4242298,False,False
+109,Prime Dallas - 1515 Round Table,32.8379029,-96.8784099,False,False
+110,DFW1 Fort Worth Data Center Campus,32.8326073,-97.0407255,False,False
+111,IAD55 Haymarket,38.8154583,-77.6484222,False,False
+112,IAD01 Ashburn Data Center,39.013328,-77.471452,False,False
+113,Utah Data Center,40.5767894,-112.0454857,False,False
+114,DC5 Ashburn Data Center,39.0159579,-77.4612629,False,False
+115,AZP - 3 - Phoenix Data Center,33.4524392,-111.9775517,False,False
+116,DC11 Ashburn Data Center,39.015023,-77.4586097,False,False
+117,New York Teleport Data Center,40.606872,-74.174759,False,False
+118,Newark Data Center,37.5101524,-122.0018832,True,False
+119,Chicago ORD10 Data Center,41.8537006,-87.6182523,False,False
+120,Prime Los Angeles - 4701 S. Santa Fe,34.0011462,-118.2309148,True,False
+121,IAD59 Manassas,38.7922101,-77.5488656,False,False
+122,Hilliard 5109 Hayden Run,40.0611616,-83.1352276,False,False
+123,NVA5 Northern Virginia Sterling Data Center,39.0251361,-77.4339188,False,False
+124,NNJ3 New Jersey Data Center,40.857084,-74.418907,False,False
+125,LA3 El Segundo Data Center,33.9263042,-118.3940673,True,False
+126,Temple Data Center,31.1352564,-97.3728636,False,False
+127,Silicon Valley SFO10 Data Center,37.7233428,-122.3978233,True,False
+128,VA1 Ashburn Data Center,39.0225615,-77.4550121,False,False
+129,Des Moines II Data Center,41.666762,-93.455725,False,False
+130,Bryan Data Center,30.67419,-96.373675,False,False
+131,NY11 Carteret Data Center,40.5843283,-74.2434213,False,False
+132,Fort Worth - Dallas Data Center,32.9889302,-97.2590413,False,False
+133,5515 Nobel Dr Data Center,42.9948546,-89.4245911,False,False
+134,10290 W 70th St Data Center,44.8770944,-93.4076855,False,False
+135,LAX3 (Los Angeles) Irvine Data Center Campus,33.6873393,-117.8487271,True,False
+136,NYM5 Norwalk Data Center,41.1115712,-73.3915479,False,False
+137,1125 Electron Ave,41.0838262,-76.1434785,False,False
+138,Northern Virginia IAD44 Data Center,38.9608527,-77.4914864,False,False
+139,ATL01 Atlanta Data Center,34.0757412,-84.2642699,False,False
+140,Indianapolis Carmel Data Center,39.9631835,-86.145575,False,False
+141,Switch Data Centers: Pyramid Data Center,42.8518219,-85.5604892,False,False
+142,Gallatin Data Centers,36.4089544,-86.3740459,False,False
+143,NY7 North Bergen Data Center,40.7968566,-74.0311293,False,False
+144,210 North Tucker St. Louis Data Center,38.6292617,-90.1971786,False,False
+145,NVA01 - Northern Virginia Data Center,39.004922,-77.441875,False,False
+146,CHI1 Chicago Aurora Data Center,41.7966824,-88.2427717,False,False
+147,Fadeley II,38.9489489,-77.5214712,False,False
+148,DUR1 Raleigh-Durham Data Center,35.9362768,-78.8799158,False,False
+149,Dallas (DA1-Allen) Data Center,33.094894,-96.68326,False,False
+150,Keystone NAP,40.1534799,-74.742627,False,False
+151,IAD71 Ashburn,39.0281231,-77.4571074,False,False
+152,ALE061,29.3014424,-98.3912591,False,False
+153,Allentown - TekPark Data Center,40.5442354,-75.6557184,False,False
+154,Austin AUS11 Data Center,30.2122658,-97.6957673,False,False
+155,SVY01 - Silicon Valley Data Center,37.402211,-121.892822,True,True
+156,SV2 Santa Clara Data Center,37.3781637,-121.9549544,True,True
+157,SAN1 San Diego World Trade Data Center,32.9887808,-117.073181,True,False
+158,IAD1 (VDC),38.8979121,-77.4541433,False,False
+159,Dallas - Richardson Data Center,32.9948279,-96.7525175,False,False
+160,Kansas City Data Center,39.1591195,-94.4713477,False,False
+161,Ashburn-Shellhorn ASH3 Data Center 1,39.0009154,-77.4751685,False,False
+162,Austin Data Center,30.4818265,-97.6241836,False,False
+163,PDX51,45.9214969,-119.2657458,False,False
+164,Dallas DFW11 Data Center,33.0215099,-96.8453224,False,False
+165,AUS3 Austin Data Center,30.207107,-97.7006679,False,False
+166,WPA - 1 - W. Pennsylvania & Pittsburgh Data Center,41.092096,-79.912188,False,False
+167,"PDX1 Boardman, OR",45.8507306,-119.6305426,False,False
+168,NVA9 Northern Virginia Data Center,38.958671,-77.5052149,False,False
+169,IAD10 Sterling,39.0216235,-77.4327255,False,False
+170,Portland - Hillsboro 2 Data Center,45.5578535,-122.917023,False,False
+171,2020 Live Oak St Data Center,32.7836958,-96.7946626,False,False
+172,COL3 Columbus Data Center,40.1158366,-83.002122,False,False
+173,Dallas (DA2-Webb Chapel) Data Center,32.9119147,-96.8706428,False,False
+174,Secaucus (NYC3) Data Center,40.7861601,-74.0691201,False,False
+175,St George 1 Data Center,37.0806492,-113.6071332,False,False
+176,TX1 Richardson Data Center,32.9761355,-96.7074272,False,False
+177,"PDX58 Boardman, OR",45.85085,-119.6305424,False,False
+178,Phoenix ( PHX1 - Mesa) Data Center,33.4212246,-111.8589842,False,False
+179,New York EWR21 Data Center,40.830566,-74.124526,False,False
+180,SE4 Kent Data Center,47.4206271,-122.247527,False,False
+181,@Minneapolis Data Center,44.9715259,-93.2703388,False,False
+182,Chicago Data Center,41.8757937,-88.2490084,False,False
+183,NYM2 Totowa Data Center,40.907223,-74.2424179,False,False
+184,IAD15  Sterling,38.9915459,-77.448173,False,False
+185,AT4 Atlanta Data Center,33.8954451,-84.4536112,False,False
+186,CIN2 Cincinnati 7th Street Data Center,39.102771,-84.5172625,False,False
+187,CHI01 Chicago Data Center,42.006683,-87.9644177,False,False
+188,ORD-01 Chicago,41.9140168,-87.9176703,False,False
+189,SV4 Sunnyvale Data Center,37.4145177,-122.0146608,True,True
+190,DC13 Ashburn Data Center,39.0135561,-77.4664386,False,False
+191,IAD9 Chantilly,38.8996423,-77.4535248,False,False
+192,NY-1 Data Center,41.0363789,-73.987701,False,False
+193,Skybox Houston One Data Center,29.8022153,-95.7563489,False,False
+194,Grand Rapids East Data Center,42.8765465,-85.5600255,False,False
+195,200 Paul Data Center,37.723698,-122.398056,True,False
+196,COL1 Columbus Data Center,40.115757,-83.002414,False,False
+197,CU3 Culpeper Data Center,38.454881,-77.9783249,False,False
+198,SLC-01 Salt Lake City,40.5868546,-111.9701399,False,False
+199,22370 Kipper,38.9966,-77.435788,False,False
+200,SFO2 Santa Clara Data Center Campus,37.3975802,-121.9808325,True,True
+201,DE2 Englewood Data Center,39.5603168,-104.8575278,False,False
+202,PDX111,45.8564273,-119.6223997,False,False
+203,Omaha Data Center,41.2429156,-96.0164907,False,False
+204,Nashville Data Center,35.9244789,-86.8558332,False,False
+205,Minneapolis II - Chaska Data Center,44.807153,-93.636892,False,False
+206,Boston Data Center,42.3765027,-71.0798616,False,False
+207,Columbus - Dublin Data Center,40.0918646,-83.1437086,False,False
+208,TX1 Dallas Data Center,32.9821477,-96.6574648,False,False
+209,ORNY1 Orangeburg Data Center,41.0334109,-73.9707996,False,False
+210,DC15 Washington DC IBX Data Center,39.0225032,-77.4502281,False,False
+211,"East Windsor, NJ Data Center",40.2762946,-74.5479482,False,False
+212,New York HVN10 Data Center,41.2408568,-73.1476838,False,False
+213,ORD-02 Chicago,41.9126852,-87.9172276,False,False
+214,20945 Loudoun County Pkwy,39.0355368,-77.4507123,False,False
+215,Minneapolis - Chaska Data Center,44.8515781,-93.5986884,False,False
+216,Omaha Data Center,41.1598065,-96.0256565,False,False
+217,SE3 Seattle Data Center,47.6144252,-122.3397368,False,False
+218,Dallas - Plano Data Center,33.0074181,-96.6663178,False,False
+219,SNA1 Irvine Data Center,33.690524,-117.840715,True,False
+220,20845 Sockeye Pl Data Center,44.0862441,-121.2820552,False,False
+221,DeKalb Data Center,41.8912061,-88.7335457,False,False
+222,Austin One Data Center,30.3428185,-97.6965744,False,False
+223,BO2 Billerica Data Center,42.5624848,-71.294674,False,False
+224,Los Angeles LAX10 Data Center,34.0474144,-118.2573801,True,False
+225,NY9 New York Data Center,40.7414688,-74.0033873,False,False
+226,IAD50 Ashburn,39.0296463,-77.4592617,False,False
+227,SNA2 Irvine Data Center,33.6879046,-117.8424072,True,False
+228,Phoenix - Deer Valley Data Center,33.6846458,-112.0981242,False,False
+229,Overland Park - Kansas City Data Center,38.8962704,-94.6733744,False,False
+230,DFW2 - North Dallas Data Center,32.966683,-96.711345,False,False
+231,Des Moines 1 Data Center,41.5581089,-93.5277136,False,False
+232,BOS1 Waltham Data Center Campus,42.3967937,-71.2674674,False,False
+233,Austin I Data Center,30.2143147,-97.7127335,False,False
+234,NYC1 New York Metro Data Center,40.540766,-74.536945,False,False
+235,Boise Data Center,43.5796528,-116.2906786,False,False
+236,PHX01 Phoenix Data Center,33.3953415,-111.9699702,False,False
+237,New Jersey 1 Data Center,40.7874965,-74.0681349,False,False
+238,DC10 Ashburn Data Center,39.0208636,-77.4512935,False,False
+239,MIA-1 - Miami Data Center,25.8845875,-80.2472068,False,False
+240,AUS2 Austin Data Center,30.2059251,-97.6979098,False,False
+241,Atlanta - Alpharetta Data Center,34.0871601,-84.2523456,False,False
+242,IAD100 Manassas,38.735889,-77.507501,False,False
+243,COL4 Columbus Data Center,40.1182103,-83.0006327,False,False
+244,North Seattle Data Center - (LYN),47.8225033,-122.2894777,False,False
+245,@Chicago Data Center,42.022744,-87.9742342,False,False
+246,CH4 Chicago Data Center,41.853701,-87.618252,False,False
+247,CIN6 Florence Data Center,38.9814723,-84.619145,False,False
+248,Phoenix I-VI Goodyear Campus,33.419655,-112.360011,False,False
+249,Los Angeles (LA2-Irvine) Data Center,33.6846747,-117.8368209,True,False
+250,DC-6 Manassas Data Center,38.7474937,-77.531749,False,False
+251,SV3 San Jose Data Center,37.3882347,-121.8884572,True,True
+252,Seattle (SE1-Lynnwood) Data Center,47.8420106,-122.3016677,False,False
+253,VA2 Ashburn Data Center,39.0225615,-77.4550121,False,False
+254,New York - 11 Skyline -  Hawthorne Data Center,41.0882411,-73.8153475,False,False
+255,New York EWR10 Data Center,40.7614872,-74.025335,False,False
+256,390 N Alices Rd Data Center,41.6202421,-93.8539958,False,False
+257,Marion Data Center,42.052632,-91.554004,False,False
+258,CA1 Santa Clara Data Center Campus,37.3724282,-121.9736174,True,True
+259,CMH1 (Columbus) Lewis Center Data Center Campus,40.1688659,-83.0107977,False,False
+260,DFW3  Dallas Data Center,32.9648824,-96.7157134,False,False
+261,IAD3 Ashburn I Data Center,39.0211326,-77.4635643,False,False
+262,DFW3 Dallas Data Center,33.1387702,-96.6625533,False,False
+263,Cleveland Data Center,41.5067004,-81.6830495,False,False
+264,DEN2 Centennial Data Center,39.5913028,-104.8467476,False,False
+265,Grand Rapids Data Center (DC4),42.8253887,-85.6727836,False,False
+266,Dallas 1 Data Center,32.8075838,-96.8681597,False,False
+267,McLean 1 Data Center,38.9199588,-77.2116175,False,False
+268,IAD11 Manassas,38.790394,-77.5409833,False,False
+269,"WDC07 Ashburn, VA",39.0437567,-77.4874416,False,False
+270,POR02 - Portland Data Center,45.5463788,-122.8978409,False,False
+271,Kansas City Data Center,39.3219941,-94.5924406,False,False
+272,DEN1 (Denver) Highlands Ranch Data Center Campus,39.5499106,-105.0333832,False,False
+273,Cheyenne,41.1279221,-104.8116193,False,False
+274,COL2 Columbus Data Center,40.1157571,-83.0024012,False,False
+275,LA1 Los Angeles Data Center,34.0474145,-118.2573822,True,False
+276,"Silver Spring/Washington, D.C. Data Center",39.058289,-76.9645479,False,False
+277,DC1 Ashburn Data Center,39.0158327,-77.4598682,False,False
+278,Dallas DFW18 Data Center,32.9651102,-96.7119475,False,False
+279,SV1 Silicon Valley Data Center,37.3695122,-121.9550245,True,True
+280,NJ1 Bridgewater New Jersey Data Center,40.5814398,-74.5738806,False,False
+281,IAD63 Chantilly,38.9168184,-77.4932754,False,False
+282,DA2 Dallas Data Center,32.8961438,-96.8985286,False,False
+283,Mesa Data Center,33.34125,-111.6311729,False,False
+284,NY6 Secaucus Data Center,40.7775316,-74.072788,False,False
+285,CHI02 Chicago Data Center,42.0013642,-87.9526256,False,False
+286,HO1 Houston Data Center,29.9358001,-95.3643503,False,False
+287,Brunswick Data Center,43.8949702,-69.9231502,False,False
+288,IAD02 Ashburn VA Data Center,39.010247,-77.4749719,False,False
+289,CH1 Chicago Data Center,41.98772,-88.0082077,False,False
+290,SEA2 SeaTAC Data Center,47.4950629,-122.290932,False,False
+291,"DAL10 Dallas, TX",32.800748,-96.819412,False,False
+292,MI1 Miami Data Center,25.7975372,-80.2301272,False,False
+293,MSP1 Shakopee Data Center Campus,44.779581,-93.461811,False,False
+294,Brooklyn Data Center,40.6578084,-74.0048806,False,False
+295,8675 Concord Center Dr Data Center,39.5590531,-104.8343918,False,False
+296,Raleigh 1 Data Center,35.854477,-78.597044,False,False
+297,MIN4 Minneapolis Data Center,44.9714084,-93.2545804,False,False
+298,Denver - Englewood Data Center,39.5604876,-104.8382056,False,False
+299,Omaha Data Center,41.261394,-95.9365128,False,False
+300,Redondo Beach Data Center (LAX14),33.8892478,-118.3687331,True,False
+301,Prime Chicago - 1701 Midway Ct.,42.0249614,-87.9633949,False,False
+302,Raleigh Data Center,35.9074015,-78.7785233,False,False
+303,Prime Bay Area - 26415 Corporate Ave,37.6260243,-122.1134599,True,False
+304,New York EWR20 Data Center,40.8299467,-74.126657,False,False
+305,Orlando 1 Data Center,28.6159118,-81.3893438,False,False
+306,Eugene 2 Data Center,44.1182368,-123.1678564,False,False
+307,PHX3-A Mesa Data Center,33.4213069,-111.8589771,False,False
+308,Boston (BO1-Watertown) Data Center,42.3652,-71.159988,False,False
+309,Emeryville Data Center (OAK1),37.8466922,-122.2927584,True,False
+310,IAD2 - McLean Data Center,38.919943,-77.21366,False,False
+311,"Storey County, NV Data Center",39.5349112,-119.7526886,False,False
+312,22945 International Dr,38.982138,-77.427526,False,False
+313,DC-1 Ohio Data Center,41.6243126,-83.6560384,False,False
+314,Carlstadt Data Center,40.8280099,-74.0436776,False,False
+315,25430 Sutton Bay IAD150,38.9168239,-77.4776699,False,False
+316,DAL2 Dallas Data Center,32.8961438,-96.8985286,False,False
+317,DAL1 Dallas Data Center,32.8961438,-96.8985286,False,False
+318,@Portland Data Center,45.5554569,-122.939805,False,False
+319,Tucson Data Center,32.1723004,-110.9541499,False,False
+320,TPA1 Tampa Data Center Campus,27.9453237,-82.3511991,False,False
+321,Newark Data Center,39.612805,-75.761495,False,False
+322,New Albany 1 Data Center,40.0634404,-82.7546764,False,False
+323,DA7 Plano Data Center,33.064858,-96.810993,False,False
+324,Northern Virginia ACC4 Data Center,39.0190733,-77.4633494,False,False
+325,SFO1 Santa Clara Data Center Campus,37.3718854,-121.9694581,True,True
+326,Edged Chicago Data Center,41.8079896,-88.2419959,False,False
+327,Ashburn Data Center,39.0138165,-77.4526301,False,False
+328,Atlanta - Douglasville 1 Data Center,33.7215282,-84.611505,False,False
+329,NJE - 1 - New Jersey Data Center,40.5210834,-74.3473835,False,False
+330,SEA2 Tukwila Data Center Campus,47.4406742,-122.2554762,False,False
+331,Tampa 1 Data Center,28.0184889,-82.5229819,False,False
+332,LAS1 Las Vegas Data Center,36.0591623,-115.1459889,False,False
+333,5117 Hayden Run,40.0593607,-83.1345047,False,False
+334,VA1 Reston Data Center,38.9506292,-77.364564,False,False
+335,CA3 Sacramento Data Center,38.6442447,-121.4987446,True,False
+336,IAD58 Sterling,38.9862845,-77.4419735,False,False
+337,CLT-1 Data Center,35.564108,-80.828065,False,False
+338,LA7 Torrance Data Center,33.8495055,-118.3048346,True,False
+339,MI6 Doral Data Center,25.7876542,-80.3556096,False,False
+340,Northern Virginia IAD39 Data Center,39.0084547,-77.4675762,False,False
+341,US DoD North us-gov-chicago-1,41.8781136,-87.6297982,False,False
+342,ORD1  Chicago Data Center,41.9942563,-87.9619655,False,False
+343,11150 Thomasson Barn,38.744053,-77.5290945,False,False
+344,900 Walnut St. Louis Data Center,38.625536,-90.195238,False,False
+345,Santa Clara Data Center (SJC11),37.389495,-121.9621242,True,True
+346,Chicago II Data Center,41.9991475,-87.9582911,False,False
+347,Las Vegas Data Center,36.2733211,-115.048009,False,False
+348,GA2 Smyrna Data Center,33.8412318,-84.5223827,False,False
+349,Akron Data Center,41.0571083,-81.5221829,False,False
+350,ATL5 - Lithia Springs Campus,33.7473877,-84.5403005,False,False
+351,AUS1 - Austin Data Center,30.4360706,-97.7660663,False,False
+352,IAD3 Sterling Data Center Campus,38.9838819,-77.4247098,False,False
+353,IAD7 Manassas,38.791128,-77.5388335,False,False
+354,DAL3 Dallas Data Center,32.800748,-96.819412,False,False
+355,639 Cloud - DC1,32.2547621,-108.5366023,False,False
+356,Milwaukee Data Center,43.0443307,-87.9540788,False,False
+357,NYM7 Wappingers Falls Data Center,41.5991484,-73.8821513,False,False
+358,Phoenix 3 Data Center,33.300531,-111.886085,False,False
+359,Penney Campus,45.8132275,-119.2716697,False,False
+360,Raleigh Data Center,35.8543806,-78.5970108,False,False
+361,IAD78 44862 Interconnection Plaza,39.0263629,-77.4495321,False,False
+362,Phoenix PHX10 Data Center,33.4513908,-112.0719403,False,False
+363,OCB1 Omaha-Council Bluffs IA,41.2123485,-95.8792872,False,False
+364,NJ3 Carlstadt Data Center,40.8291372,-74.0492901,False,False
+365,CA1 Rancho Cordova Data Center,38.5961013,-121.272472,True,False
+366,1655 W Sunrise Blvd Data Center,33.355174,-111.8268157,False,False
+367,LAX1 Los Angeles Data Center,33.9216368,-118.3865711,True,False
+368,Cincinnati Data Center,39.3157738,-84.4488541,False,False
+369,Bluebird Quad Cities Data Center,41.5503227,-90.4824588,False,False
+370,Detroit North Data Center,42.6540236,-83.2139184,False,False
+371,WA1 Quincy Data Center Campus,47.2501422,-119.8144629,False,False
+372,HIL1 Data Center,45.534296,-122.955464,False,False
+373,CU2 Culpeper Data Center,38.454881,-77.9783249,False,False
+374,Tustin 1 Data Center,33.7167477,-117.8056808,True,False
+375,Seattle SEA10 Data Center,47.6143459,-122.3385698,False,False
+376,HOU2 - Westway Park II Data Center,29.8443245,-95.556362,False,False
+377,IND2 Downtown Indianapolis Data Center,39.7600961,-86.1704857,False,False
+378,Chicago 2 Data Center,41.898835,-87.644438,False,False
+379,DA3 Dallas Data Center,32.8961438,-96.8985286,False,False
+380,IAD52 Manassas,38.7911282,-77.5477908,False,False
+381,SE2 Seattle Data Center,47.6143474,-122.3388835,False,False
+382,ASH1 Ashburn Data Center,39.0180041,-77.4593174,False,False
+383,"PDX50 Boardman, OR",45.8522183,-119.628946,False,False
+384,Denver - Aurora Data Center,39.6614846,-104.8495192,False,False
+385,Corpus Christi 1 Data Center,27.7928524,-97.451531,False,False
+386,Santa Barbara 1 Data Center,34.4144716,-119.6901578,True,False
+387,Birmingham 1 Data Center,33.5080997,-86.8266631,False,False
+388,US West us-sanjose-1,37.33874,-121.8852525,True,True
+389,Tulsa 1 Data Center,36.156864,-95.9931417,False,False
+390,CH2 Chicago Data Center,41.853701,-87.618252,False,False
+391,Boston 2 Data Center,42.3779319,-71.0804186,False,False
+392,Bethlehem Technology Park DC18,38.7782733,-77.5361191,False,False
+393,Baltimore Data Center,39.27541,-76.6254614,False,False
+394,Atlanta - Norcross Data Center,33.9547625,-84.1986451,False,False
+395,20935 Loudoun County Pkwy,39.0366497,-77.4499389,False,False
+396,IAD61 South Riding,38.9147036,-77.4932766,False,False
+397,ABQ1 Albuquerque Data Center Campus,35.0865452,-106.6517403,False,False
+398,Cleveland - 152 NEO Data Center,41.429415,-81.5740716,False,False
+399,VA3 Reston Data Center,38.9482039,-77.371723,False,False
+400,Lockbourne Data Center,39.852545,-82.996852,False,False
+401,Prime Santa Clara - 1111 Comstock,37.3749112,-121.9532543,True,True
+402,Pittsburgh Data Center,40.7517594,-79.6379337,False,False
+403,Industrial Parkway Campus,40.1365431,-83.211781,False,False
+404,MI3 Boca Raton Data Center,26.3889349,-80.1092917,False,False
+405,ABQ1-A Albuquerque Data Center,35.0865452,-106.6517403,False,False
+406,Westerville Data Center,40.1237752,-82.9457025,False,False
+407,Houston Data Center,30.0399297,-95.5466964,False,False
+408,Richmond Data Center Campus,37.45029,-77.1582789,False,False
+409,@Atlanta III Data Center,33.7655245,-84.6063953,False,False
+410,Houston 1 Data Center,29.9431678,-95.4168322,False,False
+411,Hawaii Data Center,21.3357608,-157.9178828,False,False
+412,45900 Pathfinder Plz,38.986879,-77.4123352,False,False
+413,IAD6 (Loudoun Exchange),39.0026562,-77.4854444,False,False
+414,DSM1 Des Moines Data Center,41.5855286,-93.6254222,False,False
+415,ATL05 Data Center,33.9254542,-84.4815813,False,False
+416,Northern Virginia IAD37 Data Center,38.9998905,-77.4778722,False,False
+417,Dallas - Allen Data Center,33.1377611,-96.6600792,False,False
+418,Sacramento Data Center,38.646407,-121.486335,True,False
+419,DA6 Dallas Data Center,32.8961438,-96.8985286,False,False
+420,Washington DC (WDC1-Ashburn) Data Center,39.021941,-77.453284,False,False
+421,Riverside 1 Data Center,33.9970355,-117.3456799,True,False
+422,ATL1 - Midtown Atlanta Data Center,33.7754992,-84.3877354,False,False
+423,DC14 Manassas Data Center,38.8034667,-77.5104957,False,False
+424,"NVA1, NVA2 & NVA3 Northern Virginia Sterling Data Center",39.025434,-77.414099,False,False
+425,Remington Technology Park,38.5340642,-77.7876743,False,False
+426,KC1 - 1102 Grand Kansas City Data Center,39.1008094,-94.5811036,False,False
+427,US DoD East us-gov-ashburn-1,39.0437567,-77.4874416,False,False
+428,Los Angeles - Century Data Center,33.9459317,-118.3935351,True,False
+429,Kansas City 2 Data Center,39.0906295,-94.568407,False,False
+430,"Frederick County, Maryland Hyperscale Campus",39.4142688,-77.4105409,False,False
+431,IAD1 Sterling Data Center Campus,39.0233589,-77.4133574,False,False
+432,Boydton - Virginia,36.691537,-78.3633912,False,False
+433,SLC1 Downtown Salt Lake City Data Center,40.7685136,-111.8858299,False,False
+434,Tahoe Reno Data Center,39.5209235,-119.4828588,False,False
+435,CIN3 Cincinnati Mason Data Center,39.3039071,-84.3112282,False,False
+436,DEN - 1 - Denver Data Center,39.7773595,-104.968274,False,False
+437,Baltimore - BWI Data Center,39.2138092,-76.6798909,False,False
+438,San Diego Data Center,32.8971493,-117.2010501,True,False
+439,Sunnyvale 1 Data Center,37.3734237,-121.9876548,True,True
+440,VA-7 - Northern Virginia Data Center,38.7715386,-77.5363748,False,False
+441,Atlanta 1 Data Center,33.7615051,-84.3914096,False,False
+442,New Jersey Data Center (EWR1),40.7876619,-74.0680152,False,False
+443,DC7 Vienna Data Center,38.9086134,-77.220473,False,False
+444,Buffalo 1 Data Center,42.875622,-78.8671777,False,False
+445,IAD16 Sterling,38.9906072,-77.4485072,False,False
+446,PTOR1 Portland Data Center,45.5213658,-122.6807921,False,False
+447,Lewis and Clark East Campus,45.8469518,-119.6038162,False,False
+448,Las Vegas - North Data Center,36.2480093,-115.1012725,False,False
+449,DEN1 Englewood Data Center,39.5641119,-104.8665538,False,False
+450,Grand Rapids South Data Center,42.8253887,-85.6727836,False,False
+451,IAD2 Sterling Data Center Campus,38.9844081,-77.423872,False,False
+452,Denver Data Center,39.618102,-104.8915092,False,False
+453,Hillsboro 1 Data Center,45.5571701,-122.9271734,False,False
+454,DA4 Dallas Data Center,32.7872315,-96.794157,False,False
+455,Phoenix PHX15 Data Center,33.2748503,-111.8869478,False,False
+456,Wilmington Data Center,39.748,-75.547,False,False
+457,15455 John Marshall,38.8159323,-77.6523757,False,False
+458,ATL4 - Lithia Springs Data Center,33.7505191,-84.5482563,False,False
+459,Boston - Marlborough Data Center,42.3129021,-71.5792571,False,False
+460,Little Rock Data Center,34.7560412,-92.4442068,False,False
+461,77954 Cottonwood Bend PDX81,45.8068499,-119.3630498,False,False
+462,Cincinnati,39.1029079,-84.5173728,False,False
+463,Chesapeake Data Center,36.7791367,-76.2383481,False,False
+464,ORD4 Chicago Tri-State Data Center,41.854051,-87.9209165,False,False
+465,Dallas DFW16 Data Center,32.9662426,-96.7154517,False,False
+466,Downtown Data Center,41.5878996,-93.6310422,False,False
+467,Los Angeles Data Center,34.0489508,-118.2595813,True,False
+468,"Phoenix, AZ Data Center",33.6588811,-112.1106061,False,False
+469,Portsmouth Data Center,43.0726765,-70.8027904,False,False
+470,VA-2 - Northern Virginia Data Center,38.7727155,-77.5429805,False,False
+471,12807 Donop Rd,29.2924776,-98.3887455,False,False
+472,Beach Access,45.9214969,-119.2657458,False,False
+473,Detroit Metro Data Center,42.235425,-83.443765,False,False
+474,Aurora/Chicago Data Center,41.7722028,-88.2170549,False,False
+475,IAD13 Ashburn,39.0049321,-77.4857883,False,False
+476,Nashville - Franklin Data Center,35.9198096,-86.8156402,False,False
+477,VA2 Reston Data Center,38.950656,-77.364582,False,False
+478,Lansing Data Center,42.6885687,-84.6430089,False,False
+479,Atlanta 4 DC1 Data Center,33.7843813,-84.4224879,False,False
+480,Northern Virginia ACC5 Data Center,39.0200231,-77.4631694,False,False
+481,Albuquerque Data Center,35.0885549,-106.6522841,False,False
+482,Sacramento Data Center,38.5773806,-121.4870187,True,False
+483,ORD3 Mount Prospect Data Center,42.078161,-87.9235215,False,False
+484,Tanner Way,38.7360262,-77.5048655,False,False
+485,SLC5 Granite Point Data Center,40.4813963,-111.903902,False,False
+486,MSP2 East Twin Cities Data Center,44.8384751,-93.145813,False,False
+487,LA3 Los Angeles Data Center,34.0587032,-118.2359288,True,False
+488,Mid Michigan Data Center,42.9686231,-83.7795765,False,False
+489,SLC-02 Salt Lake City,40.585936,-111.969762,False,False
+490,Columbia Data Center,47.2377718,-119.8849245,False,False
+491,Minneapolis Data Center,44.9715259,-93.2703388,False,False
+492,CA2 Santa Clara Data Center,37.3642356,-121.9475777,True,True
+493,BCA Boca Raton Data Center,26.3817024,-80.0839936,False,False
+494,ATL3 - Atlanta West End Data Center,33.7344605,-84.4252735,False,False
+495,Auburn Data Center,32.6007517,-85.5073218,False,False
+496,Atlanta ATL13 Data Center,33.7554591,-84.3914507,False,False
+497,Lightwave Data Center,32.827796,-117.129779,True,False
+498,Warner Campus,40.1211861,-83.1997715,False,False
+499,Birmingham 2 Data Center,33.5191944,-86.8097162,False,False
+500,VA-1 - Northern Virginia Data Center,38.7739807,-77.5452615,False,False
+501,Indianapolis Data Center,39.7596486,-86.1708047,False,False
+502,New York JFK10 Data Center,40.7409573,-74.0021187,False,False
+503,VA4 Ashburn Data Center,39.0192467,-77.4708879,False,False
+504,LGA3 - Orangeburg Data Center,41.0401325,-73.9898993,False,False
+505,11200 Thomasson Barn,38.743845,-77.5304167,False,False
+506,San Diego Data Center US-West 01,32.8382046,-117.1331851,True,False
+507,Minneapolis 1 Data Center,44.9714084,-93.2545804,False,False
+508,Mt. Prospect,42.0784091,-87.9156464,False,False
+509,"DAL05 Dallas, TX",32.933937,-96.8279924,False,False
+510,MCI1 Kansas City Data Center,39.290317,-94.675765,False,False
+511,Bluebird Underground Data Center,37.229503,-93.2150029,False,False
+512,"Elk Grove Village, IL Data Center",41.9942563,-87.9619655,False,False
+513,ATL02 Atlanta Data Center,33.731803,-84.4235854,False,False
+514,Silicon Valley SJC37 Data Center,37.3709096,-121.9469251,True,True
+515,Oklahoma City 1 Data Center,34.642865,-97.1691069,False,False
+516,SFO1 Silicon Valley Data Center,37.407382,-121.9658852,True,True
+517,Boston Data Center (BOS1),42.3779344,-71.0804266,False,False
+518,1301 Fannin Houston Data Center,29.7533742,-95.3657403,False,False
+519,LI1 Commack Data Center,40.8226772,-73.2916469,False,False
+520,MI2 Miami Data Center,25.7758686,-80.1931295,False,False
+521,DC1 Washington DC Data Center,38.9028495,-77.0291483,False,False
+522,Atlanta 3 DC1 Data Center,33.7810225,-84.4225796,False,False
+523,Northern Virginia IAD35 Data Center,39.0020034,-77.4784317,False,False
+524,ORD1 Chicago Data Center Campus,41.853678,-87.6183534,False,False
+525,NY1 Newark Data Center,40.7368442,-74.1734023,False,False
+526,Prime Sacramento - 2407 AK Street,38.643148,-121.407521,True,False
+527,Dallas DFW12 Data Center,32.9801074,-96.8536945,False,False
+528,Goodyear - USA (PHX70),33.4118729,-112.4440989,False,False
+529,Phoenix Data Center (PHX1),33.6588811,-112.1106061,False,False
+530,Houston Data Center,29.9431018,-95.4163772,False,False
+531,Pittsburgh 1 Data Center,40.4255755,-79.9707429,False,False
+532,Pittsburgh North Shore Data Center,40.4515505,-80.0046619,False,False
+533,SLC2 Granite Point Data Center,40.480032,-111.904533,False,False
+534,Quincy Data Center,47.2524707,-119.8197212,False,False
+535,TA1 Tampa Data Center,27.9496021,-82.4584298,False,False
+536,Memphis 1 Data Center,35.0289875,-89.9310167,False,False
+537,DC-2 Michigan Data Center,41.9369661,-83.4041002,False,False
+538,Fremont 2 Data Center,37.4718094,-121.9201106,True,False
+539,IAD51 (Prologis building #9),38.9914633,-77.4364015,False,False
+540,Portland PDX10 Data Center,45.547609,-122.892017,False,False
+541,Prime Phoenix - Lower Buckeye #1,33.4206075,-112.3183798,False,False
+542,Northern Virginia ACC6 Data Center,39.0213704,-77.4607455,False,False
+543,Atlanta ATL11 Data Center,33.7464664,-84.5796853,False,False
+544,ATL2 - Atlanta West End Data Center,33.7338976,-84.4256369,False,False
+545,Lakeland Data Center,28.029309,-82.0454032,False,False
+546,PHX1 Phoenix Data Center Campus,33.4544312,-111.9757238,False,False
+547,New Albany Jug and Beach Road,40.0972856,-82.7538954,False,False
+548,EWR Data Center,40.5573417,-74.484434,False,False
+549,Baltimore Owings Mills Data Center,39.4271172,-76.8117092,False,False
+550,Weehawken 1 Data Center,40.761952,-74.025582,False,False
+551,BOS01 Boston Data Center,42.5285134,-71.2493674,False,False
+552,Jacksonville Data Center,30.3313752,-81.6623217,False,False
+553,Pittsurgh 2 Data Center,40.4301236,-79.9597015,False,False
+554,US Gov West us-luke-1,33.4483771,-112.0740373,False,False
+555,Chicago Two Data Center,41.973996,-87.96716,False,False
+556,Orlando Data Center (Coming 2024),28.6144621,-81.3857702,False,False
+557,Atlanta,33.748752,-84.3876845,False,False
+558,VA1 Ashburn Data Center Campus,39.002079,-77.4390335,False,False
+559,PH1 Philadelphia Data Center,39.9597186,-75.1615688,False,False
+560,Louisville - Downtown Data Center,38.2424578,-85.7334124,False,False
+561,"SJC01 San Jose, CA",37.3784193,-121.9581423,True,True
+562,SCV1 Silicon Valley Data Center,37.3680878,-121.9425115,True,True
+563,Las Vegas North Data Center,36.0598107,-115.210221,False,False
+564,25420 Sutton Bay,38.9148019,-77.4786878,False,False
+565,EWR3 Piscataway Data Center Campus,40.5537735,-74.4571703,False,False
+566,Oklahoma City Data Center,35.424864,-97.5997755,False,False
+567,DC2 Washington DC Data Center,38.9033951,-77.0314923,False,False
+568,Stanton Springs Data Center,33.6040134,-83.6988999,False,False
+569,Winston-Salem Data Center,36.0558123,-80.226524,False,False
+570,CO1 Aurora Data Center,39.7627177,-104.7621716,False,False
+571,Dallas 1 Data Center,32.8379029,-96.8784099,False,False
+572,PHX1 Downtown Phoenix Data Center,33.4838014,-112.0751006,False,False
+573,Denver Data Center ,39.7343422,-104.7079594,False,False
+574,Miami,25.7758686,-80.1931295,False,False
+575,SF1: San Francisco,37.7826083,-122.3917718,True,False
+576,Omaha - Midlands Data Center,41.1345084,-96.0390425,False,False
+577,Atlanta Data Center (ATL1),33.7615051,-84.3914096,False,False
+578,Las Vegas Data Center,36.0678345,-115.1376854,False,False
+579,Baton Rouge 2 Data Center,30.357289,-91.1176269,False,False
+580,San Diego 1 Data Center,32.8089487,-117.1358506,True,False
+581,Redmond Data Center,47.632512,-122.1385385,False,False
+582,MIA1 - Miami Data Center,25.7758686,-80.1931295,False,False
+583,PH1 Phoenix Data Center,33.3510657,-111.613257,False,False
+584,Albany Data Center,42.7454497,-73.7591395,False,False
+585,Minnetonka 1 Data Center,44.9030967,-93.4196316,False,False
+586,San Luis Obispo Data Center,35.2557768,-120.6407522,True,False
+587,45259 Sterling,39.0206425,-77.4357332,False,False
+588,360TCS Lombard,41.8482347,-88.0077215,False,False
+589,Atlanta - Douglasville 2 Data Center,33.7252677,-84.6146826,False,False
+590,VA-6 - Northern Virginia Data Center,38.7676615,-77.5392031,False,False
+591,GA1 Alpharetta Data Center,34.0634375,-84.2727065,False,False
+592,Philadelphia - Locust St,39.9503063,-75.1799827,False,False
+593,San Antonio Data Center,29.4479435,-98.6525258,False,False
+594,NYC1 New York City Data Center,40.606872,-74.174759,False,False
+595,Los Angeles Data Center (LAX2),34.0474145,-118.2573822,True,False
+596,"NETdepot - Atlanta, GA",33.7338976,-84.4256369,False,False
+597,Ashburn-Moran Data Center,38.9993933,-77.4356957,False,False
+598,Stockton 1 Data Center,37.9639911,-121.3687704,True,False
+599,Fresno 1 Data Center,36.7467825,-119.8152449,True,False
+600,LAX1 Los Angeles One Wilshire Data Center,34.0479152,-118.2557059,True,False
+601,Atlanta ATL14 Data Center,33.7615051,-84.3914096,False,False
+602,PDX92,45.8365965,-119.6897783,False,False
+603,Chicago ORD12 Data Center,41.9268854,-87.859127,False,False
+604,HOU5 -Houston Galleria Data Center,29.7281279,-95.4451041,False,False
+605,Oak Brook Data Center,41.8462411,-87.9396842,False,False
+606,CA2 Sacramento Data Center,38.6502589,-121.4918536,True,False
+607,Houston 1 - The Woodlands Data Center,30.1778013,-95.4864935,False,False
+608,Scioto Campus,40.0335333,-83.1867474,False,False
+609,US Gov East us-langley-1,39.0437567,-77.4874416,False,False
+610,Coresite LA2 Data Center,34.0581033,-118.2353742,True,False
+611,EWR2 - Piscataway Data Center,40.5492472,-74.4582413,False,False
+612,South Bend Data Center,41.6693489,-86.2559603,False,False
+613,Quest Business Resumption Center,38.6448217,-121.406831,True,False
+614,5945 Wellington,38.7903556,-77.5788143,False,False
+615,NY2 New Jersey Secaucus Data Center,40.7833916,-74.064688,False,False
+616,New York,40.2156551,-74.7521431,False,False
+617,Richmond Data Center,37.646952,-77.4387326,False,False
+618,Lehigh Valley Data Center,40.6749241,-75.3781195,False,False
+619,New York Data Center (JFK2),41.1791664,-73.7545733,False,False
+620,Austin 3 Data Center,30.2143147,-97.7127335,False,False
+621,22900 Platform Plz,38.9814206,-77.4174117,False,False
+622,Kansas City Data Center,39.2956805,-94.6740566,False,False
+623,Raleigh Data Center,35.8503278,-78.8288705,False,False
+624,ATL1-A Lithia Springs Data Center,33.744177,-84.5811904,False,False
+625,Philadelphia Data Center,39.9596208,-75.1610205,False,False
+626,Edged Atlanta Data Center,33.8003438,-84.4367848,False,False
+627,Reading PA Data Center,40.3806403,-75.9810869,False,False
+628,41992 John Mosby Highway,38.945148,-77.549052,False,False
+629,Santa Clara Data Center,37.3939305,-121.9781478,True,True
+630,Atlanta 2 Data Center,33.926068,-84.326791,False,False
+631,Prime San Jose - 6580 Via Del Oro,37.2353347,-121.7823438,True,False
+632,DEN01 Denver Data Center,39.5607437,-104.827404,False,False
+633,Chicago ORD011 Data Center,41.8742242,-87.629937,False,False
+634,Mobile 1 Data Center,30.6907857,-88.0483792,False,False
+635,Legacy Campus,33.0707287,-96.8284132,False,False
+636,Northern Virginia One Data Center,38.9086134,-77.220473,False,False
+637,Boston Data Center,42.3547438,-71.0601886,False,False
+638,Cumming - USA,41.4968628,-93.7886638,False,False
+639,IAD76 Sterling,38.993738,-77.4506561,False,False
+640,Northern Virginia VA3 Data Center,38.948464,-77.3272255,False,False
+641,Akron 2 Data Center,41.0692573,-81.4911403,False,False
+642,Ashburn Data Center,39.0041487,-77.4843702,False,False
+643,Hartford 1 Data Center,41.7450913,-72.6651461,False,False
+644,Lake Anna Tech Campus,38.0330274,-77.7810549,False,False
+645,Northeast Creek Technology Campus,38.01424,-77.9876228,False,False
+646,IAD32 Sterling,39.0216256,-77.4347946,False,False
+647,Dallas DFW26 Data Center,32.9978131,-97.0000382,False,False
+648,DFW1 - Downtown Dallas Data Center,32.7782096,-96.798684,False,False
+649,Silicon Valley SFO12 Data Center,37.7886252,-122.3906859,True,False
+650,FiberState SLC1,40.5114453,-111.8877168,False,False
+651,VIN1 Data Center,38.7474561,-77.6744531,False,False
+652,Kannapolis Data Center,35.505162,-80.6227849,False,False
+653,Northern Virginia IAD38 Data Center,39.0011412,-77.4774096,False,False
+654,Sterling Data Center,38.9939842,-77.4315599,False,False
+655,Nashville Data Center,36.1626255,-86.7762776,False,False
+656,San Bernardino 1 Data Center,34.1845891,-117.3542412,True,False
+657,NYC2 New York Metro Data Center,40.5448977,-74.5379715,False,False
+658,15465 John Marshall,38.8182817,-77.6489971,False,False
+659,OHS - 1 - Ohio Data Center,39.5910945,-84.236359,False,False
+660,MA1 Marlboro Data Center,42.3526928,-71.5841863,False,False
+661,22420 Kipper,38.9950059,-77.4353478,False,False
+662,Northern Virginia IAD36 Data Center,39.0015105,-77.4793105,False,False
+663,San Antonio 1 Data Center,29.475774,-98.390395,False,False
+664,SJC1 Bay Area Santa Clara Data Center,37.3894888,-121.9621084,True,True
+665,Birmingham BHM1 Data Center,33.5271433,-86.8867069,False,False
+666,Rochester 3 Data Center,43.1501,-77.730148,False,False
+667,CU1 Culpeper Data Center,38.454881,-77.9783249,False,False
+668,Baltimore Tide Point Data Center,39.2747111,-76.5917613,False,False
+669,Huntsville HSV1 Data Center,34.7099305,-86.6928945,False,False
+670,BU1 Buffalo Data Center,42.8841121,-78.8754313,False,False
+671,NVA4 Northern Virginia Sterling Data Center,38.9837291,-77.4256891,False,False
+672,DC22 Ashburn Data Center,39.013868,-77.453943,False,False
+673,New York Data Center,41.0344939,-73.9757345,False,False
+674,West7Center Data Center,34.0511196,-118.2659098,True,False
+675,Tampa - West Data Center,28.0372131,-82.5400043,False,False
+676,MSP3 Brooklyn Park Data Center,45.1443798,-93.3859134,False,False
+677,IAD56 Sterling,38.9906758,-77.4374174,False,False
+678,DT1 Detroit Data Center,42.4698746,-83.2598419,False,False
+679,Jacksonville 1 Data Center,30.271978,-81.6238879,False,False
+680,DEN4 Westminster Data Center,39.8845519,-105.0801275,False,False
+681,Sacramento CA1 & CA2 & CA3 Data Center,38.6442447,-121.4987446,True,False
+682,Atlanta Data Center,33.7652009,-84.3837255,False,False
+683,Green Bay Data Center,44.207099,-88.3455851,False,False
+684,Boca Raton Data Center,26.3928052,-80.109732,False,False
+685,HNl01 Data Center,21.3357473,-157.9178975,False,False
+686,AT1 Atlanta Data Center,33.755851,-84.3912428,False,False
+687,Canton Data Center,40.8325327,-81.4319504,False,False
+688,DFW4 - Dallas Empire Central Data Center,32.8215958,-96.8734574,False,False
+689,SEA2-A Tukwila Data Center,47.4406742,-122.2554762,False,False
+690,Philadelphia - Collegeville Data Center,40.1519189,-75.4769085,False,False
+691,Amarillo 1 Data Center,35.2046469,-101.831604,False,False
+692,One Wilshire Data Center,34.0478908,-118.2557096,True,False
+693,Charlotte Data Center,35.3296739,-80.7660173,False,False
+694,Austin 2 Data Center,30.2610581,-97.7230677,False,False
+695,"DAL12 Dallas, TX",32.800748,-96.819412,False,False
+696,"SJC04 San Jose, CA",37.3541079,-121.9552356,True,True
+697,LA1 Los Angeles Data Center,34.0479152,-118.2557059,True,False
+698,MIA02 Miami Data Center,25.9455183,-80.1913972,False,False
+699,IAD74 Manassas,38.7800252,-77.5573744,False,False
+700,NYM10 Stamford Data Center,41.0827604,-73.5194693,False,False
+701,IAD57 (Prologis building 10),38.9870214,-77.4426777,False,False
+702,New York 7 Data Center,40.7514278,-74.0065369,False,False
+703,Winter Haven Data Center,28.023678,-81.7292136,False,False
+704,ATL1-D Lithia Springs Data Center,33.744177,-84.5811904,False,False
+705,SFO3 Sunnyvale Data Center Campus,37.3720552,-121.9859667,True,True
+706,AT2 Atlanta Data Center,33.9255576,-84.4816563,False,False
+707,717 South Wells Chicago Data Center,41.872911,-87.63327,False,False
+708,ORD2-A Elk Grove Village Data Center,41.9922035,-87.9581676,False,False
+709,MCA2 McAllen Data Center,26.1993898,-98.2321541,False,False
+710,SJC2 San Jose Data Center,37.3334401,-121.8877458,True,True
+711,Prime Dallas - 1517 Round Table,32.8379467,-96.8783082,False,False
+712,350 East Cermak Data Center,41.8531135,-87.6183281,False,False
+713,Bend Data Center,44.0474018,-121.328535,False,False
+714,POR01 Portland Data Center,45.5516673,-122.9153021,False,False
+715,SLC01 Salt Lake City Data Center,40.7207922,-111.9850211,False,False
+716,Fadeley I,38.9492565,-77.5198092,False,False
+717,Creek Campus - Virginia,39.0747746,-77.5641169,False,False
+718,LGA2 - Downtown New York City Data Center,40.7409573,-74.0021187,False,False
+719,Philadelphia Data Center,39.8924686,-75.1653913,False,False
+720,Salt Lake City - South Valley Data Center,40.6201545,-111.9859027,False,False
+721,Memphis Data Center,35.0629647,-89.786143,False,False
+722,Cincinnati 1 Data Center,39.1025059,-84.5030054,False,False
+723,Ashburn Data Center,39.0159656,-77.4815803,False,False
+724,FLL1 - Broward Data Center,26.2896874,-80.1300143,False,False
+725,Plano Data Center,33.0145481,-96.7657523,False,False
+726,Nashville 3 Data Center,36.189148,-86.804111,False,False
+727,44858 Interconnection Plaza,39.0263552,-77.450866,False,False
+728,411 Swedeland Road Data Center,40.0755149,-75.3330189,False,False
+729,Arcola Campus,38.9430159,-77.5242442,False,False
+730,111 Eight Avenue,40.7411092,-74.0022032,False,False
+731,Las Vegas 1 Data Center,36.2365611,-115.1173021,False,False
+732,Dallas - Downtown Data Center,32.800748,-96.819412,False,False
+733,CLE1 - Downtown Cleveland Data Center,41.5008061,-81.6836986,False,False
+734,ELP1 El Paso Data Center,31.7499904,-106.3099126,False,False
+735,DFW7 - Dallas LBJ Data Center,32.9227978,-96.7913148,False,False
+736,44854 Interconnection,39.0271064,-77.4528635,False,False
+737,Asburn Data Center,38.948771,-77.3293185,False,False
+738,Dallas DFW14 Data Center,32.93394,-96.827985,False,False
+739,Milwaukee Data Center,42.8631194,-87.9778082,False,False
+740,Myrtle Beach Cable Landing Station,33.6747929,-78.9425936,False,False
+741,NY13 Elmsford Data Center,41.0709847,-73.8197533,False,False
+742,MIA2 - Miami Data Center,25.7758686,-80.1931295,False,False
+743,DA9 Irving Data Center,32.8303148,-96.912696,False,False
+744,SEA1 Tukwila Data Center Campus,47.4921896,-122.2933454,False,False
+745,3804 Helios Way Data Center,30.4210626,-97.5916215,False,False
+746,Nashville - Cool Springs Data Center,35.9510909,-86.8332508,False,False
+747,Dallas Data Center,32.8081118,-96.8570386,False,False
+748,Jacksonville Data Center,30.24567,-81.581866,False,False
+749,Cleveland - 151 NEO Data Center,41.428009,-81.573971,False,False
+750,Dallas DFW28 Data Center,32.9672531,-96.7137113,False,False
+751,Powerline Campus,45.9090617,-119.3438694,False,False
+752,FTL Fort Lauderdale Data Center,26.1849712,-80.1908194,False,False
+753,Houston 2 Data Center,29.8742336,-95.5456051,False,False
+754,Raleigh-Durham Data Center,35.8957405,-78.8491728,False,False
+755,Metairie 1 Data Center,29.9722429,-90.1579108,False,False
+756,IAD69 Sterling (CyrusOne),39.0257588,-77.4147631,False,False
+757,"WDC04 Ashburn, VA",39.0437567,-77.4874416,False,False
+758,Los Angeles Data Center,34.0482582,-118.2570021,True,False
+759,41700 Inclusion Ln,39.0669155,-77.5585543,False,False
+760,DFW1-B Fort Worth Data Center,32.8321662,-97.04048,False,False
+761,"WDC01 Chantilly, VA",38.9101452,-77.4726232,False,False
+762,"Clarksville, VA Data Center",36.6008629,-78.549977,False,False
+763,Ann Arbor 2 Data Center,42.2113322,-83.7450336,False,False
+764,IAD1 Washington DC Data Center,39.015023,-77.4586097,False,False
+765,New Jersey Data Center - (PNJ),40.5449487,-74.4953311,False,False
+766,IAD14 Manassas,38.7904957,-77.5476361,False,False
+767,Reston Data Center,38.9506292,-77.364564,False,False
+768,Ashburn,39.0041487,-77.4843702,False,False
+769,Charlotte Two Data Center,35.1937622,-80.9384854,False,False
+770,Prime Santa Clara - 1231 Comstock,37.3749613,-121.9548655,True,True
+771,"PDX93 Boardman, OR",45.830328,-119.6851903,False,False
+772,HAII1 AlohaNAP Data Center,21.3357283,-158.0867378,False,False
+773,Spokane Data Center,47.6583659,-117.4192126,False,False
+774,PDX132,45.9214969,-119.2657458,False,False
+775,Austin 1 Data Center,30.2150888,-97.695004,False,False
+776,Cheyenne Data Center,41.1297135,-104.7416118,False,False
+777,BOS1 - Boston Data Center,42.3546992,-71.0602708,False,False
+778,Pittsburgh - Green Tree Data Center,40.4273503,-80.0424572,False,False
+779,Raleigh - RTP Data Center,35.8972173,-78.878779,False,False
+780,Chicago,41.8781136,-87.6297982,False,False
+781,45305 Sterling,39.0192683,-77.4345498,False,False
+782,KC2 - 7801 Nieman Road Data Center,38.9864219,-94.7123953,False,False
+783,HOU3 -Westway Park III Data Center,29.84406,-95.560354,False,False
+784,45111 Loudoun Downs,38.9914201,-77.4411188,False,False
+785,Chattanooga CHA1 Data Center,35.0315515,-85.2972528,False,False
+786,IAD88 Sterling,38.991019,-77.4407945,False,False
+787,BOS1-B Waltham Data Center,42.3930054,-71.2653222,False,False
+788,"CTP-02 Campus, Richmond, VA",37.3607799,-77.32734,False,False
+789,VA5 Ashburn Data Center,39.0192467,-77.4708879,False,False
+790,New York EWR11 Data Center,40.5545366,-74.4568998,False,False
+791,"DAL01 Dallas, TX",32.800748,-96.819412,False,False
+792,VA2 Ashburn Data Center Campus,38.997535,-77.4303869,False,False
+793,IAD77 Manassas (COPT DC-6),38.7474937,-77.531749,False,False
+794,Charlotte One Data Center,35.1937132,-80.9378231,False,False
+795,VA-5 - Northern Virginia Data Center,38.7731101,-77.5411358,False,False
+796,Charlotte - South Data Center,35.1353747,-80.9369545,False,False
+797,7500 Bethlehem,38.791925,-77.535829,False,False
+798,Gar Swanson Campus,45.8564273,-119.6223997,False,False
+799,Metro Detroit Data Center,42.331051,-83.419518,False,False
+800,Houston I Data Center,29.802215,-95.7539902,False,False
+801,45950 Pathfinder Plz,38.9869039,-77.4104757,False,False
+802,Wanapa Campus,42.9147121,-89.3519393,False,False
+803,Bedford Data Center,42.928233,-71.4639329,False,False
+804,DEN3 Downtown Denver Data Center,39.7457599,-104.9945184,False,False
+805,Coeur d' Alene Data Center,47.7003392,-116.794444,False,False
+806,CH1 Chicago Data Center,41.8761247,-87.6316307,False,False
+807,"DAL09 Dallas, TX",32.800748,-96.819412,False,False
+808,1 Branford Data Center,41.2992011,-72.7517386,False,False
+809,Pittsburgh Data Center,40.4516548,-79.9809222,False,False
+810,Detroit Clay St Data Center,42.3799147,-83.0611308,False,False
+811,Quest High Availability Business Center,38.7899046,-121.3138612,True,False
+812,Edge Data Center Boulder,39.9140088,-105.0997441,False,False
+813,South Hill Data Center,47.1548585,-122.2790184,False,False
+814,Spartanburg Data Center,34.996595,-82.0346933,False,False
+815,SVC01 Santa Clara Data Center,37.36437,-121.9588647,True,True
+816,Miami Data Center,25.7758686,-80.1931295,False,False
+817,Chicago I Data Center,41.9934247,-87.974827,False,False
+818,Los Angeles LAX-12 Data Center,34.0511276,-118.2659225,True,False
+819,MIA-89P Data Center,25.7952349,-80.3431557,False,False
+820,San Antonio II - Westover HIlls Data Center,29.4719476,-98.6718265,False,False
+821,New York Chelsea Data Center,40.7433831,-74.007967,False,False
+822,Andover Data Center,42.696705,-71.211301,False,False
+823,Portland Data Center 2 - (PTL2),45.4756287,-122.7761221,False,False
+824,ATL2 Data Center,34.0570483,-84.2728648,False,False
+825,Santa Clara Data Center (SJC14),37.3749408,-121.955932,True,True
+826,Seattle Data Center,47.4931201,-122.2937124,False,False
+827,SEA01 Seattle Data Center,47.499252,-122.3009439,False,False
+828,US DoD West us-gov-phoenix-1,33.4483771,-112.0740373,False,False
+829,NAS01 Nashville Data Center,36.1448813,-86.7017215,False,False
+830,NYDC3 - New York Data Center,41.0882411,-73.8153475,False,False
+831,Charlotte - Center Park Data Center,35.173088,-80.927807,False,False
+832,Milwaukee Data Center,43.0093365,-87.9611395,False,False
+833,Portland - Hillsboro 3 Data Center,45.559203,-122.938018,False,False
+834,Denver - Centennial Data Center,39.5941628,-104.8431818,False,False
+835,San Antonio Data Center,29.429369,-98.486791,False,False
+836,SV3 Silicon Valley Data Center,37.3751356,-121.9717501,True,True
+837,45930 Pathfinder Plz,38.988406,-77.4134852,False,False
+838,SEA1 Seattle Data Center,47.492977,-122.2888768,False,False
+839,AZS - 1 - Scottsdale Data Center,33.6444794,-111.8955766,False,False
+840,Indianapolis 3 Data Center,39.9106148,-86.2385556,False,False
+841,Portland PDX12 Data Center,45.5687664,-122.9205682,False,False
+842,Austin II Data Center,30.200169,-97.70627,False,False
+843,LA2 Los Angeles Data Center,34.0579488,-118.2346624,True,False
+844,CHIL1 MTC Data Center,41.7946843,-87.6239554,False,False
+845,"Nashville (Gallatin, TN)",36.4087679,-86.386983,False,False
+846,MIN3 Minneapolis Data Center,44.9714084,-93.2545804,False,False
+847,NNJ2 New Jersey Data Center,40.832058,-74.448679,False,False
+848,Reno Data Center,39.4693619,-119.7699581,False,False
+849,Nashville - Brentwood Data Center,35.9724528,-86.8087485,False,False
+850,LA2 Los Angeles Data Center,34.048741,-118.2595603,True,False
+851,"New Orleans, LA",29.9529526,-90.073362,False,False
+852,42031 Growth Mindset,38.9491182,-77.555315,False,False
+853,NA1 Nashville Data Center,36.1626945,-86.7786198,False,False
+854,BOS - 1 - Boston Data Center,42.3406218,-71.6398111,False,False
+855,Indianapolis Data Center,39.7587453,-86.1677844,False,False
+856,Tampa - North Data Center,28.0738077,-82.3683277,False,False
+857,CHIL2 Chicago Data Center,41.8725857,-87.6332523,False,False
+858,IAD103 10261 Tanner,38.7384746,-77.5029545,False,False
+859,Chicago – West Data Center,41.9270174,-87.8580281,False,False
+860,2890-2970 Beech Road,40.1004085,-82.7537004,False,False
+861,Chicago Data Center,41.8536462,-87.6183374,False,False
+862,Orlando Data Center,28.617453,-81.393249,False,False
+863,Los Angeles - Downtown HQ Data Center,34.0483858,-118.2549758,True,False
+864,Austin 1 Data Center,30.196379,-97.712114,False,False
+865,CH6 Chicago Data Center,41.8762116,-87.6314534,False,False
+866,Cambridge 1 Data Center,42.3675975,-71.0864642,False,False
+867,POR02 Portland Data Center,45.5425561,-122.878898,False,False
+868,Charlotte Data Center,35.1523245,-80.8415414,False,False
+869,43920 Lone Cedar,38.9201437,-77.4828944,False,False
+870,Tulsa Data Center,36.1539816,-95.992775,False,False
+871,MCI3 South Lake Campus Data Center,38.9251695,-94.7702912,False,False
+872,San Francisco Data Center,37.7925552,-122.4039195,True,False
+873,Miami Data Center,25.848329,-80.194812,False,False
+874,16680 Valley View Ave Data Center,33.8798278,-118.026751,True,False
+875,Dallas DFW25 Data Center,32.9648824,-96.7157134,False,False
+876,Silver Spring MDC1 Atlanta Data Center,39.0586696,-76.9644861,False,False
+877,BWI1 - Baltimore Data Center,39.2917682,-76.6200652,False,False
+878,Phoenix Data Center,33.2769797,-111.8857335,False,False
+879,ATL1-C Lithia Springs Data Center,33.744177,-84.5811904,False,False
+880,New York JFK12 Data Center,40.7176643,-74.0083332,False,False
+881,Northern Virginia ACC7 Data Center,39.0175221,-77.4656757,False,False
+882,CIN4 Cincinnati Hamilton Data Center,39.3850591,-84.5668403,False,False
+883,SV15 Silicon Valley Data Center,37.375488,-121.988523,True,True
+884,Project Ginger East,41.5165246,-93.7246289,False,False
+885,165 Halsey Street Data Center,40.7368442,-74.1734023,False,False
+886,Dallas Data Center,32.8379029,-96.8784099,False,False
+887,Central Ohio Powered Land,40.2783827,-81.8648747,False,False
+888,IAD54 Ashburn,39.0033214,-77.4870808,False,False
+889,Spokane 23017 E Mission Data Center,47.6719447,-117.0960007,False,False
+890,Olson Rd Campus,45.830328,-119.6851903,False,False
+891,Albany 3 Data Center,42.6500018,-73.7520295,False,False
+892,Seattle Data Center,47.6190528,-122.3364032,False,False
+893,DFW5 - Dallas Infomart Data Center,32.8961438,-96.8985286,False,False
+894,Chicago Oak Brook Data Center,41.8453428,-87.9415223,False,False
+895,McAllen TX Data Center,26.2019727,-98.2313729,False,False
+896,Bakersfield 2 Data Center,35.3738113,-119.0182399,True,False
+897,AZP - 2 - Phoenix Data Center,33.452061,-111.977263,False,False
+898,Dallas Data Center,32.785577,-96.7980571,False,False
+899,CHI01 Chicago Data Center,42.0007126,-87.950788,False,False
+900,CHI5 Chicago Lombard Data Center,41.8492972,-88.0297672,False,False
+901,Dallas,32.7766642,-96.7969879,False,False
+902,SLC6 Granite Point Data Center,40.480689,-111.9062692,False,False
+903,Coresite SV7 Data Center,37.3760107,-121.973083,True,True
+904,500 Bielenberg Drive,44.946037,-92.9563971,False,False
+905,LAX5-A Irvine Data Center,33.6846874,-117.8367921,True,False
+906,San Antonio - Texas,29.4140042,-98.8029432,False,False
+907,"CTP-04 Campus, Richmond, VA",37.3607799,-77.32734,False,False
+908,CA3 Santa Clara Data Center,37.3707768,-121.9745047,True,True
+909,2121 E 63rd St Data Center,39.011336,-94.561992,False,False
+910,ATL01 Atlanta Data Center,33.7293841,-84.4201461,False,False
+911,401 North Broad Philadelphia Data Center,39.9597186,-75.1615688,False,False
+912,HOU1 - Westway Park I Data Center,29.8442095,-95.5550647,False,False
+913,Oklahoma City 4114 Perimeter Center Data Center,35.5136988,-97.5930416,False,False
+914,Orlando Data Center,28.6181794,-81.393467,False,False
+915,6675 Crosby Court,40.10257,-83.1993985,False,False
+916,Fort Worth Data Center,32.7510527,-97.3319733,False,False
+917,Nap Of Virginia Beach,36.7773929,-76.0088814,False,False
+918,Dallas (Allen),33.1387702,-96.6625533,False,False
+919,Lansing Data Center - B,42.6879593,-84.6429259,False,False
+920,KCM - 1 - Kansas City Data Center,39.0100744,-94.5041505,False,False
+921,San Jose Data Center (SJC7),37.3384893,-121.9102421,True,True
+922,DE1 Denver Data Center,39.745636,-104.9956363,False,False
+923,DFW1 Dallas Data Center,32.7782096,-96.798684,False,False
+924,PNW1 Quincy Data Center,47.2104118,-119.9930496,False,False
+925,DFW2 Dallas Lewisville Data Center,32.999788,-96.997451,False,False
+926,LA1 - LA1 Data Center PoP,34.0581395,-118.2805224,True,False
+927,1500 Champa (Denver) Data Center,39.7457599,-104.9945184,False,False
+928,"SJC03 San Jose, CA",37.3541079,-121.9552356,True,True
+929,Nashville 2 Data Center,36.1498684,-86.6797975,False,False
+930,NYDC1 - New York Data Center,40.7176643,-74.0083332,False,False
+931,Chicago ORD13 Data Center,41.9276592,-87.8593414,False,False
+932,Chicago,41.9942563,-87.9619655,False,False
+933,SLI01 New Orleans Data Center,30.2870983,-89.7374027,False,False
+934,CH2 Chicago Data Center,41.8625501,-87.6409664,False,False
+935,Buffalo Data Center,43.1675527,-78.7517314,False,False
+936,Duluth Data Center,46.7866719,-92.1004852,False,False
+937,"HOU02 Houston, TX",29.9423169,-95.4301558,False,False
+938,DEN5 Centennial II Data Center,39.5901078,-104.8463806,False,False
+939,Hayward 1 Data Center,37.638532,-122.1299385,True,False
+940,SLC1 SLC Data Center,40.7685136,-111.8858299,False,False
+941,Mineral Gap Data Center Campus,36.9777506,-82.5272294,False,False
+942,DFW02 - Dallas Data Center,32.7766642,-96.7969879,False,False
+943,SAT1 San Antonio Data Center,29.4667037,-98.6880817,False,False
+944,DEN1 Denver Data Center,39.7773595,-104.968274,False,False
+945,ORD4-A Lisle Data Center,41.8024221,-88.0946592,False,False
+946,SLC3 Granite Point Data Center,40.4798908,-111.9057813,False,False
+947,Cincinnati Data Center,39.0980322,-84.5175962,False,False
+948,LAK1 Lakeland Data Center,28.0794567,-81.9754699,False,False
+949,JFK1 NYC Data Center,40.7966743,-74.0313066,False,False
+950,IAD101 Manassas,38.7352571,-77.50538,False,False
+951,Boston BOS13 Data Center,42.5124445,-71.236748,False,False
+952,BO1 Boston Data Center,42.376501,-71.0798615,False,False
+953,CH7 Westmont Data Center,41.8122902,-87.9728175,False,False
+954,42010 Growth Mindset,38.9491182,-77.555315,False,False
+955,Rockville Data Center,39.0839973,-77.1527578,False,False
+956,BOS1-A Waltham Data Center,42.3972434,-71.2676577,False,False
+957,ACT1 - Waco Data Center,31.5549926,-97.1334692,False,False
+958,Ashburn-Lockridge Data Center,38.995843,-77.455348,False,False
+959,Phoenix (Chandler),33.2676243,-111.8827558,False,False
+960,SDG1 San Diego Data Center,32.5941922,-117.0853841,True,False
+961,IAD67 Ashburn,39.0020034,-77.4784317,False,False
+962,MiamiDC1 Data Center,25.7758686,-80.1931295,False,False
+963,Union Station Data Center,42.6516781,-73.7491187,False,False
+964,St. Louis Data Center,38.6325981,-90.1956932,False,False
+965,Fort Lauderdale Data Center,26.1902642,-80.1932602,False,False
+966,Prediction Lane,38.9180017,-77.4954702,False,False
+967,639 Cloud - DC2,32.2547621,-108.5366023,False,False
+968,Columbus Data Center,39.9611755,-82.9987942,False,False
+969,Manchester Data Center,42.9719806,-71.4688771,False,False
+970,Chicago 1 Data Center,41.8836041,-87.6393831,False,False
+971,PHX2 Phoenix Sky Harbor Data Center,33.454411,-111.976435,False,False
+972,ATL1-B Lithia Springs Data Center,33.744177,-84.5811904,False,False
+973,Denver Data Center,39.745636,-104.9956363,False,False
+974,"HOU00 Houston, TX",29.9425267,-95.4268418,False,False
+975,Atlanta 1 Data Center,33.765199,-84.3836503,False,False
+976,Navegalo Miami Data Center,25.7820205,-80.1930247,False,False
+977,Cosgray Campus,40.0480949,-83.1752119,False,False
+978,PDX109,45.8564273,-119.6223997,False,False
+979,East Wenatchee,47.4175398,-120.2124587,False,False
+980,El Segundo Data Center (LAX10),33.9156629,-118.3847254,True,False
+981,Southfield Data Center,42.4473459,-83.2567143,False,False
+982,SFO4 Santa Clara Data Center Campus,37.3757193,-121.9551544,True,True
+983,2550 Beech,40.0935074,-82.7538574,False,False
+984,Los Angeles,34.0549076,-118.242643,True,False
+985,7400 World Communications Dr Data Center,41.3382411,-96.0275979,False,False
+986,CHWY1 Cheyenne Data Center,41.1297135,-104.7416118,False,False
+987,LAX Data Center,33.945894,-118.393553,True,False
+988,Denver Data Center,39.700421,-104.987195,False,False
+989,SE1 - DRT Westin MMR Seattle Data Center PoP,47.6143474,-122.3388835,False,False
+990,CU4 Culpeper Data Center,38.454881,-77.9783249,False,False
+991,Totowa,40.907223,-74.2424179,False,False
+992,5121 Hayden Run,40.0583436,-83.1342085,False,False
+993,Texas Data Center,33.0541393,-96.8268604,False,False
+994,PDX1 Portland Data Center,45.5484502,-122.891445,False,False
+995,MCA1 McAllen Data Center,26.201918,-98.2316325,False,False
+996,Portland Data Center,45.5316942,-122.6839082,False,False
+997,Portland - Hillsboro 1 Data Center,45.5484502,-122.891445,False,False
+998,Salt Lake City - Downtown Data Center,40.756313,-111.9547767,False,False
+999,Chicago – Polk Data Center,41.8717744,-87.643072,False,False
+1000,New York JFK13 Data Center,40.7198769,-74.0042846,False,False
+1001,Phoenix Data Center,33.4160099,-112.009445,False,False
+1002,PH2 Philadelphia Data Center,39.9568165,-75.1962141,False,False
+1003,New York EWR12 Data Center,40.5526814,-74.4595236,False,False
+1004,BND1 - One Neck Data Center PoP,44.0864468,-121.2824175,False,False
+1005,Salt Lake City 2 Data Center,40.7807901,-112.0112149,False,False
+1006,Detroit Data Center (DC1),42.4716194,-83.2381417,False,False
+1007,Boston North,42.5969298,-71.331381,False,False
+1008,Prime Santa Clara - 2215 Martin,37.3670384,-121.9628064,True,True
+1009,Tennessee Data Center,35.9227562,-86.8573884,False,False
+1010,Columbus - Upper Arlington Data Center,40.0578531,-83.0784995,False,False
+1011,EVE1 - Ziply Everett WA Data Center PoP,47.9211511,-122.2269126,False,False
+1012,EWR1 - Downtown Newark Data Center,40.7368442,-74.1734023,False,False
+1013,Seattle 2 Data Center,47.4918832,-122.2897923,False,False
+1014,Northern Virginia Data Center,38.7780457,-77.5470693,False,False
+1015,Charlotte - North Data Center,35.3296739,-80.7660173,False,False
+1016,Philadelphia 1 Data Center,39.9597186,-75.1615688,False,False
+1017,MEM01 Memphis Data Center,35.0390189,-89.8856918,False,False
+1018,Chicago (Aurora),41.7966824,-88.2427717,False,False
+1019,Dallas DFW35 Data Center,32.9651102,-96.7104363,False,False
+1020,Downtown Seattle Data Center - (SEA),47.6177909,-122.3567634,False,False
+1021,Broadview 1 Data Center,41.854533,-87.8582748,False,False
+1022,Los Angeles Data Center,34.0474145,-118.2573822,True,False
+1023,Carrollton Data Center,32.9920341,-96.9303347,False,False
+1024,MSP Campus United States,44.7893446,-93.6018389,False,False
+1025,Dallas,32.800748,-96.819412,False,False
+1026,Phoenix-Van Buren Data Center,33.4513908,-112.0719403,False,False
+1027,EC101 Los Angeles Data Center,34.0478628,-118.2583756,True,False
+1028,San Francisco SFO-12 Data Center,37.3882347,-121.8884572,True,True
+1029,Chicago Cermak Data Center,41.853678,-87.6183534,False,False
+1030,DE2 Denver Data Center,39.7452796,-104.9793189,False,False
+1031,ATL2 Atlanta Data Center,33.7615051,-84.3914096,False,False
+1032,Des Moines I Data Center,41.6677186,-93.4554356,False,False
+1033,Indy Telcom Center,39.7596486,-86.1708047,False,False
+1034,PIT01 Pittsburgh Data Center,40.4523171,-80.0417267,False,False
+1035,CHI1 - Chicago Data Center,41.9942563,-87.9619655,False,False
+1036,Tacoma Data Center,47.2533388,-122.436765,False,False
+1037,King of Prussia Data Center,40.0880512,-75.3390724,False,False
+1038,Salt Lake City - Millcreek Data Center,40.717137,-111.8854876,False,False
+1039,Orangeburg NY Data Center,41.0434005,-73.9557286,False,False
+1040,Dallas Data Center,33.0092949,-96.6764342,False,False
+1041,"DAL13 Dallas, TX",32.800748,-96.819412,False,False
+1042,Westin Seattle Data Center,47.6143474,-122.3388835,False,False
+1043,Portland 2 Data Center,45.4834934,-122.8057872,False,False
+1044,Miami 4 Data Center,25.7979518,-80.2148204,False,False
+1045,Detroit 2 Data Center,42.325094,-83.069586,False,False
+1046,Quincy II Data Center,47.2479159,-119.8249245,False,False
+1047,"Chicago, Illinois",42.078071,-87.923543,False,False
+1048,"Hillsboro, OR Campus",45.5511824,-122.9483092,False,False
+1049,Denver Data Center,39.6190517,-104.8921161,False,False
+1050,"YLO-01 YLO-01Chicago Campus, IL",42.323887,-88.1477423,False,False
+1051,VA3 Ashburn Data Center Campus,39.079757,-77.506546,False,False
+1052,Rochester Data Center,43.1563099,-77.6112677,False,False
+1053,HartfordDC1 Data Center,41.5544339,-73.0412195,False,False
+1054,Detroit Data Center TYM2,42.5406708,-83.0984547,False,False
+1055,BUF1 - Buffalo Data Center,42.8930489,-78.8753185,False,False
+1056,Columbia Data Center,33.9876644,-81.0307317,False,False
+1057,Edged Columbus Data Center,40.106074,-82.815775,False,False
+1058,Chicago CHI-11 Data Center,41.8492972,-88.0297672,False,False
+1059,IAD5 - Culpepper Campus Data Center,38.4501321,-77.9808467,False,False
+1060,"Carrollton, GA",33.5801103,-85.0766113,False,False
+1061,4442 Newcastle Rd Data Center,35.424864,-97.5997755,False,False
+1062,CH1 - CH1 Chicago Data Center PoP,41.8531135,-87.6183281,False,False
+1063,Silicon Valley OAK10 Data Center,37.7989814,-122.2824907,True,False
+1064,SAC01 Sacramento Data Center,38.5923163,-121.2773773,True,False
+1065,Ashburn,39.0227694,-77.4548779,False,False
+1066,San Jose (Silicon Valley) Data Center,37.3341801,-121.8917214,True,True
+1067,Dallas DFW36 Data Center,32.8274618,-96.8737188,False,False
+1068,150 Atlantic Street Data Center,40.882844,-74.0502881,False,False
+1069,Miami Data Center,25.7914787,-80.3795829,False,False
+1070,Kansas City - Lenexa Data Center,38.9408262,-94.7551084,False,False
+1071,Washington WDC-02 Data Center,38.7739807,-77.5452615,False,False
+1072,Cincinnati Data Center,39.0979348,-84.5240947,False,False
+1073,ORD2 Downtown Chicago Metro Data Center,41.8709048,-87.640153,False,False
+1074,MIA01 Miami Data Center,25.7930109,-80.381262,False,False
+1075,MCC2 Campus United States - Northern VA,38.72298,-77.499231,False,False
+1076,VA1 Herndon Data Center,38.9344363,-77.4286908,False,False
+1077,Bangor Data Center,44.7959844,-68.7723391,False,False
+1078,Portland 1 Data Center,45.5316473,-122.6851786,False,False
+1079,Chicago ORD23 Data Center,41.917904,-87.9147397,False,False
+1080,NJDC2 - New Jersey Data Center,40.7780747,-74.074985,False,False
+1081,Dallas 3 Data Center,32.827971,-96.8844038,False,False
+1082,Hillsboro Data Center,45.5474027,-122.8979057,False,False
+1083,Chicago Data Center,41.8742242,-87.629937,False,False
+1084,TAL01 Tallahassee Data Center,30.4717539,-84.3536709,False,False
+1085,LAX1 Data Center,34.0479889,-118.2555679,True,False
+1086,Charlotte CLT10 Data Center,35.2218775,-80.8355731,False,False
+1087,Indianapolis 1 Data Center,39.7414614,-86.150772,False,False
+1088,Los Angeles Data Center,34.0581105,-118.2353984,True,False
+1089,DEN02 Denver Data Center,39.5634767,-104.826833,False,False
+1090,Silicon Valley SJC31 Data Center,37.3725971,-121.9479554,True,True
+1091,Santa Clara Data Center,37.3766977,-121.953088,True,True
+1092,Dallas 2 Data Center,32.8007033,-96.8191899,False,False
+1093,25020 Willard Road,38.921916,-77.482957,False,False
+1094,MSP01 Minneapolis Data Center,44.8787654,-93.4041814,False,False
+1095,LC1 United States - Northern VA,39.0103721,-77.4636213,False,False
+1096,Quincy III Data Center,47.2479159,-119.8249245,False,False
+1097,PA1 Philadelphia Data Center,39.9621155,-75.1640533,False,False
+1098,NA2 Nashville Data Center,36.1592198,-86.772769,False,False
+1099,Honolulu,21.3098845,-157.8581401,False,False
+1100,Edged Phoenix Data Center,33.3355672,-111.6448718,False,False
+1101,Los Angeles,34.0581105,-118.2353984,True,False
+1102,2575 Newton Court,40.0925731,-82.7301833,False,False
+1103,Los Angeles,34.1686654,-118.0890407,True,False
+1104,Lancaster Data Center,39.7261137,-82.6833958,False,False
+1105,LAX3-A Irvine Data Center,33.6873393,-117.8487271,True,False
+1106,75254 Gar Swanson,45.8620436,-119.6093579,False,False
+1107,ATL2 Atlanta Data Center,33.7615051,-84.3914096,False,False
+1108,Statesboro Edge Data Center,32.4325928,-81.7604578,False,False
+1109,Indianapolis,39.870395,-86.2368957,False,False
+1110,Phoenix Data Center,33.4483771,-112.0740373,False,False
+1111,PIT-01 Pittsburgh Data Center,41.0920922,-79.9121426,False,False
+1112,22868 International Dr,38.982404,-77.424768,False,False
+1113,Wilmington 1 Data Center,39.749533,-75.5387609,False,False
+1114,Alsip IL,41.6690189,-87.7256117,False,False
+1115,PDX110,45.8564273,-119.6223997,False,False
+1116,Northern Virginia IAD30 Data Center,38.9101194,-77.472554,False,False
+1117,NOR01 Norfolk Data Center,36.861868,-76.235344,False,False
+1118,Katy Data Center,29.7946172,-95.7448377,False,False
+1119,VA3 Ashburn Data Center,39.0225615,-77.4550121,False,False
+1120,8190 Bethlehem,38.7803723,-77.540625,False,False
+1121,Chicago E Randolph Data Center,41.8850284,-87.6231097,False,False
+1122,Phoenix 1 Data Center,33.4397667,-112.046985,False,False
+1123,2570 Beech Rd,40.0941324,-82.7514626,False,False
+1124,Fort Worth 1 Data Center,32.7480245,-97.3233676,False,False
+1125,Albany Data Center,42.6500888,-73.7523273,False,False
+1126,Ashburn ASH1 Data Center,38.9344363,-77.4286908,False,False
+1127,"Tucson, AZ Data Center",32.1736264,-110.9132454,False,False
+1128,5125 Hayden Run,40.0610441,-83.1327601,False,False
+1129,SV1 Data Center PoP,37.2415378,-121.783474,True,False
+1130,Bombing Campus,45.6959066,-119.6232555,False,False
+1131,"Silicon Valley, CA Data Center",37.3724282,-121.9736174,True,True
+1132,Portland - Hillsboro 5 Data Center,45.5564705,-122.9393305,False,False
+1133,PIT1 - Downtown Pittsburgh Data Center,40.449961,-80.0052779,False,False
+1134,San Luis Obispo 1 Data Center,35.2565599,-120.6450195,True,False
+1135,MIA1 - Miami Data Center,25.7756219,-80.1882208,False,False
+1136,Minneapolis Data Center,44.8771104,-93.4076927,False,False
+1137,ATL1 Atlanta Data Center,33.7559437,-84.3911017,False,False
+1138,CHI-1 - Chicago Data Center,42.0106467,-87.8820826,False,False
+1139,Prime Chicago - 1501 Midway Ct.,42.0252605,-87.9645535,False,False
+1140,ChicagoDC1 Data Center,41.8536462,-87.6183374,False,False
+1141,Bellevue Data Center,47.5835339,-122.1344921,False,False
+1142,Greenville Data Center,34.8075949,-82.3435234,False,False
+1143,Baton Rouge Data Center 2,30.4522872,-91.1155706,False,False
+1144,Columbus Data Center,39.1825604,-85.8967051,False,False
+1145,Portland Data Center,43.6577818,-70.2613458,False,False
+1146,AT3 Atlanta Data Center,33.7554591,-84.3914507,False,False
+1147,East Lansing Data Center,42.7696581,-84.5049002,False,False
+1148, Goodyear - USA,33.4065183,-112.3751279,False,False
+1149,6645 Crosby Court,40.0998972,-83.1990588,False,False
+1150,Dallas 1 Data Center,33.015681,-96.768421,False,False
+1151,"IAD6 Washington, D.C. Data Center",39.0225032,-77.4502281,False,False
+1152,"PDX61 Boardman, OR",45.845553,-119.6590902,False,False
+1153,Atlanta 2 DC1 Data Center,33.775935,-84.419531,False,False
+1154,Manassas Data Center 1,38.74212,-77.506149,False,False
+1155,CIN97 Cincinnati Blue Ash Data Center,39.2450154,-84.3799371,False,False
+1156,Ashburn 1 Data Center,39.025434,-77.414099,False,False
+1157,AT1 Atlanta Data Center,33.758631,-84.3880051,False,False
+1158,204 Red Rd Data Center,35.692784,-85.760025,False,False
+1159,Dallas Data Center (DAL1),33.0092949,-96.6764342,False,False
+1160,Huntsville Data Center,34.745454,-86.6918877,False,False
+1161,Tulsa - Archer Data Center,36.158798,-95.9885766,False,False
+1162,Texas 2 Data Center,30.2007648,-97.7110447,False,False
+1163,Miami Data Center,25.7757021,-80.193056,False,False
+1164,Minneapolis Data Center,44.9722744,-93.147436,False,False
+1165,Seattle Data Center US-West 02,47.1548585,-122.2790184,False,False
+1166,Salt Lake City - Lindon Data Center,40.3324697,-111.7281965,False,False
+1167,"New Kensington, PA Data Center",40.545258,-79.6472549,False,False
+1168,Salt Lake City - Fair Park Data Center,40.766763,-111.9200981,False,False
+1169,DE2 - Morgan Reed Data Center PoP,39.7457599,-104.9945184,False,False
+1170,New York Broad Street Connect Data Center,40.70473,-74.0114523,False,False
+1171,Los Angeles Data Center,34.0474145,-118.2573822,True,False
+1172,DA1 - DA6 Data Center PoP,32.8002967,-96.8195254,False,False
+1173,Phoenix 2 Data Center,33.4763571,-112.0729273,False,False
+1174,73575 Lewis,45.8507306,-119.6305426,False,False
+1175,Bandon 1 Data Center,43.2480766,-124.3791347,False,False
+1176,HI1 Hillsboro Data Center,45.5495142,-122.9374791,False,False
+1177,611 Wilshire Blvd Data Center,34.0483839,-118.2563018,True,False
+1178,2675 Newton Court,40.0922341,-82.7276624,False,False
+1179,75282 Lewis,45.8499399,-119.6203389,False,False
+1180,IND1 Downtown Indianapolis Data Center,39.7593741,-86.1722353,False,False
+1181,Denver-Centennial Data Center,39.5827092,-104.8413691,False,False
+1182,HOU01 Houston Data Center,29.7946426,-95.7452021,False,False
+1183,Lancaster 1 Data Center,40.0491834,-76.2519853,False,False
+1184,Seattle,47.6061389,-122.3328481,False,False
+1185,6665 Crosby Court,40.1018201,-83.1992824,False,False
+1186,Downtown Seattle Data Center,47.6143474,-122.3388835,False,False
+1187,Fadeley III,38.9485726,-77.5218603,False,False
+1188,"Boston, MA",42.0828353,-71.4104551,False,False
+1189,Atlantic Station Data Center,33.0049923,-96.7419717,False,False
+1190,Prime Chicago - 1601 Midway Ct.,42.025488,-87.9636996,False,False
+1191,715 Data Center,44.6326109,-90.168593,False,False
+1192,Los Angeles LAX12 Data Center,33.9156629,-118.3847254,True,False
+1193,Cleveland Data Center,41.5014349,-81.6804121,False,False
+1194,San Diego I Data Center,32.8278833,-117.1298762,True,False
+1195,DET01 Detroit Data Center,42.4476962,-83.2627269,False,False
+1196,JAX2 Jacksonville Data Center,30.2731664,-81.6138686,False,False
+1197,Worcester 1 Data Center,39.6614424,-75.7786039,False,False
+1198,New York 8th Ave Data Center,40.7414688,-74.0033873,False,False
+1199,Los Angeles BUR10 Data Center,34.1998739,-118.3438023,True,False
+1200,AQ1 - Big Byte Albuquerque Data Center PoP,35.0843417,-106.6489963,False,False
+1201,NY10 New York City Data Center,40.707398,-74.0126037,False,False
+1202, Scottsdale Data Center,33.6324227,-111.9177946,False,False
+1203,OR1 Portland Data Center,45.5666159,-122.5821208,False,False
+1204,NJ5 Secaucus Data Center,40.7834308,-74.0646678,False,False
+1205,Columbus Data Center,39.9681363,-82.9955957,False,False
+1206,Chicago LaSalle Data Center,41.8762116,-87.6314534,False,False
+1207,Anaheim Data Center,33.8316095,-117.9182179,True,False
+1208,Denver,39.6996805,-104.9869869,False,False
+1209, Fort Wayne Campus,41.0233277,-85.0337392,False,False
+1210,Edge Data Center Atlanta,33.6900488,-84.5111176,False,False
+1211,Boston BOS14 Data Center,42.3013161,-71.2190293,False,False
+1212,AT5 Norcross Data Center,33.938636,-84.2266381,False,False
+1213,CA1 Sacramento Data Center,38.6504135,-121.4893549,True,False
+1214,Houston 1 Data Center,29.7493334,-95.4723074,False,False
+1215,Atlanta Data Center,33.9009825,-84.4530719,False,False
+1216,Import Campus,38.9961838,-77.4740854,False,False
+1217,Jacksonville Data Center,30.2164451,-81.5820917,False,False
+1218,Jersey City Data Center,40.7264182,-74.0337508,False,False
+1219,Phoenix Data Center,33.4516604,-112.0750496,False,False
+1220,New York Data Center,40.7268681,-74.0077026,False,False
+1221,Las Vegas - Downtown Data Center,36.1683238,-115.143059,False,False
+1222,MEM1 - Memphis Data Center,35.2031004,-89.8085995,False,False
+1223,6685 Crosby Court,40.1035735,-83.1997867,False,False
+1224,bigbyte,35.0845078,-106.6489333,False,False
+1225,DEN2 (Denver) Englewood Data Center Campus,39.5609491,-104.8306871,False,False
+1226,MI1 - MI1 Data Center PoP,25.7823647,-80.1931295,False,False
+1227,Prime Sacramento - 2408 AK Street,38.6426582,-121.4068614,True,False
+1228,New Jersey Data Center,40.7826678,-74.0771829,False,False
+1229,6655 Crosby Court,40.1006772,-83.1991312,False,False
+1230,Nashville 1 Data Center,36.1024587,-86.7556221,False,False
+1231,Downtown Portland Data Center 1 - (PTL),45.5212203,-122.6818359,False,False
+1232,Louisville 3 Data Center,38.2458569,-85.7580474,False,False
+1233,IAD1-B Sterling Data Center,39.0239067,-77.4152049,False,False
+1234,"Cyxtera SC4, SC5, SC9 Data Center",37.3975726,-121.9812577,True,True
+1235,SAT2 San Antonio Data Center,29.4709312,-98.6729514,False,False
+1236,MCI2 Pine Ridge Data Center,38.975257,-94.7089203,False,False
+1237,"DAL04 Dallas, TX",32.7782042,-96.7989116,False,False
+1238,Madison Data Center,43.0733359,-89.3869956,False,False
+1239,MIWI1 Wells Building Data Center,43.0390402,-87.9070463,False,False
+1240,Miami,25.7616798,-80.1917902,False,False
+1241,"The Hannibal, Ohio Data Center Campus",39.7039028,-80.8489647,False,False
+1242,NA1 - Flexential Franklin TN Data Center PoP,35.9198096,-86.8156402,False,False
+1243,Silver Spring Data Center,39.0585695,-76.9643299,False,False
+1244,Cleveland Data Center,41.5067004,-81.6830495,False,False
+1245,Boston Data Center,42.3371567,-71.5949274,False,False
+1246,Raleigh Data Center,35.7250938,-78.6624775,False,False
+1247,DTW02 - FNSI - Detroit Data Center,42.5596388,-83.1931993,False,False
+1248,Reading Data Center,40.3813197,-75.9820247,False,False
+1249,LGA1 - Downtown New York City Data Center,40.7176643,-74.0083332,False,False
+1250,SDG01 San Diego Data Center,32.8415643,-117.1697638,True,False
+1251,Miami MIA10 Data Center,25.7758686,-80.1931295,False,False
+1252,Austin Data Center,30.2610165,-97.7221365,False,False
+1253,"DAL07 Dallas, TX",33.0087013,-96.6881484,False,False
+1254,Washington DC Data Center,38.904846,-77.0328568,False,False
+1255,Newark,39.6127529,-75.7614126,False,False
+1256,LAX-600W7 Data Center,34.0478914,-118.2401423,True,False
+1257,Cyxtera SC8 Data Center,37.3985804,-121.9809023,True,True
+1258,Louisiana Data Center,30.4522552,-91.1878824,False,False
+1259,New Castle Delaware Data Center,39.6870316,-75.5745058,False,False
+1260,Minneapolis Data Center,44.778828,-93.4619823,False,False
+1261,Bellingham Data Center,48.7592103,-122.5035611,False,False
+1262,Miami MIA-11 Data Center,25.7975351,-80.2301222,False,False
+1263,SLC1 510 Technology Ave Data Center,40.326235,-111.681642,False,False
+1264,Greenville GSP1 Data Center,34.806553,-82.345891,False,False
+1265,Santa Clara Data Center (SJC3),37.3780289,-121.9541545,True,True
+1266,Oklahoma Data Center,35.4664822,-97.6493017,False,False
+1267,ABQ1-B Albuquerque Data Center,35.0865452,-106.6517403,False,False
+1268,NOG1 Nogales Data Center,31.3348265,-110.943748,False,False
+1269,Cincinnati II Data Center,39.1058513,-84.5365697,False,False
+1270,Palmetto Data Center,33.5202656,-84.6257797,False,False
+1271,South Seattle Data Center - (TUK),47.494136,-122.2944098,False,False
+1272,IAD4 Washington DC Data Center,38.9506307,-77.3645408,False,False
+1273,Bethlehem Data Center,40.6703514,-75.3749382,False,False
+1274,MSP4 Downtown Minneapolis Data Center,44.9714084,-93.2545804,False,False
+1275,25410 Sutton Bay,38.9149923,-77.4789514,False,False
+1276,Lincoln Data Center,40.8127018,-96.7023498,False,False
+1277,New York Data Center,40.752954,-73.978528,False,False
+1278,Seattle Data Center (SEA1),47.6194455,-122.3481104,False,False
+1279,NOVA Data Center,38.9893002,-77.4489528,False,False
+1280,75250 Gar Swanson,45.8594086,-119.6080158,False,False
+1281,11515 Grooms Rd Data Center,39.2776003,-84.3695267,False,False
+1282,AT1 - DRT ATL14 Data Center PoP,33.7615051,-84.3914096,False,False
+1283,AU1 - Data Foundry Data Center PoP,30.2150888,-97.695004,False,False
+1284,Chicago CH1 Data Center,41.9942563,-87.9619655,False,False
+1285,Edged Kansas City Data Center,39.1567838,-94.4640779,False,False
+1286,SEA2 Seattle Data Center,47.4945049,-122.244307,False,False
+1287,Rippee Campus,45.845553,-119.6590902,False,False
+1288,Maiden - USA,35.5874982,-81.2305543,False,False
+1289,Mount Pleasant,42.669023,-87.8956111,False,False
+1290,"HOU04 Houston, TX",29.7628028,-95.3690073,False,False
+1291,MSP1 West Twin Cities Data Center,44.862749,-93.3305495,False,False
+1292,Albany 1 Data Center,42.661279,-73.747738,False,False
+1293,SMF1 Sacramento Rancho Cordova Data Center,38.5944386,-121.2681374,True,False
+1294,Providence 2,41.8174667,-71.4277449,False,False
+1295,SLC4 Granite Point Data Center,40.481315,-111.90496,False,False
+1296,BOS1 Needham Data Center,42.3013161,-71.2190293,False,False
+1297,LAX5 Los Angeles Data Center,34.0473496,-118.257596,True,False
+1298,"Data Center Santa Ana, CA (SNA1)",33.7299136,-117.8519621,True,False
+1299,IAD2-A Sterling Data Center,38.9844593,-77.423835,False,False
+1300,Phoenix 1 Data Center,33.2748503,-111.8869478,False,False
+1301,Downtown Data Center  - ALB1,42.6493643,-73.7526798,False,False
+1302,IAD4-B Ashburn Data Center,39.0217301,-77.4527198,False,False
+1303,JAX1 Jacksonville Data Center,30.3313752,-81.6623217,False,False
+1304,IAD24 Manassas,38.7903682,-77.539998,False,False
+1305,Data Center Secaucus NJ (EWR1),40.7875563,-74.0680457,False,False
+1306,Modesto 1 Data Center,37.6453634,-121.0002234,True,False
+1307,Virginia Mallory Campu,38.9043822,-77.4526046,False,False
+1308,Boise Data Center,43.5966383,-116.1757359,False,False
+1309,Los Angeles Data Center,34.0483363,-118.2550835,True,False
+1310,New Orleans Data Center,29.9489688,-90.0700962,False,False
+1311,Livestock Campus,45.7978285,-119.366617,False,False
+1312,Boston Data Center,42.3781271,-71.0815744,False,False
+1313,TPA2 Tampa Data Center,28.0048878,-82.3583348,False,False
+1314,PDX67,45.9051911,-119.3256634,False,False
+1315,Houston,29.84406,-95.560354,False,False
+1316,Chicago Wells Data Center,41.8725857,-87.6332523,False,False
+1317,Denver Data Center,39.6305889,-104.8968197,False,False
+1318,Tulsa Data Center,36.1532977,-95.9891953,False,False
+1319,Red Oak 1 Data Center,32.5390102,-96.8053847,False,False
+1320,73577 Lewis,45.852211,-119.6298804,False,False
+1321,Grand Rapids Data Center,42.914797,-85.569371,False,False
+1322,TPA1 Tampa Data Center,28.01986,-82.5247563,False,False
+1323,Phoenix Data Center,33.3567155,-111.6352485,False,False
+1324,LAS01 Las Vegas Data Center,36.0652248,-115.1308293,False,False
+1325,Houston Data Center,29.9440865,-95.4164084,False,False
+1326,San Diego II Data Center,32.8971493,-117.2010501,True,False
+1327,Tampa Data Center,27.9489863,-82.4570254,False,False
+1328,NJDC1 - New Jersey Data Center,40.8299467,-74.126657,False,False
+1329,DAY-01 Springboro Data Center,39.5910931,-84.236385,False,False
+1330,St. Louis - Olive Data Center,38.629757,-90.196398,False,False
+1331,SV7 Silicon Valley Data Center,37.3764727,-121.9728709,True,True
+1332,PDX1 Hillsboro Data Center,45.5578346,-122.916869,False,False
+1333,Ann Arbor Data Center,42.2120241,-83.7409141,False,False
+1334,Project Ginger West,41.5350307,-93.8653015,False,False
+1335,85 Tenth Avenue Data Center,40.7432086,-74.0079542,False,False
+1336,CLT1 - Flexential Charlotte South Data Center PoP,35.1353747,-80.9369545,False,False
+1337,CHI1 Chicago Data Center,42.0010976,-87.9548634,False,False
+1338,Downtown Seattle Data Center,47.6143474,-122.3388835,False,False
+1339,Seattle 1 Data Center,47.619054,-122.336393,False,False
+1340,Philadelphia Data Center,39.9623477,-75.1639321,False,False
+1341,Headquarters,34.697877,-82.943112,False,False
+1342,LADC1 - Los Angeles Data Center,34.048046,-118.255602,True,False
+1343,Omaha Data Center,41.180701,-96.084974,False,False
+1344,"310 The Bridge Street, Huntsville",34.716181,-86.6718959,False,False
+1345,Newton Campus,40.0916476,-82.7289072,False,False
+1346,75288 Lewis,45.8497264,-119.6085788,False,False
+1347,Dallas Data Center,32.8961438,-96.8985286,False,False
+1348,"WDC06 Ashburn, VA",39.0437567,-77.4874416,False,False
+1349,Texas 1 Data Center,30.1996161,-97.7140804,False,False
+1350,Manchester 1 Data Center,38.9664976,-123.68748,True,False
+1351,"CTP-01 Campus, Richmond, VA",37.3607799,-77.32734,False,False
+1352,Sacramento Data Center,38.7433211,-121.2340647,True,False
+1353,DAL1 Dallas Data Center,32.8379029,-96.8784099,False,False
+1354,AU2 - DRT Austin Data Center PoP,30.212073,-97.6959423,False,False
+1355,"DAL08 (Federal) Dallas, TX",32.800748,-96.819412,False,False
+1356,Atlanta Data Center,33.9279147,-84.481824,False,False
+1357,Indianapolis North Data Center,39.870395,-86.2368957,False,False
+1358,SEA1 Seattle Data Center,47.6143408,-122.3389294,False,False
+1359,Arizona Data Center,33.3322739,-111.9579315,False,False
+1360,Boston BOS16 Data Center,42.3022673,-71.2195771,False,False
+1361,Albany 2 Data Center,42.6563144,-73.7630925,False,False
+1362,KEN1 Ziply Kennewick WA Data Center PoP,46.2129472,-119.1871985,False,False
+1363,New York Data Centre,40.717729,-74.0083059,False,False
+1364,Smith Campus,39.0236006,-77.4637973,False,False
+1365,PhillyDC3 - Philadelphia Data Center,40.6749241,-75.3781195,False,False
+1366,Austin 2,30.2059898,-97.6978126,False,False
+1367,Silicon Valley One Data Center,37.3720239,-121.987566,True,True
+1368,Rockland Data Center,42.1662946,-70.8982991,False,False
+1369,Dallas Data Center (DAL6),33.0155737,-96.7686386,False,False
+1370,73579 Lewis,45.85085,-119.6305424,False,False
+1371,2560 Beech Rd,40.0940187,-82.7469004,False,False
+1372,Louisville 1 Data Center,38.2431452,-85.7661038,False,False
+1373,DFW6 - Dallas Love Field Data Center,32.8385525,-96.8650832,False,False
+1374,PHL1 - Philadelphia Data Center,39.9597186,-75.1615688,False,False
+1375,"Davenport, IA",41.5236437,-90.5776367,False,False
+1376,MCC Campus United States - Northern VA,38.7185189,-77.4976292,False,False
+1377,Los Angeles 1 Data Center,33.8890797,-118.3695955,True,False
+1378,Houston Data Center,30.3777017,-95.6688032,False,False
+1379,us-west-2,33.6873393,-117.8487271,True,False
+1380,LV1 - Switch Las Vegas Data Center PoP,36.0598107,-115.210221,False,False
+1381,SFO3-A Sunnyvale Data Center,37.3720552,-121.9859667,True,True
+1382,PDX69,45.9051911,-119.3256634,False,False
+1383,Uptown Data Center - ALB3,42.6860238,-73.8425874,False,False
+1384,Portland - Hillsboro 4 Data Center,45.555183,-122.9390564,False,False
+1385,SV1 San Jose Silicon Valley Data Center,37.3341698,-121.891703,True,True
+1386,Oklahoma City 4121 Perimeter Center Data Center,35.5142245,-97.596767,False,False
+1387,DFW2 Dallas Data Center,32.800748,-96.819412,False,False
+1388,SAT5 San Antonio Data Center,29.4189881,-98.7876189,False,False
+1389,Dallas Data Center,33.138618,-96.6573866,False,False
+1390,Columbus Ohio Data Center,40.115757,-83.002414,False,False
+1391,DFW1 Dallas Data Center,32.8961438,-96.8985286,False,False
+1392,DC-6 9751 Hornbaker Data Center,38.7440579,-77.5298564,False,False
+1393,LADC3 - Los Angeles Data Center,34.0473496,-118.257596,True,False
+1394,Austin Data Center,30.2059251,-97.6979098,False,False
+1395,LA2 Los Angeles Data Center,34.0472718,-118.2571581,True,False
+1396,SV14 Silicon Valley Data Center,37.3749528,-121.9888098,True,True
+1397,RIC01 Richmond Data Center,37.6388824,-77.4677111,False,False
+1398,Coresite LA1 Data Center,34.0479152,-118.2557059,True,False
+1399,Casper Wyoming - Data Center of the Rockies,42.8600946,-106.3356697,False,False
+1400,Virginia Beach Data Center,36.8155443,-76.0659504,False,False
+1401,Cyxtera LA1 Data Center,33.9177636,-118.3862686,True,False
+1402,PhillyDC1 - Philadelphia Data Center,40.5442354,-75.6557184,False,False
+1403,SEA1 - Seattle Data Center,47.4931201,-122.2937124,False,False
+1404,Compass PHX II Campus,33.5799296,-112.3245064,False,False
+1405,VA-4 - Northern Virginia Data Center,38.7747607,-77.5433777,False,False
+1406,Northern Virginia Data Center,39.0158327,-77.4598682,False,False
+1407,"DAL02/06 Dallas, TX",32.7911136,-96.8148345,False,False
+1408,EWR2-D Weehawken Data Center,40.7596891,-74.0275009,False,False
+1409,SV1 Santa Clara Data Center,37.3654305,-121.9617379,True,True
+1410,Los Angeles Data Center,34.0486245,-118.2574589,True,False
+1411,Albany Washington Ave Data Center,42.6563144,-73.7630925,False,False
+1412,IAD3-A Dulles Data Center,38.9808368,-77.4444093,False,False
+1413,New Jersey Data Center,40.7849976,-74.0761263,False,False
+1414,Jacksonville Data Center US-South 02,30.2164451,-81.5820917,False,False
+1415,ChicagoDC4 Data Center,41.854051,-87.9209165,False,False
+1416,Dallas Data Center,32.8081119,-96.8570454,False,False
+1417,Doral Data Center,25.8079494,-80.3286655,False,False
+1418,ChicagoDC2 Data Center,41.8742232,-87.629965,False,False
+1419,Pittsburgh Data Center,40.4340563,-79.8728691,False,False
+1420,"YLO-02 YLO-01Chicago Campus, IL",42.323887,-88.1477423,False,False
+1421,"WDC03 (Federal) Ashburn, VA",39.0437567,-77.4874416,False,False
+1422,NA1 - 365 Data Centers Nashville Data Center PoP,36.1626887,-86.7786332,False,False
+1423,IDA1 - Ziply Idaho Data Center PoP,47.6964966,-116.7875369,False,False
+1424,HOU2 - Netrality Houston Data Center PoP,29.7535347,-95.3657087,False,False
+1425,Zimcom Office,39.0688119,-84.3532492,False,False
+1426,Bellevue 1 Data Center,41.1854839,-95.9360587,False,False
+1427,ATL2 Atlanta Data Center,33.7554648,-84.3914602,False,False
+1428,2540-2580 Beech South,40.0948753,-82.7480748,False,False
+1429,Lyle Creek Data Center,35.727321,-81.205876,False,False
+1430,Buffalo Data Center II,43.1675527,-78.7517314,False,False
+1431,"SV1, SV5 Data Center",37.2415378,-121.783474,True,False
+1432,Chicago Federal St Data Center,41.8731865,-87.6299081,False,False
+1433,SEA1 Downtown Seattle Data Center,47.6143474,-122.3388835,False,False
+1434,IAD3 Washington DC Data Center,38.950656,-77.364582,False,False
+1435,2580 Beech Rd,40.0948753,-82.7480748,False,False
+1436,Catawba County Data Center,35.7014246,-81.1565612,False,False
+1437,Sioux Falls - West Data Center,43.6060591,-96.8102081,False,False
+1438,Washington DC Data Center,39.0254661,-77.4586382,False,False
+1439,Seattle Data Center,47.4931201,-122.2937124,False,False
+1440,Louisville - East Data Center,38.27718,-85.5072266,False,False
+1441,AUS1 Austin Data Center,30.2162764,-97.6923322,False,False
+1442,Dulles Campus,38.9906993,-77.4488273,False,False
+1443,DCA2 McLean Data Center,38.9222964,-77.2273149,False,False
+1444,ATL1 Atlanta Data Center,34.0360702,-84.0638379,False,False
+1445,Edge Data Center Austin,30.2790322,-97.7602818,False,False
+1446,DE1 Englewood Data Center,39.5873328,-104.8762016,False,False
+1447,GA1 - Atlanta Data Center,33.9255576,-84.4816563,False,False
+1448,Santa Clara Data Center,37.3926408,-121.9266616,True,True
+1449,Asheville Data Center,35.4881539,-82.5580616,False,False
+1450,Northern Virginia IAD40 Data Center,39.0079091,-77.4677311,False,False
+1451,Value Way Data Center,40.045692,-82.951533,False,False
+1452,CyrusOne  Wappingers Falls Data Center,41.5991484,-73.8821513,False,False
+1453,"HOU01 Houston, TX",29.9432273,-95.3970886,False,False
+1454,Lynnwood Data Center,47.8225022,-122.2894752,False,False
+1455,West Palm Beach 1 Data Center,26.683543,-80.0551513,False,False
+1456,CoreSite LA1 (One Wilshire) data center Los Angeles,34.0479152,-118.2557059,True,False
+1457,Englewood Data Center,39.9654945,-105.1243663,False,False
+1458,Atlanta Data Center,33.755851,-84.3912428,False,False
+1459,San Antonio (SN7) - Texas,29.4804828,-98.6966982,False,False
+1460,SJ1 San Jose Data Center,37.3341801,-121.8917214,True,True
+1461,Silicon Valley 3 Data Center,37.2416206,-121.783222,True,False
+1462,Jersey City Data Center,40.718922,-74.0423162,False,False
+1463,Chicago 1 Data Center,41.8528897,-87.6367104,False,False
+1464,"Lenoir, North Carolina",35.9224326,-81.5428081,False,False
+1465,DFW2-A Allen Data Center,33.094894,-96.68326,False,False
+1466,Quail Campus,38.9480252,-77.5591537,False,False
+1467,Chicago ORD14 Data Center,41.9286176,-87.8587751,False,False
+1468,JAX01 Jacksonville Data Center,30.2542899,-81.6041259,False,False
+1469,Minneapolis Morquette Ave Data Center,44.9808983,-93.2675823,False,False
+1470,TU1 - Involta Tucson Data Center PoP,32.1721388,-110.9538372,False,False
+1471,ChicagoDC3 Data Center,42.078161,-87.9235215,False,False
+1472,IAD4-A Ashburn Data Center,39.021934,-77.453287,False,False
+1473,Chicago Data Center,42.0010976,-87.9548634,False,False
+1474,SFDC1 - San Francisco Data Center,37.7233428,-122.3978233,True,False
+1475,Atlanta Data Center,33.755851,-84.3912428,False,False
+1476,Northern Virginia IAD12 Data Center,39.002117,-77.4832811,False,False
+1477,MIA1 Miami Data Center,25.782648,-80.193157,False,False
+1478,Telehouse Chelsea Data Center,40.7433831,-74.007967,False,False
+1479,DCA2 - McLean Data Center,38.9222964,-77.2273149,False,False
+1480,Houston 2 Data Center,29.945179,-95.4242328,False,False
+1481,Los Angeles LAX11 Data Center,33.9177324,-118.3863261,True,False
+1482,28201 Van Dyke Avenue,42.5000694,-83.0328318,False,False
+1483,Crosby Campus,40.0998972,-83.1990588,False,False
+1484,Los Angeles Data Center,34.0483363,-118.2550835,True,False
+1485,Santa Clara 1 Data Center,37.3770186,-121.9520215,True,True
+1486,PO1 - Pittock Bldg 1547 Portland Data Center PoP,45.5214429,-122.6805969,False,False
+1487,Burlington Data Center,44.4502079,-73.1275173,False,False
+1488,DE3 - Flexential Aurora Data Center PoP,39.6614846,-104.8495192,False,False
+1489,Dumfries Rd & Colchester Park,38.6300375,-77.415171,False,False
+1490,New Orleans 2 Data Center,29.9505271,-90.0768582,False,False
+1491,Newark (DE) 1 Data Center,39.659876,-75.7802388,False,False
+1492,LADC2 - Los Angeles Data Center,34.0492187,-118.2570021,True,False
+1493,IAD1-A Sterling Data Center,39.0233041,-77.4132054,False,False
+1494,"San Diego, California",32.9884186,-117.0731695,True,False
+1495,Dallas (Carrollton),32.9920341,-96.9303347,False,False
+1496,AT2 - Flexential Alpharetta Data Center PoP,34.0871601,-84.2523456,False,False
+1497,Bethlehem Technology Park DC19,38.778703,-77.537466,False,False
+1498,Chicago Data Center,41.8024221,-88.0946592,False,False
+1499,CL1 Cleveland Data Center,41.5067004,-81.6830495,False,False
+1500,8158 Sudley,38.7932549,-77.4799147,False,False
+1501,Wiseman Boulevard,29.475684,-98.681431,False,False
+1502,Dublin Data Center,40.0931852,-83.1335946,False,False
+1503,NYC Data Center,40.717729,-74.0083059,False,False
+1504,Phoenix-North Mountain Data Center,33.5644469,-112.1120033,False,False
+1505,725 S. Wells St. Data Center,41.8725857,-87.6332523,False,False
+1506,Boston - Andover Data Center,42.685693,-71.208694,False,False
+1507,LAS1 Las Vegas Data Center,36.1686472,-115.1435685,False,False
+1508,MAD01 Madison Data Center,43.0488347,-89.2975589,False,False
+1509,vXchnge Nashville TN01 Data Center,36.1626255,-86.7762776,False,False
+1510,Fresno Data Center,36.8491784,-119.7955732,True,False
+1511,ATL1 Atlanta Data Center,33.7554591,-84.3914507,False,False
+1512,Los Angeles Data Center,34.0479889,-118.2555679,True,False
+1513,Dallas Fort Worth Data Center,32.9796069,-97.2524048,False,False
+1514,Austin 3,30.2068418,-97.7010928,False,False
+1515,60590 Decatur Rd Data Center,41.9157969,-85.9723778,False,False
+1516,SEA3 Seattle Data Center,47.6194455,-122.3481104,False,False
+1517,BOS2 Somerville Data Center,42.376501,-71.0798615,False,False
+1518,IAD2 Ashburn VA,39.016494,-77.4592617,False,False
+1519,Washington Data Center,38.9033897,-77.0406884,False,False
+1520,Southfield Data Center NW (DC2),42.4670347,-83.2350006,False,False
+1521,Louisville,38.2370691,-85.7738619,False,False
+1522,The Data Ranch,30.1996161,-97.7140804,False,False
+1523,WA. DC. Washington Data Center,38.9028647,-77.0290877,False,False
+1524,IAD1-C Sterling Data Center,39.0247673,-77.4125093,False,False
+1525,P1 Phoenix Data Center,33.6846458,-112.0981242,False,False
+1526,New York 2 Data Center,40.7109534,-74.0014132,False,False
+1527,PDX112,45.8564273,-119.6223997,False,False
+1528,Quasar Data Center,29.760042,-95.362112,False,False
+1529,PhillyDC2 - Philadelphia Data Center,40.1218007,-75.4210111,False,False
+1530,Phoenix Data Center,33.4403014,-112.375481,False,False
+1531,Royal Oak Data Center,42.5335149,-83.1774782,False,False
+1532,DC21 Washington DC IBX Data Center,39.011982,-77.454134,False,False
+1533,SV8 Silicon Valley Data Center,37.3771996,-121.9717215,True,True
+1534,Ashburn 3 Data Center,39.0222233,-77.4505414,False,False
+1535,Louisville 2 Data Center,38.2455099,-85.7632201,False,False
+1536,MIN1 Minneapolis Data Center,44.9714084,-93.2545804,False,False
+1537,LAX4-A Hawthorne Data Center,33.9243863,-118.3207084,True,False
+1538,IAD1-E Sterling Data Center,39.0247673,-77.4125093,False,False
+1539,Romulus Data Center,43.0042946,-77.4731549,False,False
+1540,Virginia Data Center,38.9093084,-77.4722688,False,False
+1541,Dallas DFW17 Data Center,32.9672275,-96.7133702,False,False
+1542,Orlando 3 Data Center,28.4638793,-81.4180254,False,False
+1543,Fresno 2 Data Center,36.8480514,-119.795347,True,False
+1544,Dallas DFW29 Data Center,32.9672132,-96.7106402,False,False
+1545,365 St and Seneca Ave Data Center,41.5103956,-93.9255493,False,False
+1546,CoreSite LA2 data center Los Angeles,34.0581033,-118.2353742,True,False
+1547,5959 Corporate Dr Data Center,29.7132336,-95.5514019,False,False
+1548,CL2 Columbus Data Center,39.9681399,-82.9948649,False,False
+1549,DEN1-A Highlands Ranch Data Center,39.5499106,-105.0333832,False,False
+1550,LAX3-B Irvine Data Center,33.6873393,-117.8487271,True,False
+1551,DFW4 Dallas Data Center ,32.9821477,-96.6574648,False,False
+1552,San Francisco Data Center,37.3724282,-121.9736174,True,True
+1553,MIA1 Miami Data Center,25.7758686,-80.1931295,False,False
+1554,Ashburn VA2 Virginia Data Center,38.9939842,-77.4315599,False,False
+1555,BOS-1 Boston Data Center,42.3404242,-71.6398826,False,False
+1556,Portland Data Center 3 - (PTL3),45.4756077,-122.7761349,False,False
+1557,Orlando 2 Data Center,28.5270202,-81.3851781,False,False
+1558,Baltimore Data Center,39.2903848,-76.6121893,False,False
+1559,LA3 Data Center,33.9263042,-118.3940673,True,False
+1560,ORD1-D Chicago Data Center,41.8536135,-87.6185443,False,False
+1561,Ridgelands Data Center,32.4373488,-90.1472316,False,False
+1562,3199 Pilot Knob Rd,44.8427894,-93.169162,False,False
+1563,IAD2-B Sterling Data Center,38.98359,-77.4240889,False,False
+1564,Hillcrest,36.7707014,-78.1792434,False,False
+1565,LDO1 Laredo Data Center,27.690588,-99.449913,False,False
+1566,Minneapolis 2 Data Center,44.988768,-93.2766521,False,False
+1567,EWR1 Data Center,40.7368442,-74.1734023,False,False
+1568,ATL3 Atlanta Data Center,33.7554648,-84.3914602,False,False
+1569,LAX1 Los Angeles Data Center,33.9166,-118.3831698,True,False
+1570,PH1 Philadelphia Data Center,39.9596208,-75.1610205,False,False
+1571,Chicago One Data Center,41.9758817,-87.9645681,False,False
+1572,Sioux Falls Data Center,43.4966352,-96.7856688,False,False
+1573,Bethlehem Technology Park DC20,38.780235,-77.534435,False,False
+1574,MNZ02,38.7955148,-77.5346345,False,False
+1575,Dallas Data Center US-South 01,33.138618,-96.6573866,False,False
+1576,Boston DC1 Data Center,42.3131877,-71.5783216,False,False
+1577,NETdepot - San Francisco,37.4898965,-121.9310449,True,False
+1578,NYC1 New York Data Center,40.7176643,-74.0083332,False,False
+1579,Waterbury Data Center,41.5544339,-73.0412195,False,False
+1580,CLT2 - Flexential Charlotte North Data Center PoP,35.3297395,-80.765867,False,False
+1581,Los Angeles Data Center (Wilshire Blvd),34.061086,-118.2933151,True,False
+1582,Dallas DAL-13 Data Center,32.800748,-96.819412,False,False
+1583,IAH2 Houston Data Center,29.9452456,-95.4242298,False,False
+1584,JAX2 Edge Data Center,30.104372,-81.5209945,False,False
+1585,DEN1 Englewood Data Center,39.5590045,-104.8383479,False,False
+1586,SFO2 San Francisco Data Center,37.7227846,-122.3978458,True,False
+1587,LA1 - Los Angeles Data Center,34.0483363,-118.2550835,True,False
+1588,Dallas Data Center,32.9920341,-96.9303347,False,False
+1589,SALEM-NH,42.7631305,-71.2418375,False,False
+1590,New York Data Center,40.7177228,-74.0082994,False,False
+1591,Dallas TX1 Data Center,32.9819384,-96.6578315,False,False
+1592,KCM-01 Kansas City Data Center,39.0101076,-94.5041266,False,False
+1593,DFW2 Dallas Data Center,32.800748,-96.819412,False,False
+1594,CO2 Denver Data Center,39.5589885,-104.8383603,False,False
+1595,SEA3-A Lynnwood  Data Center,47.8418376,-122.3016424,False,False
+1596,Southfield Data Center W (DC3),42.4668622,-83.234666,False,False
+1597,San Francisco,37.7793699,-122.3940731,True,False
+1598,Ashburn 2,39.0154783,-77.4817204,False,False
+1599,Silver Spring Data Center,38.9906657,-77.026088,False,False
+1600,Chicago I Data Center,42.0023906,-87.9500745,False,False
+1601,Fadeley & Woodside Campus,38.9482707,-77.5199988,False,False
+1602,Edged Dallas Data Center,32.8178557,-96.9172904,False,False
+1603,"Data Center Chappaqua, NY (JFK2)",41.1791664,-73.7545733,False,False
+1604,NJ11 Princeton Data Center,40.3253245,-74.6389788,False,False
+1605,"SEA01 Seatlle, WA",47.4918832,-122.2897923,False,False
+1606,RAL1 - Tierpoint Raleigh Data Center PoP,35.854359,-78.5970222,False,False
+1607,Omaha - Bellevue Data Center,41.1780405,-95.9269928,False,False
+1608,New York 1 Data Center,40.7411092,-74.0022032,False,False
+1609,MegaGate Data Center,31.319492,-89.349849,False,False
+1610,South Eastern Wyoming - Cheyenne Data Center,41.1758336,-104.82786,False,False
+1611,Cincinnati Data Center,39.1031182,-84.5120196,False,False
+1612,Sacramento 1 Data Center,38.586874,-121.5303097,True,False
+1613,Keene Data Center,42.9253687,-72.2678324,False,False
+1614,LAX03 Data Center,33.9263042,-118.3940673,True,False
+1615,ATL2 Norcross Data Center,33.9547625,-84.1986451,False,False
+1616,SL1 - Flexential SLC Data Center PoP,40.6854862,-111.885049,False,False
+1617,Willard Road (Land),38.9285538,-77.4868542,False,False
+1618,Seattle SEA-11 Data Center,47.4931201,-122.2937124,False,False
+1619,"Data Center Los Angeles, CA (LAX2)",34.04728,-118.25685,True,False
+1620,Ashburn VA1 Virginia Data Center,39.0163627,-77.4590225,False,False
+1621,6950 Columbia Gateway Drive,39.1806633,-76.8007038,False,False
+1622,Dallas Data Center,32.7872315,-96.794157,False,False
+1623,CH1 Chicago Data Center,41.8709147,-87.6401696,False,False
+1624,Medina DC1,41.1384623,-81.7005967,False,False
+1625,GRV01 Data Center,34.806553,-82.345891,False,False
+1626,SE2 - Tierpoint Seattle Data Center PoP,47.6194455,-122.3481104,False,False
+1627,"Melbourne, FL",28.2591832,-80.6949009,False,False
+1628,"Data Center Honolulu, HI (HNL1)",21.3357608,-157.9178828,False,False
+1629,TN-1 Data Center,35.0629714,-89.7861257,False,False
+1630,AUS3 Austin Data Center,30.2122658,-97.6957673,False,False
+1631,SV4 Silicon Valley Data Center,37.3762075,-121.9706838,True,True
+1632,Kansas Data Center,38.9096317,-94.6732128,False,False
+1633,Miami Data Center,25.7616798,-80.1917902,False,False
+1634,Tulsa - State Farm Data Center,36.0963343,-95.8404385,False,False
+1635,TeirPoint - Center Park DC1 Data Center,35.173088,-80.927807,False,False
+1636,Sterling,39.0243505,-77.4340821,False,False
+1637,Chicago Data Center,41.8784664,-87.6345246,False,False
+1638,Dallas Data Center,32.7782096,-96.798684,False,False
+1639,Dallas DAB (DAL II) Date Center,32.9801074,-96.8536945,False,False
+1640,New York Data Center,42.8864468,-78.8783689,False,False
+1641,Ashburn 2 Data Center,39.015023,-77.4586097,False,False
+1642,Fremont 1 Data Center,37.4898965,-121.9310449,True,False
+1643,Prime Phoenix - Lower Buckeye #2,33.4206075,-112.3183798,False,False
+1644,CHI2 Chicago Data Center,41.9286176,-87.8587751,False,False
+1645,MIA1 (Terremark NAP) Miami Data Center,25.782648,-80.193157,False,False
+1646,2301 Maguire Data Center,38.9235064,-92.2883573,False,False
+1647,Charlotte,35.1937622,-80.9384854,False,False
+1648,MA1 Boston Data Center,42.3554717,-71.0604917,False,False
+1649,NY11 New York City Data Center,40.6841022,-73.9678042,False,False
+1650,Arizona Data Center,33.3678084,-111.6360823,False,False
+1651,PowerHouse Grand Prairie,32.7459645,-96.9977846,False,False
+1652,Chicago 4 Data Center,41.9270174,-87.8580281,False,False
+1653,San Francisco Data Center,37.7244541,-122.3989633,True,False
+1654,One Market Center,39.2917681,-76.620063,False,False
+1655,Clubber & Prediction Campus,38.917283,-77.4950309,False,False
+1656,Missouri Data Center,38.6464799,-90.337796,False,False
+1657,Quest Ashburn Data Center,39.0164235,-77.459028,False,False
+1658,"Data Center Emeryville, CA (OAK1)",37.8467597,-122.2927228,True,False
+1659,OpenColo - SC1,37.3788879,-121.9560323,True,True
+1660,Providence 3,41.8177855,-71.4291479,False,False
+1661,SD1 - TierPoint Sioux Falls SD Data Center PoP,43.5960354,-96.7168743,False,False
+1662,SV11 Silicon Valley IBX Data Center,37.242022,-121.7845084,True,False
+1663,Ontario CA Data Center,34.066844,-117.568233,True,False
+1664,PDX2 Hillsboro Data Center,45.547609,-122.892017,False,False
+1665,Columbus OH Data Center,39.9668781,-82.9926149,False,False
+1666,New York NYC-01 Data Center,40.5210834,-74.3473835,False,False
+1667,"Scottsdale, Arizona",33.6203073,-111.8808604,False,False
+1668,"Data Center Los Angeles, CA (LAX16)",34.0479783,-118.2557169,True,False
+1669,CLP Campus United States - Northern VA,38.4628469,-77.975272,False,False
+1670,SV1 Sunnyvale Data Center,37.3720711,-121.9874965,True,True
+1671,Dallas 3 Data Center,32.8007033,-96.8191899,False,False
+1672,"CoreSite VA1 Reston, Virginia Data Center",38.9506307,-77.3645408,False,False
+1673,SEA2 Seattle Data Center,47.4931201,-122.2937124,False,False
+1674,SJC1 San Jose Data Center,37.2420037,-121.7817062,True,False
+1675,San Diego 2 Data Center,32.829836,-117.134159,True,False
+1676,IAD1-F Sterling Data Center,39.0233041,-77.4132054,False,False
+1677,NYC3 - Manhattan Data Center,40.7109599,-74.0014202,False,False
+1678,LV2 - Flexential Las Vegas Data Center PoP,36.2483455,-115.1012817,False,False
+1679,Charlotte Data Center US-East 01,35.173088,-80.927807,False,False
+1680,Cleveland 1 Data Center,41.5050823,-81.6578667,False,False
+1681,MOR1 - Flexential Morrisville Data Center PoP,35.8503278,-78.8288705,False,False
+1682,FTL1 - Flexential Ft. Lauderdale Data Center PoP,26.1902642,-80.1932602,False,False
+1683,CMH1-A Columbus Data Center,40.1688659,-83.0107977,False,False
+1684,Kansas City 1 Data Center,39.1005173,-94.5824186,False,False
+1685,Silicon Valley 6 Data Center,37.7886252,-122.3906859,True,False
+1686,@Silicon Valley Data Center,37.5101524,-122.0018832,True,False
+1687,SPO1 - TierPoint SPO01/02 Spokane Data Center PoP,47.6718948,-117.0916076,False,False
+1688,Cavern LightEdge,38.9518701,-94.7895517,False,False
+1689,SCF-01 Scottsdale Data Center,33.6445574,-111.8957976,False,False
+1690,"901 Elkridge Landing Road, Linthicum Heights",39.2002537,-76.683958,False,False
+1691,CH1 Chicago Data Center,41.853678,-87.6183534,False,False
+1692,PHX-01 Phoenix Data Center,33.4544312,-111.9757238,False,False
+1693,Nebraska Data Center,41.2691475,-96.0627596,False,False
+1694,Mesa Campus,33.3504314,-111.6706104,False,False
+1695,Lynnwood Data Center,47.8225022,-122.2894752,False,False
+1696,El Paso 1 Data Center,31.7558083,-106.4935059,False,False
+1697,Culpeper Campus,38.4551336,-77.9780767,False,False
+1698,Philadelphia Data Center,39.9503063,-75.1799827,False,False
+1699,"NETdepot - Newark, NJ",40.7368442,-74.1734023,False,False
+1700,SJC2 San Jose Data Center,37.3781637,-121.9549544,True,True
+1701,ORD1 Chicago Data Center,41.8761247,-87.6316307,False,False
+1702,Illinois Data Center,42.0931017,-88.0321473,False,False
+1703,DFW3-A Dallas Data Center,32.9119147,-96.8706428,False,False
+1704,Switch SUPERNAP 7 Data Center,36.0598107,-115.210221,False,False
+1705,Miami Data Center,25.7732153,-80.1899214,False,False
+1706,Orlando Data Center,28.5383355,-81.3792365,False,False
+1707,Silicon Valley SJC11 Data Center,37.3762858,-121.9484665,True,True
+1708,MSP1 Chaska Data Center,44.8512916,-93.5995487,False,False
+1709,Buffalo Main St Data Center,42.8841121,-78.8754313,False,False
+1710,PhoenixNAP  Phoenix Data Center,33.4160099,-112.009445,False,False
+1711,SV3 Data Center,37.3882347,-121.8884572,True,True
+1712,SEA1 Seattle Data Center,47.6109736,-122.3343055,False,False
+1713,324 East Wisconsin Ave Data Center,43.039015,-87.9069263,False,False
+1714,Van Buren Data Center,33.4513908,-112.0719403,False,False
+1715,1001 Brinton Rd Data Center,40.428386,-79.873261,False,False
+1716,SLC2 2302 Presidents Drive Data Center,40.7208733,-111.9849271,False,False
+1717,AT2 Atlanta IBX Data Center,33.7554591,-84.3914507,False,False
+1718,MDC Campus United States - Northern VA,38.72298,-77.499231,False,False
+1719,"Atlanta, GA",33.7554648,-84.3914602,False,False
+1720,Atlanta Data Center,33.7614502,-84.3879278,False,False
+1721,SJC6 San Jose Data Center,37.2415906,-121.7833286,True,False
+1722,OL1 Orlando Data Center,28.5346898,-81.3803867,False,False
+1723,Colorado Data Center,39.0141737,-104.8142876,False,False
+1724,Houston Data Center - 1.0,29.7946172,-95.7448377,False,False
+1725,Los Angeles 2 Data Center,33.9156629,-118.3847254,True,False
+1726,"Buffalo, New York",42.8838442,-78.8754959,False,False
+1727,Rochester Data Center,43.0489711,-77.4667289,False,False
+1728,Wellington Campus (Bristow),38.7699368,-77.5426625,False,False
+1729,11300 NW (Miami) Data Center,25.7961266,-80.3799457,False,False
+1730,PX2 - DRT Phoenix Data Center PoP,33.4513908,-112.0719403,False,False
+1731,SL2 - Databank SLC1 Salt Lake City Data Center PoP,40.7685136,-111.8858299,False,False
+1732,Cincinnati 3 Data Center,39.104741,-84.542472,False,False
+1733,DA2 - Flexential Dallas Plano Data Center PoP,33.0074236,-96.6662845,False,False
+1734,DFW1-C Fort Worth Data Center,32.8323393,-97.0427163,False,False
+1735,Cleveland Data Center,41.3611658,-81.6325728,False,False
+1736,Silicon Valley 1 Data Center,37.3894888,-121.9621084,True,True
+1737,CH2 Chicago Data Center,41.8536135,-87.6185443,False,False
+1738,Ashburn Data Center,39.0437567,-77.4874416,False,False
+1739,Chicago CH2 Data Center,41.9941803,-87.9576785,False,False
+1740,ORD1 Downtown Chicago Loop Data Center,41.8742242,-87.629937,False,False
+1741,MIN2 Minneapolis Data Center,44.9714084,-93.2545804,False,False
+1742,SND1 - Databank San Diego Data Center PoP,32.9887808,-117.073181,True,False
+1743,EWR2 Clifton Data Center,40.830566,-74.124526,False,False
+1744,NJ6 Secaucus Data Center,40.7772608,-74.0695593,False,False
+1745,IA1 - Involta Marion IA Data Center PoP,42.0529329,-91.5542384,False,False
+1746,Seattle Data Center,47.6143474,-122.3388835,False,False
+1747,SND2 - Lightedge San Diego Data Center PoP,32.8278833,-117.1298762,True,False
+1748,NY2 - NY2 New York Data Center PoP,40.7778177,-74.0759086,False,False
+1749,LADC5 - Los Angeles Data Center,34.0474225,-118.2561798,True,False
+1750,Tucson 1 Data Center,32.2240837,-110.9689655,False,False
+1751,TAM1 - Flexential Tampa North Data Center PoP,28.0738077,-82.3683277,False,False
+1752,PIT2 - Summit Park Data Center,40.4513211,-80.1900347,False,False
+1753,MN2 - Flexential Chaska MN Data Center PoP,44.8515781,-93.5986884,False,False
+1754,Dallas Data Center,32.7865009,-96.8011911,False,False
+1755,OM1 - Lightedge Omaha NE Data Center PoP,41.1598065,-96.0256565,False,False
+1756,"7000 Redstone Gateway, Huntsville",34.6988755,-86.6790165,False,False
+1757,"Washington, DC (IAD1)",38.7769866,-77.546261,False,False
+1758,SJ2 San Jose Data Center,37.2415906,-121.7833286,True,False
+1759,JCK1 Jacksonville Data Center,30.331439,-81.6626212,False,False
+1760,"Data Center Boston, MA (BOS1)",42.3779712,-71.0803289,False,False
+1761,Beltsville Data Center,39.0525938,-76.9243915,False,False
+1762,ORM1 Data Center,40.2761272,-111.6754567,False,False
+1763,BOS4-A Watertown Data Center,42.3650015,-71.1597259,False,False
+1764,MIS1 - VisionNet-MSO Missoula Data Center PoP,46.8720854,-113.9933834,False,False
+1765,MIN5 Minneapolis Data Center,44.9714084,-93.2545804,False,False
+1766,75246 Gar Swanson,45.8604482,-119.6095078,False,False
+1767,us-west-1,37.3985804,-121.9809023,True,True
+1768,90 Beta Drive - Pittsburgh Data Center,40.496039,-79.8665459,False,False
+1769,NY8 Data Center,40.7176643,-74.0083332,False,False
+1770,Ashburn Data Center DC3,39.0219927,-77.4608979,False,False
+1771,LAX01 Los Angeles Data Center,34.0473496,-118.257596,True,False
+1772,CyberNest Salt Lake,40.7685136,-111.8858299,False,False
+1773,Mindset Campus,38.9491338,-77.5554189,False,False
+1774,Detroit Data Center TYM1,42.5371313,-83.0998379,False,False
+1775,DEN2 Aurora Data Center,39.66107,-104.849813,False,False
+1776,Wichita Data Center,37.6857327,-97.3285784,False,False
+1777, Westfax Campus,38.8996423,-77.4535248,False,False
+1778,WDC-02 Manassas Data Center,38.7739807,-77.5452615,False,False
+1779,Digital Realty  Santa Clara Data Center,37.3749408,-121.955932,True,True
+1780,"16542 Commerce Dr, Dahlgren",38.3461011,-77.0535122,False,False
+1781,Winston-Salem Data Center,36.0712826,-80.3336585,False,False
+1782,Portland Data Center,45.5221871,-122.6762912,False,False
+1783,New Jersey 2 Data Center,40.776489,-74.0698222,False,False
+1784,Nashville Data Center,36.1637318,-86.7801247,False,False
+1785,Seattle Data Center,47.6058641,-122.3302757,False,False
+1786,Ohio Data Center,40.7363142,-84.163376,False,False
+1787,Lakes Data Center,43.1513489,-88.0096289,False,False
+1788,"Data Center El Segundo, CA (LAX15)",33.926306,-118.3940759,True,False
+1789,Oakland Data Center,37.8058038,-122.2684058,True,False
+1790,UTH1 Salt Lake City Data Center,40.7563014,-111.9548321,False,False
+1791,WA4 Spokane Data Center,47.6583722,-117.4192324,False,False
+1792,SJC Campus United States,37.3599043,-121.9425854,True,True
+1793,CH3 Chicago Data Center,41.8725857,-87.6332523,False,False
+1794,MSP1-B Shakopee Data Center,44.779581,-93.461811,False,False
+1795,NY8 New York City Data Center,40.7111033,-74.0010476,False,False
+1796,PA2 Pittsburgh Data Center,40.4515505,-80.0046619,False,False
+1797,LC Campus United States - Northern VA,39.0103721,-77.4636213,False,False
+1798,Chicago Data Center,42.2424667,-87.9568422,False,False
+1799,"Data Center Seattle, WA (SEA1)",47.6194455,-122.3481104,False,False
+1800,Chicago CH3 Data Center,41.9932839,-87.9654559,False,False
+1801,TPA1-A Tampa Data Center,27.94601,-82.3511311,False,False
+1802,CyberNest Portland,45.5484502,-122.891445,False,False
+1803,SEA2  - Seattle Data Center,47.4950629,-122.290932,False,False
+1804,DC2 Ashburn Data Center,39.0163627,-77.4590225,False,False
+1805,Washington DC Data Center,38.7474937,-77.531749,False,False
+1806,Dallas Data Center,32.7766642,-96.7969879,False,False
+1807,MN1 - Cologix Minneapolis Data Center PoP,44.9714084,-93.2545804,False,False
+1808,PO2 - Flexential Hillsboro 2 Data Center PoP,45.5578496,-122.9171644,False,False
+1809,WA2 Seattle Data Center,47.6143474,-122.3388835,False,False
+1810,ATL1 - Atlanta Data Center,33.755851,-84.3912428,False,False
+1811,SEA3 Seattle Data Center,47.6144214,-122.3397413,False,False
+1812,SFO2-A Santa Clara Data Center,37.3985804,-121.9809023,True,True
+1813,Baltimore 1 Data Center,39.291921,-76.620308,False,False
+1814,CHI01 Data Center,41.8531005,-87.6183278,False,False
+1815,PHX1-D Phoenix Data Center,33.454411,-111.976435,False,False
+1816,MIA1 Miami Data Center,25.7823647,-80.1931295,False,False
+1817,MDC2 Silver Spring Atlanta Data Center,39.0586696,-76.9644861,False,False
+1818,DC1 - DC1 Data Center PoP,39.0158327,-77.4598682,False,False
+1819,LA2 - Evocative Data Center PoP,34.0581395,-118.2805224,True,False
+1820,"Hackensack, NJ Datacenter",40.9081322,-74.041845,False,False
+1821,ATL3 Data Center,33.9265002,-84.3265121,False,False
+1822,75242 Gar Swanson,45.8597537,-119.6087101,False,False
+1823,IAD1 Ashburn Data Center,39.0219138,-77.4602143,False,False
+1824,LA2 Los Angeles Data center,34.0475197,-118.2572167,True,False
+1825,"400 National Business Parkway, Annapolis Junction",39.13745,-76.767503,False,False
+1826,6841 Benjamin Franklin Drive,39.1769902,-76.7953882,False,False
+1827,AUS2 Austin Data Center,30.215259,-97.695071,False,False
+1828,IAD3 - Ashburn Campus Data Center,39.0180117,-77.4817777,False,False
+1829,Oakland Data Center,37.7989814,-122.2824907,True,False
+1830,Fort Lauderdale 1 Data Center,26.1233062,-80.1443107,False,False
+1831,Prime Phoenix - Lower Buckeye #4,33.4206075,-112.3183798,False,False
+1832,Texas 2 Data Center,30.1996161,-97.7140804,False,False
+1833,"Data Center Phoenix, AZ (PHX1)",33.6588811,-112.1106061,False,False
+1834,"Data Center Santa Clara, CA (SJC3)",37.3778064,-121.9541782,True,True
+1835,SAN1 - H5 San Antonio Data Center PoP,29.4293716,-98.4867924,False,False
+1836,"Phoenix, Arizona",33.4838014,-112.0751006,False,False
+1837,San Francisco 3 Data Center,37.723698,-122.398056,True,False
+1838,Dallas Data Center,32.8006622,-96.8218771,False,False
+1839,Dallas Data Center,32.7872315,-96.794157,False,False
+1840,New York -  17 Skyline Dr - Hawthorne Data Center,41.0864613,-73.8174707,False,False
+1841,701 River Street Data Center,42.7460966,-73.6838664,False,False
+1842,Dallas Data Center,32.7766642,-96.7969879,False,False
+1843,Mason Campus,38.7892803,-77.5393892,False,False
+1844,John Marshall Campus,38.8164928,-77.6452428,False,False
+1845,ORD1-C Chicago Data Center,41.853678,-87.6183534,False,False
+1846,Virginia Data Center,39.0225615,-77.4550121,False,False
+1847,MSP1-A Shakopee Data Center,44.779581,-93.461811,False,False
+1848,IAH1 Houston Data Center,29.7533742,-95.3657403,False,False
+1849,Baton Rouge Data Center 1,30.4535196,-91.1156241,False,False
+1850,DEN-01 Denver Data Center,39.7773595,-104.968274,False,False
+1851,New Orleans Data Center,29.951962,-90.0701728,False,False
+1852,LAX8 Los Angeles Data Center,33.6873393,-117.8487271,True,False
+1853,Arlington Data Center,32.761894,-97.0766945,False,False
+1854,Phoenix PHX-01 Data Center,33.6445574,-111.8957976,False,False
+1855,Miami Data Center,25.7757021,-80.193056,False,False
+1856,ORD Campus United States - Chicago,42.0351103,-87.9538506,False,False
+1857,Chicago 3 Data Center,42.0010976,-87.9548634,False,False
+1858,New York Data Center,40.8299467,-74.126657,False,False
+1859,SJC7 San Jose Data Center,37.2415906,-121.7833286,True,False
+1860,MO1 St. Louis Data Center,38.625536,-90.195238,False,False
+1861,Las Vegas Data Center,36.0666279,-115.2136316,False,False
+1862,SC1 Santa Clara Data Center,37.3762075,-121.9706838,True,True
+1863,Phoenix 2 Data Center,33.454411,-111.976435,False,False
+1864,WA1 Quincy Data Center,47.2463142,-119.8157207,False,False
+1865,NJ10 North Bergen Data Cennter,40.7969013,-74.031175,False,False
+1866,Quest Mount Prospect Data Center,42.078071,-87.923543,False,False
+1867,"Rochester, New York",43.1671351,-77.6730314,False,False
+1868,24185 Upper Woodside,38.9479076,-77.5229585,False,False
+1869,Quest Las Vegas Data Center,36.2483769,-115.1012586,False,False
+1870,"Data Center Santa Clara, CA (SJC11)",37.3894282,-121.9622415,True,True
+1871,EWR2-C Weehawken Data Center,40.7607659,-74.0257677,False,False
+1872,NYC4 New York City Data Center,40.7834308,-74.0646678,False,False
+1873,Austin 1 Data Center,30.2150888,-97.695004,False,False
+1874,DFW1 Dallas Data Center,32.8961438,-96.8985286,False,False
+1875,ORD1-B Chicago Data Center,41.853678,-87.6183534,False,False
+1876,Phoenix Data Center,33.4169724,-112.0084379,False,False
+1877,Boise 1 Data Center,43.6079582,-116.3103382,False,False
+1878,SFO1-A Santa Clara Data Center,37.3707046,-121.9697113,True,True
+1879,Silicon Valley SJC14 Data Center,37.3757193,-121.9551544,True,True
+1880,111 8th Ave Data Center,40.7409573,-74.0021187,False,False
+1881,DFW1-A Fort Worth Data Center,32.8321662,-97.04048,False,False
+1882,Houston Data Center - 2.0,29.7593126,-95.3667206,False,False
+1883,Miami Data Center,25.782648,-80.193157,False,False
+1884,"Data Center Dallas, TX (DAL1)",33.0092914,-96.6764914,False,False
+1885,Reston Data Center,38.948771,-77.3293185,False,False
+1886,Philadelphia 3 Data Center,39.9545422,-75.1845468,False,False
+1887,SFO2-B Santa Clara Data Center,37.3975802,-121.9808325,True,True
+1888,"7770 Backlick Road, Springfield",38.7471165,-77.1874923,False,False
+1889,"250 West Pratt Street, Baltimore",39.2867627,-76.6188007,False,False
+1890,JFK1 New York Data Center,40.7176813,-74.0084568,False,False
+1891,Monticello Data Center,42.2383933,-91.1887838,False,False
+1892,NJ4 Parsippany Data Center,40.8571868,-74.4187621,False,False
+1893,Freedom Campus,38.7624947,-77.5155814,False,False
+1894,SV2 Milpitas Silicon Valley Data Center,37.405738,-121.9161989,True,True
+1895,us-east1,40.717729,-74.0083059,False,False
+1896,Providence 1,41.81764,-71.423806,False,False
+1897,NNJ4 New Jersey Data Center,40.8339113,-74.4481389,False,False
+1898,NY2 New York Data Center,40.7177228,-74.0082994,False,False
+1899,Minneapolis Data Center,44.9808983,-93.2675823,False,False
+1900,"NETdepot - Spring, TX",30.0659871,-95.4590244,False,False
+1901,EWR3-A Piscataway Data Center,40.5537735,-74.4571703,False,False
+1902,Tampa Data Center,27.9445688,-82.4578332,False,False
+1903,New York Data Center,40.7055953,-74.0139712,False,False
+1904,IAD2  Ashburn Data Center,39.0208636,-77.4512935,False,False
+1905,60 Hudson NYC Data Center,40.717729,-74.0083059,False,False
+1906,Northern Virginia Data Center,39.043673,-77.537476,False,False
+1907,Kipper Campus,38.9950668,-77.4350707,False,False
+1908,SEA4 Seattle Data Center,47.6143459,-122.3385698,False,False
+1909,St. Paul Data Center,44.9480714,-93.094081,False,False
+1910,Omaha Data Center,41.2571234,-95.9326905,False,False
+1911,Prime Phoenix - Lower Buckeye #3,33.4206075,-112.3183798,False,False
+1912,NY4 New York City Data Center,40.7176823,-74.0084567,False,False
+1913,Seattle Data Center,47.3116503,-122.2945402,False,False
+1914,LA1 Los Angeles Data center,34.0581105,-118.2353984,True,False
+1915,DAL2 Dallas TX,32.800748,-96.819412,False,False
+1916,NY6 New York City Data Center,40.7176823,-74.0084567,False,False
+1917,VA5 Ashburn Data Center,39.0164235,-77.459028,False,False
+1918,Tier 3 by the Subsea Data Center,40.1607526,-74.0530487,False,False
+1919,Cincinnati Datacenter,39.1029079,-84.5173728,False,False
+1920,Doane Campus,38.7904983,-77.5467767,False,False
+1921,Jacksonville Road Campus,38.7955148,-77.5346345,False,False
+1922,BO1 Waltham Data Center,42.395345,-71.2691386,False,False
+1923,NSWAS01 Washington DC Data Center,38.9071923,-77.0368707,False,False
+1924,NJ9 Piscataway Data Center,40.552886,-74.4592411,False,False
+1925,San Diego B Street Data center,32.7175774,-117.1596878,True,False
+1926,Chicago IL,41.853678,-87.6183534,False,False
+1927,SEA2 Seattle Data Center,47.6143459,-122.3385698,False,False
+1928,LVG1 Las Vegas Data Center,36.0599212,-115.2102389,False,False
+1929,Denver Data Center,39.6339792,-104.8942703,False,False
+1930,"1000 Redstone Gateway SW, Huntsville",34.700845,-86.6735504,False,False
+1931,VA-3 - Northern Virginia Data Center,38.7739807,-77.5452615,False,False
+1932,us-east-2,39.0233589,-77.4133574,False,False
+1933,EWR3-C Piscataway Data Center,40.5537735,-74.4571703,False,False
+1934,Royal Oak MI Data Center,42.5335157,-83.1773788,False,False
+1935,NYDC2 - New York Data Center,40.7409573,-74.0021187,False,False
+1936,Shreveport Data Center,32.510911,-93.7500758,False,False
+1937,Northern Virginia IAD24 Data Center,39.004182,-77.484108,False,False
+1938,LAX02 Las Angeles Data Center,34.0473496,-118.257596,True,False
+1939,New York Data Center,41.03452,-73.975137,False,False
+1940,DCA3 - Springfield Data Center,38.7937923,-77.1752968,False,False
+1941,25 Broadway Data Center,40.7055953,-74.0139712,False,False
+1942,CyberNest Chicago,41.8761247,-87.6316307,False,False
+1943,Dallas TX,32.8379029,-96.8784099,False,False
+1944,MIA3 Miami Data Center,25.8488146,-80.1827393,False,False
+1945,Buffalo Main Place Tower Data Center,42.8841121,-78.8754313,False,False
+1946,ColoHouse MIA2 Miami Data Center,25.7758686,-80.1931295,False,False
+1947,Gulfport Data Center,30.4385753,-89.0371596,False,False
+1948,NVA8 Northern Virginia Data Center,39.0211136,-77.4133574,False,False
+1949,NY1 - Telehouse New York Data Center PoP,40.7433831,-74.007967,False,False
+1950,DE1 - Coresite DE1 Denver Data Center PoP,39.745636,-104.9956363,False,False
+1951,NYC-01 New Jersey Data Center,40.5210834,-74.3473835,False,False
+1952,6716 Alexander Bell Drive,39.1882658,-76.8102954,False,False
+1953,LAX2 Los Angeles Data Center,34.0579488,-118.2346624,True,False
+1954,7880 Milestone Parkway,39.142993,-76.7521938,False,False
+1955,DC16 Ashburn Data Center,39.0242018,-77.4522841,False,False
+1956,NJ7 Clifton Data Center,40.8299414,-74.1267256,False,False
+1957,HOU1 - Switch Houston Data Center PoP,29.9452379,-95.4242199,False,False
+1958,SJC2 Santa Clara Data Center,37.3724282,-121.9736174,True,True
+1959,Herndon Data Center,38.9566894,-77.3817876,False,False
+1960,PHX1  Phoenix Data Center,33.4513908,-112.0719403,False,False
+1961,MIA1 Miami Data Center,25.7823647,-80.1931295,False,False
+1962,Charlotte - North Myers Data Center,35.2221137,-80.8353129,False,False
+1963,Spokane 23403 East Mission Data Center,47.6718946,-117.0916418,False,False
+1964,OR1 Orlando Data Center,28.4271462,-81.4198393,False,False
+1965,LAS2 Las Vegas Data Center,36.2480093,-115.1012725,False,False
+1966,LA4 Data Center,33.9212395,-118.3837782,True,False
+1967,Pearl Technology Data Center,40.743599,-89.5782052,False,False
+1968,DFW3 Dallas Data Center,32.7872315,-96.794157,False,False
+1969,Raleigh Data Center,35.7748973,-78.6390254,False,False
+1970,Orangeburg Data Center,41.0345237,-73.9758245,False,False
+1971,ORD2-B Elk Grove Village Data Center,41.9922035,-87.9581676,False,False
+1972,Los Angeles,33.9212597,-118.3838069,True,False
+1973,Florida Data Center,27.98353,-80.557126,False,False
+1974,Norfolk Data Center,36.8439517,-76.2874909,False,False
+1975,Silicon Valley SJC10 Data Center,37.3756896,-121.9534435,True,True
+1976,Plano Data Center,33.0092949,-96.6764342,False,False
+1977,Pasadena Data Center,34.1686537,-118.0890585,True,False
+1978,Detroit 1 Data Center,42.4722233,-83.2381377,False,False
+1979,Resilience ATL,32.4982532,-84.8835756,False,False
+1980,Chicago Data Center CH1 (Cermak Rd),41.8547627,-87.6185424,False,False
+1981,PHX2 Phoenix Data Center,33.6846458,-112.0981242,False,False
+1982,SFO1 San Francisco Data Center,37.7233428,-122.3978233,True,False
+1983,ChicagoDC5 Data Center,41.9942563,-87.9619655,False,False
+1984,MNZ01,38.7955148,-77.5346345,False,False
+1985,SJC1 Santa Clara Data Center,37.3894888,-121.9621084,True,True
+1986,6940 Columbia Gateway Drive,39.1820133,-76.8008894,False,False
+1987,"939 Elkridge Landing Road, Linthicum Heights",39.2035933,-76.684143,False,False
+1988,"Rideout Rd, Huntsville",34.6731049,-86.6699602,False,False
+1989,West Coast,34.0475197,-118.2572167,True,False
+1990,Buffalo Data Center,42.8930754,-78.8753716,False,False
+1991,VA6 Ashburn Data Center,39.0227694,-77.4548779,False,False
+1992,Los Angeles Data Center (Grand Ave),34.0479152,-118.2557059,True,False
+1993,Dalla Data Center,32.800748,-96.819412,False,False
+1994,Ashburn Data Center,39.015216,-77.457658,False,False
+1995,PX3 - Flexential Phoenix Data Center PoP,33.6846458,-112.0981242,False,False
+1996,DFW2 Dallas Data Center,32.8385525,-96.8650832,False,False
+1997,EGP1 Eagle Pass Data Center,28.7028071,-100.5048819,False,False
+1998,LAX1 Los Angeles Data Center,34.0479152,-118.2557059,True,False
+1999,LA2 Data Center,34.0487865,-118.2593775,True,False
+2000,QTS SC2 Data Center,37.3939305,-121.9781478,True,True
+2001,PHX Phoenix Data Center,33.6588811,-112.1106061,False,False
+2002,SJ1 - San Jose Data Center,37.3788916,-121.9562484,True,True
+2003,DAL1 Dallas Data Center,32.8011211,-96.8209179,False,False
+2004,SFO4-B Santa Clara Data Center,37.3759473,-121.9559875,True,True
+2005,JFK3 New York Data Center,40.7200627,-74.0047478,False,False
+2006,CyberNest VA,38.7769866,-77.546261,False,False
+2007,SV16 Silicon Valley Data Center,37.3758653,-121.9885267,True,True
+2008,LAX1 Los Angeles Data Center,34.0479889,-118.2555679,True,False
+2009,"Data Center  Redondo Beach, CA (LAX14)",33.8892478,-118.3687331,True,False
+2010,DEN1-B Highlands Ranch Data Center,39.5499451,-105.0341897,False,False
+2011,DEN2-A Highlands Ranch Data Center,39.5609491,-104.8306871,False,False
+2012,Atlanta GA,33.7615051,-84.3914096,False,False
+2013,Silicon Valley SJC16 Data Center,37.3749408,-121.955932,True,True
+2014,Silicon Valley SJC15 Data Center,37.3750251,-121.9541545,True,True
+2015,MIA2 Miami Data Center,25.7823647,-80.1931295,False,False
+2016,San Jose Data Center,37.2413955,-121.7849556,True,False
+2017,Prime Phoenix - Lower Buckeye #5,33.4206075,-112.3183798,False,False
+2018,Seattle 1 Data Center,47.6013272,-122.3288468,False,False
+2019,Northern Virginia 2 Data Center,39.0163627,-77.4590225,False,False
+2020,NY12 New York City Data Center,40.6067753,-74.1753897,False,False
+2021,East Coast,39.0231705,-77.4521097,False,False
+2022,SAT Campus United States,29.4149485,-98.7993956,False,False
+2023,NJ7 Somerset Data Center,40.5380582,-74.546155,False,False
+2024,6731 Columbia Gateway Drive,39.1847818,-76.8045957,False,False
+2025,LADC4 - Los Angeles Data Center,34.0483363,-118.2550835,True,False
+2026,LAX Los Angeles Data Center,34.0474145,-118.2573822,True,False
+2027,Telehouse Teleport Data Center,40.606872,-74.174759,False,False
+2028,DSM2 Des Moines Data Center,42.474094,-92.4586355,False,False
+2029,"Data Center  El Segundo, CA (LAX13)",33.9043303,-118.3886089,True,False
+2030,"Data Center Reston, VA (IAD2)",39.015216,-77.457658,False,False
+2031,SV8 Palo Alto Data Center,37.4458254,-122.1608123,True,False
+2032,Los Angeles (LAX1-Hawthorne) Data Center,33.9242587,-118.3208024,True,False
+2033,EWR2-A Weehawken Data Center,40.7772992,-74.0286158,False,False
+2034,IAD1 Ashburn Data Center,39.003285,-77.487214,False,False
+2035,Los Angeles Data Center,34.0483363,-118.2550835,True,False
+2036,CyberNest Atlanta,33.765199,-84.3836503,False,False
+2037,"6750 Alexander Bell Drive, Columbia",39.18896,-76.8117668,False,False
+2038,7000 Columbia Gateway Drive,39.1765293,-76.8032389,False,False
+2039,"1501 South Clinton Street, Baltimore",39.2755766,-76.5687838,False,False
+2040,"8100 Rideout Road, Huntsville",34.7521935,-86.6698068,False,False
+2041,7067 Columbia Gateway Dr,39.1729369,-76.8100545,False,False
+2042,LA3 Los Angeles Data center,34.0482582,-118.2570021,True,False
+2043,MIA1 Miami Data Center,25.7757021,-80.193056,False,False
+2044,MA2 Marlboro Data Center,42.3524678,-71.5860823,False,False
+2045,NY1 New York City Data Center,40.7201168,-74.0048945,False,False
+2046,NY2 New York City Data Center,40.7248778,-74.0061924,False,False
+2047,PX1 - PhoenixNAP Phoenix Data Center PoP,33.4160099,-112.009445,False,False
+2048,VA2 Manassas Data Center,38.7471921,-77.5316672,False,False
+2049,New York Data Center,40.7227821,-73.6317256,False,False
+2050,IAD1 Ashburn Data Center,39.003285,-77.487214,False,False
+2051,"Data Center  El Segundo, CA (LAX13)",33.9043303,-118.3886089,True,False
+2052,"Data Center Dallas, TX (DAL6)",33.0157057,-96.7688147,False,False
+2053,Fargo Data Center,46.8365218,-96.8659119,False,False
+2054,Los Angeles Data Center LA1 (600 W 7th St),34.0474145,-118.2573822,True,False
+2055,Scott Data Center,41.2429994,-96.018216,False,False
+2056,Telehouse Teleport Data Center,40.606872,-74.174759,False,False
+2057,Digital Realty NYC1 Data Center,40.7176643,-74.0083332,False,False
+2058,"6750 Alexander Bell Drive, Columbia",39.18896,-76.8117668,False,False
+2059,NY1 Data Center,40.7368442,-74.1734023,False,False
+2060,MIA 1 Miami Data Center,25.7758686,-80.1931295,False,False
+2061,Los Angeles (LAX1-Hawthorne) Data Center,33.9242587,-118.3208024,True,False
+2062,DFW1 - Dallas Data Center,32.8077275,-96.8577558,False,False
+2063,LAX Los Angeles Data Center,34.0474145,-118.2573822,True,False
+2064,EWR2-A Weehawken Data Center,40.7772992,-74.0286158,False,False
+2065,PHX1-A Phoenix Data Center,33.454411,-111.976435,False,False
+2066,Resilience DFW,33.0690046,-96.8335535,False,False
+2067,NJ1 - New York Data Center,40.5571382,-74.4842139,False,False
+2068,DSM2 Des Moines Data Center,42.474094,-92.4586355,False,False
+2069,SV8 Palo Alto Data Center,37.4458254,-122.1608123,True,False
+2070,8621 Robert Fulton Drive,39.173774,-76.811912,False,False
+2071,Los Angeles Data Center,34.0483363,-118.2550835,True,False
+2072,SEA1-A Tukwila Data Center,47.4921896,-122.2933454,False,False
+2073,PHX1-C Phoenix Data Center,33.454411,-111.976435,False,False
+2074,EWR2-B Weehawken Data Center,40.7772992,-74.0286158,False,False
+2075,VA7 Ashburn Data Center,39.0154783,-77.4817204,False,False
+2076,LAX10 Los Angeles Data Center,34.0479477,-118.2553576,True,False
+2077,Pittsburgh Data Center,40.4383265,-79.9990769,False,False
+2078,NY5 New York City Data Center,40.7176823,-74.0084567,False,False
+2079,Hillsboro 3 Data Center,45.5591974,-122.9380037,False,False
+2080,MIA2 Miami Data Center,25.7758686,-80.1931295,False,False
+2081,Dallas DAA (Dal I )Data Center,33.0215099,-96.8453224,False,False
+2082,NY7 New York City Data Center,40.7268681,-74.0077026,False,False
+2083,Boston Data Center,42.35903,-71.05646,False,False
+2084,"Data Center San Jose, CA (SJC7)",37.3384465,-121.9101958,True,True
+2085,Las Vegas 2 Data Center,36.1427486,-115.0775046,False,False
+2086,"Data Center Santa Clara, CA (SJC14)",37.3747962,-121.9559797,True,True
+2087,TX2 Dallas Data Center ,32.7872315,-96.794157,False,False
+2088,PowerHouse Irving,32.8136151,-96.9546899,False,False
+2089,NJ11 Edison Data Center,40.5208178,-74.34717,False,False
+2090,VA8 Vienna Data Center,38.9093627,-77.2204437,False,False
+2091,Aurora Data Center,41.7722028,-88.2170549,False,False
+2092,"100 Light Street, Baltimore",39.2871138,-76.6151412,False,False
+2093,ORD1-A Chicago Data Center,41.853678,-87.6183534,False,False
+2094,Milwaukee Data Center,43.0388722,-87.9082342,False,False
+2095,"Englewood, CO",39.560878,-104.8382209,False,False
+2096,Dallas,32.8379029,-96.8784099,False,False
+2097,MIA2 Miami Data Center,25.7975372,-80.2301272,False,False
+2098,Glendale Data Center,34.152619,-118.2544943,True,False
+2099,110 North First Street,44.9850866,-93.2679985,False,False
+2100,75294 Lewis,45.846937,-119.6060266,False,False
+2101,Dallas DAC (DAL III) Data Center,33.0215099,-96.8453224,False,False
+2102,"Seattle, Washington",47.4931201,-122.2937124,False,False
+2103,75300 Lewis,45.8469518,-119.6038162,False,False
+2104,ORD2 Elk Grove Data Center,42.0010976,-87.9548634,False,False
+2105,LAX9 Los Angeles Data Center,34.0587032,-118.2359288,True,False
+2106,VA4 Reston Data Center,38.9518941,-77.3465579,False,False
+2107,7134 Columbia Gateway Drive,39.1764151,-76.8056919,False,False
+2108,SEA1-B Tukwila Data Center,47.4918832,-122.2897923,False,False
+2109,JFK1 New York Data Center,40.7409573,-74.0021187,False,False
+2110,EWR2-E Weehawken Data Center,40.7620004,-74.0253777,False,False
+2111,EWR5-A Secaucus Data Center,40.7861601,-74.0691201,False,False
+2112,MIA1 Miami Data Center,25.782648,-80.193157,False,False
+2113,Boise Data Center,43.6183459,-116.2037429,False,False
+2114,PHX01 Data Center,33.3953415,-111.9699702,False,False
+2115,New Albany 2 Data Center,40.057093,-82.7555472,False,False
+2116,SFO1-B Santa Clara Data Center,37.3703658,-121.9698841,True,True
+2117,Louisville Data Center,38.2458569,-85.7580474,False,False
+2118,JFK2 New York Data Center,40.717729,-74.0083059,False,False
+2119,WA4 Tukwila Data Center,47.4950267,-122.290569,False,False
+2120,"210 Research Boulevard, Aberdeen",39.5030098,-76.147453,False,False
+2121,"15049 Conference Center Drive, Chantilly",38.880456,-77.456115,False,False
+2122,DFW1-D Fort Worth Data Center.,32.8321662,-97.04048,False,False
+2123,Cincinnati Data Center,39.101584,-84.509006,False,False
+2124,Silicon Valley SJC29 Data Center,37.3750499,-121.9580649,True,True
+2125,TX3 Dallas Data Center,32.800748,-96.819412,False,False
+2126,"PowerHouse Pacific (Sterling, VA)",39.0052933,-77.4460838,False,False
+2127,Chicago Data Center,41.8781136,-87.6297982,False,False
+2128,Salt Lake City 3 Data Center,40.7588754,-111.9783786,False,False
+2129,Greensboro Data Center,36.0926009,-79.8219463,False,False
+2130,OGB1 Orangeburg Data Center,41.0344939,-73.9757345,False,False
+2131,ORD1 Chicago Data Center,41.853701,-87.618252,False,False
+2132,Northern Virginia IAD14 Data Center,39.003285,-77.487214,False,False
+2133,"209 Research Boulevard, Aberdeen",39.502555,-76.1497905,False,False
+2134,PowerHouse 95,38.204165,-77.6077865,False,False
+2135,NY1 New York Data Center,40.7198769,-74.0042846,False,False
+2136,"Dallas, TX 2",32.7872315,-96.794157,False,False
+2137,Mesa Data Center,33.3805051,-111.809012,False,False
+2138,PowerHouse Reno,39.4413156,-119.764217,False,False
+2139,WA3 Tukwila Data Center,47.492977,-122.2888767,False,False
+2140,Tampa Data Center,27.9476094,-82.4594637,False,False
+2141,LAX7 Los Angeles Data Center,34.0475197,-118.2572167,True,False
+2142,CyrusOne Houston West 1/2/3 Data Center,29.8442374,-95.5566418,False,False
+2143,NY3 New York City Data Center,40.7414911,-74.0033889,False,False
+2144,St. Louis - Millpark Data Center,38.700045,-90.411022,False,False
+2145,VA3 Reston Data Center,38.9547741,-77.3638169,False,False
+2146,Lebanon Data Center,43.6789219,-72.2561574,False,False
+2147,SFO4-A Santa Clara Data Center,37.3758007,-121.955182,True,True
+2148,ORD3 Chicago Data Center,41.8755464,-87.6296894,False,False
+2149,San Diego Town Center Data Center,32.8805611,-117.2095058,True,False
+2150,NJ2 Newark Data Center,40.7368442,-74.1734023,False,False
+2151,NJ8 Weehawken Data  Center,40.761952,-74.025582,False,False
+2152,Aurora Data Center,39.7827706,-104.8913495,False,False
+2153,Bresco Broadband DC Data Center,39.9631897,-82.9958786,False,False
+2154,St Louis Data Center,38.623844,-90.1893628,False,False
+2155,Lexington Data Center,38.0187486,-84.5514162,False,False
+2156,Tucson Data Center,32.221282,-110.971946,False,False
+2157,Anaheim Data Center,33.8045502,-117.8823462,True,False
+2158,Cleveland Data Center,41.5012901,-81.6895459,False,False
+2159,SV17 Silicon Valley Data Center,37.3765079,-121.9886321,True,True
+2160,Madison Data Center,43.088674,-89.5263264,False,False
+2161,PowerHouse Louisville,38.2468618,-85.7663724,False,False
+2162,Orlando Data Center,28.5378743,-81.3687276,False,False
+2163,Sioux Falls - East Data Center,43.5961458,-96.7168719,False,False
+2164,New York Ave of the Americas Data Center,40.7200627,-74.0047478,False,False
+2165,vXchnge Portland Data Center,45.5316916,-122.6838871,False,False
+2166,Dallas Data Center,32.7782405,-96.7985227,False,False
+2167,NYC2 New York City Data Center,40.7198769,-74.0042846,False,False
+2168,NY9 New York City Data Center,40.7431561,-74.007694,False,False
+2169,SV6 Sunnyvale Data Center,37.3996125,-122.014572,True,True
+2170,"PowerHouse Arcola (Arcola, VA)",38.9452255,-77.5281404,False,False
+2171,Iron Mountain Ashburn Data Center,38.7725276,-77.5426818,False,False
+2172,Honolulu Data Center,21.3568638,-157.9421874,False,False
+2173,LA1 Los Angeles Data Center,34.0479152,-118.2557059,True,False
+2174,Coresite VA1 Data Center,38.9506307,-77.3645408,False,False
+2175,Silicon Valley SJC30 Data Center,37.3784024,-121.9581538,True,True
+2176,Rochester Data Center,43.1554502,-77.6062491,False,False
+2177,Chicago CHI2 Oakbrook Data Center,41.8499605,-87.9437432,False,False
+2178,Baton Rouge Data Center,30.4521418,-91.1876278,False,False
+2179,Herndon Data Center,38.963092,-77.3810245,False,False
+2180,PowerHouse Charlotte,35.2215548,-80.840116,False,False
+2181,Buffalo Data Center,42.9779797,-78.8245451,False,False
+2182,Equinix SE2 Data Center,47.6143474,-122.3388835,False,False
+2183,Louisville Data Center,38.2534185,-85.7572885,False,False
+2184,Miami Data Center,25.7612034,-80.1909801,False,False
+2185,Cologix DAL2 Data Center,32.8961438,-96.8985286,False,False
+2186,IAD4 Reston VA,38.9506292,-77.364564,False,False
+2187,St Louis Locust Data Center,38.633537,-90.2126697,False,False
+2188,CyrusOne Lewisville Data Center,29.7353727,-95.6440115,False,False
+2189,CyrusOne Sterling Data Center,39.0260912,-77.4142653,False,False
+2190,PHX1-B Phoenix Data Center,33.454411,-111.976435,False,False
+2191,Chula Vista Data Center,32.634354,-117.0784429,True,False
+2192,Digital Realty ASH1 Data Center,39.0017945,-77.4784103,False,False
+2193,SFO1-C Santa Clara Data Center,37.3707046,-121.9697113,True,True
+2194,CyrusOne Cincinnati Data Center,39.102771,-84.5172625,False,False
+2195,Albany Data Center,42.7454556,-73.7591433,False,False
+2196,Bakersfield Data Center,35.3651148,-119.0566627,True,False
+2197,Milwaukee Data Center,43.039015,-87.9069263,False,False
+2198,RagingWire - NTT VA1/2/3 Data Center,39.0437567,-77.4874416,False,False
+2199,Chandler Data Center,33.320854,-111.89566,False,False
+2200,Equinix MI1 Data Center,25.782648,-80.193157,False,False
+2201,CyberNest NYC,40.7957569,-74.0307009,False,False
+2202,Miami,25.7758686,-80.1931295,False,False
+2203,Silicon Valley SJC34 Data Center,37.3724282,-121.9736174,True,True
+2204,Equinix NY9 Data Center,40.7409573,-74.0021187,False,False
+2205,ORD1 Chicago Data Center,41.8547627,-87.6185424,False,False
+2206,CyrusOne Carrollton Data Center,32.9918474,-96.9300035,False,False
+2207,Equinix SV1 Data Center,37.2415378,-121.783474,True,False
+2208,"PowerHouse ABX-1 (Ashburn, VA)",39.019629,-77.4503973,False,False
+2209,"206 Research Boulevard, Aberdeen",39.504422,-76.147792,False,False
+2210,vXchnge Minneapolis Data Center,44.9714084,-93.2545804,False,False
+2211,CoreSite DE1 Data Center,39.745636,-104.9956363,False,False
+2212,Henderson Data Center,36.0219634,-115.0828381,False,False
+2213,SNV1 Sunnyvale CA,37.3996139,-122.0145533,True,True
+2214,Long Beach Data Center,33.7675152,-118.1931166,True,False
+2215,"1751 Pinnacle Drive, Tysons",38.9212019,-77.2284907,False,False
+2216,Oakland Data Center,37.8047159,-122.2728767,True,False
+2217,Scottsdale Data Center,33.4955777,-111.9245011,False,False
+2218,EdgeConneX Denver Data Center,39.5609434,-104.827557,False,False
+2219,CyrusOne Norwalk Data Center,41.1115712,-73.3915479,False,False
+2220,Minneapolis Data Center,44.9783366,-93.2687083,False,False
+2221,Equinix LA1 Data Center,34.0473496,-118.257596,True,False
+2222,Jersey City Data Center,40.7249326,-74.0472293,False,False
+2223,QTS Richmond Data Center,37.4880731,-77.2441773,False,False
+2224,Santa Clara Data Center,37.3706313,-121.9219872,True,True
+2225,Las Vegas Data Center,36.166079,-115.144608,False,False
+2226,Garland Data Center,32.9544169,-96.6118793,False,False
+2227,ScaleMatrix US-West San Diego Data Center,32.8382046,-117.1331851,True,False
+2228,Kansas City Data Center,39.1034886,-94.584388,False,False
+2229,LA2 Digital Realty,34.0581395,-118.2805224,True,False
+2230,Cavern Data Center,38.9518,-94.789782,False,False
+2231,Denver Data Center,39.6869602,-104.9872836,False,False
+2232,Plano Data Center,33.0295865,-96.7061317,False,False
+2233,"1753 Pinnacle Drive, Tysons",38.920781,-77.2284507,False,False
+2234,Databank DFW3 Data Center,32.7608297,-96.8332376,False,False
+2235,Digital Realty DAL3 Data Center,32.9672531,-96.7137113,False,False
+2236,QTS Dallas Data Center,32.8970897,-96.9829933,False,False
+2237,RagingWire - NTT TX1 Data Center,32.9851354,-96.6841917,False,False
+2238,Dallas Data Center,32.9997882,-96.9974514,False,False
+2239,Coresite SV1 Data Center,37.334188,-121.8914914,True,True
+2240,Colorado Springs Data Center,38.8321079,-104.8240298,False,False
+2241,vXchnge Pittsburg PA02 Data Center,40.4515318,-79.9810735,False,False
+2242,EdgeConneX Portland Data Center,45.5527939,-122.9146213,False,False
+2243,Cologix MIN3 Data Center,44.971401,-93.254501,False,False
+2244,vXchnge St Louis Data Center,38.6326652,-90.1956042,False,False
+2245,CyrusOne Chandler Data Center,33.2707436,-111.8820562,False,False
+2246,Ashburn Data Center,39.0152031,-77.4594652,False,False
+2247,Digital Realty DAL1 Data Center,32.7872334,-96.7941604,False,False
+2248,"1201 Winterson Road, Linthicum Heights",39.2032019,-76.682589,False,False
+2249,Saint Louis Data Center,38.625578,-90.1984954,False,False
+2250,Sacramento Data Center,38.5808907,-121.4955653,True,False
+2251,Digital Realty ATL1 Data Center,33.7554591,-84.3914507,False,False
+2252,Markley Boston Level 4 Data Center,42.3926315,-71.0407023,False,False
+2253,Digital Realty BOS14 Data Center,42.3013161,-71.2190293,False,False
+2254,CyrusOne/CME Chicago Data Center,41.7966824,-88.2427717,False,False
+2255,EdgeConneX Houston Data Center,29.7946356,-95.7452044,False,False
+2256,Southlands Campus,41.1755951,-95.8028031,False,False
+2257,vXchange Austin Data Center,30.3426733,-97.6964,False,False
+2258,FLL1 Ft Lauderdale FL,25.7758686,-80.1931295,False,False
+2259,Columbia 1 Data Center,38.9148291,-92.296325,False,False
+2260,Minneapolis I Data Center,44.8084889,-93.6374777,False,False
+2261,Equinix SV12x,37.2408377,-121.7788074,True,False
+2262,QTS Atlanta Data Center,33.7777175,-84.4208774,False,False
+2263,vXchnge Philadelphia Data Center,39.9621155,-75.1640533,False,False
+2264,CyrusOne Totowa Data Center,40.907223,-74.2424179,False,False
+2265,CyrusOne San Antonio 1 Data Center,29.4667037,-98.6880817,False,False
+2266,EdgeConnX Phoenix Data Center,33.3953415,-111.9699702,False,False
+2267,Internap SEF Data Center,47.6194452,-122.3481112,False,False
+2268,CyrusOne Austin Met II Data Center,30.2059251,-97.6979098,False,False
+2269,Markley Boston Level 5 Data Center,42.354776,-71.0601415,False,False
+2270,EdgeConneX San Diego Data Center,32.84049,-117.168374,True,False
+2271,Iron Mountain New Jersey Data Center,40.5210834,-74.3473835,False,False
+2272,CoreSite LA1 Data Center,34.0479152,-118.2557059,True,False
+2273,EdgeConneX Boston Data Center,42.5285023,-71.2493705,False,False
+2274,Newark Data Center,40.734928,-74.1654202,False,False
+2275,Digital Realty NJR3 Data Center,40.830566,-74.124526,False,False
+2276,CoreSite NY1 Data Center,40.7200572,-74.0047416,False,False
+2277,Digital Realty MIA1 Data Center,25.7758686,-80.1931295,False,False
+2278,Iron Mountain Phoenix Data Center,33.454411,-111.976435,False,False
+2279,Digital Realty CHI1 Data Center,41.8537006,-87.6182523,False,False
+2280,Digital Realty PRT1 Data Center,45.547609,-122.892017,False,False
+2281,EdgeConneX Santa Clara Data Center,37.3641956,-121.9588673,True,True
+2282,vXchnge Santa Clara Data Center,37.3654305,-121.9617379,True,True
+2283,Datasite ORL1 Data Center,28.4271392,-81.4198287,False,False
+2284,PhoenixNAP Data Center,33.4160099,-112.009445,False,False
+2285,Wowrack Seattle Data Center,47.4931201,-122.2937124,False,False
+2286,Digital Realty CHI2 Data Center,41.8742235,-87.6299365,False,False
+2287,RagingWire - NTT CA1/2/3,38.6442969,-121.4988016,True,False
+2288,Netrality Houston Data Center,29.7533742,-95.3657403,False,False
+2289,QTS Chicago Data Center,41.8418952,-87.6683063,False,False
+2290,Stream San Antonio II Data Center,29.4719476,-98.6718265,False,False
+2291,"NYI, NJ Data Center",40.5814398,-74.5738806,False,False
+2292,Databank MSO2 Data Center,44.8384751,-93.145813,False,False
+2293,Westin Building Data Center,47.6143474,-122.3388835,False,False
+2294,Digital Realty PHX1 Data Center,33.4513908,-112.0719403,False,False
+2295,QTS Santa Clara Data Center,37.3939305,-121.9781478,True,True
+2296,Digital Realty LOS1 Data Center,34.0473496,-118.257596,True,False
+2297,"NYI, NYC Data Center",40.7083741,-74.0071976,False,False
+2298,Netrality Kansas City Data Center,39.1008094,-94.5811036,False,False
+2299,Digital Realty SCL2 Data Center,37.3724282,-121.9736174,True,True
+2300,Netrality Philadelphia Data Center,39.9597186,-75.1615688,False,False
+2301,Jacksonville 2 Data Center,30.3289197,-81.6651885,False,False
+2302,Chicago 5 Data Center,41.8742235,-87.6299365,False,False
+2303,Equinix AT1 Data Center,33.758626,-84.3880018,False,False
+2304,Philadelphia 2 Data Center,39.9512937,-75.1526227,False,False
+2305,Richmond 2 Data Center,37.6350688,-77.5097628,False,False
+2306,Richmond 1 Data Center,37.6467839,-77.438443,False,False
+2307,Sunnyvale 3 Data Center,37.3996125,-122.014572,True,True
+2308,Monmouth Junction 1 Data Center,40.3755498,-74.5832216,False,False
+2309,Columbus 5 Data Center,39.9548119,-83.0030142,False,False
+2310,Milwaukee 1 Data Center,43.077903,-88.184774,False,False
+2311,Philadelphia 4 Data Center,39.9503063,-75.1799827,False,False
+2312,Aurora 1 Data Center,39.7262044,-104.7099417,False,False
+2313,Equinix CH1/CH2 Data Center,41.8537006,-87.6182523,False,False
+2314,Seattle 5 Data Center,47.4662378,-122.2955886,False,False
+2315,Seattle 4 Data Center,47.6204603,-122.3466575,False,False
+2316,St Louis 2 Data Center,38.625536,-90.195238,False,False
+2317,Boise 1 Data Center,43.5689097,-116.2088199,False,False
+2318,Minneapolis Data Center,44.973757,-93.2699436,False,False
+2319,Equinix CU4 Data Center,38.454881,-77.9783249,False,False
+2320,El Paso 2 Data Center,31.7590772,-106.4907286,False,False
+2321,South Holland 1 Data Center,41.5942664,-87.6112711,False,False
+2322,Washington DC 4,38.903482,-77.0429583,False,False
+2323,Eugene 1 Data Center,44.0554341,-123.1201683,False,False
+2324,Equinix DC2/6 Data Center,39.0163627,-77.4590225,False,False
+2325,Equinix DA1 Data Center,32.8961438,-96.8985286,False,False
+2326,Seattle 3 Data Center,47.6107725,-122.3361034,False,False
+2327,Portland 3 Data Center,45.4949796,-122.8244318,False,False
+2328,Waco 1 Data Center,31.612132,-97.092573,False,False
+2329,Tallahassee 2 Data Center,30.4298053,-84.2822341,False,False
+2330,Arlington Heights 1 Data Center,42.0693326,-88.0473907,False,False
+2331,Dayton 3 Data Center,39.7591132,-84.192261,False,False
+2332,Cleveland 4 Data Center,41.5016891,-81.680462,False,False
+2333,Denver 3 Data Center,39.745636,-104.9956363,False,False
+2334,Denver 4 Data Center,39.7476454,-104.9937499,False,False
+2335,Washington DC 2 Data Center,38.903299,-77.0290033,False,False
+2336,Lansing 1 Data Center,42.7420393,-84.5343828,False,False
+2337,South Bend 1 Data Center,41.662687,-86.254684,False,False
+2338,Washington DC 1 Data Center,38.904846,-77.0328568,False,False
+2339,Wichita Falls 1 Data Center,33.9194002,-98.4909173,False,False
+2340,Kansas City 4 Data Center,39.1008094,-94.5811036,False,False
+2341,Albany 5 Data Center,42.9700732,-73.7675039,False,False
+2342,Colorado Springs 2 Data Center,38.8321079,-104.8240298,False,False
+2343,Chicago 6 Data Center,41.8835146,-87.6365601,False,False
+2344,Irvine LA2 Data Center,33.6846747,-117.8368209,True,False
+2345,Lithia Springs Data Center,33.7437843,-84.581499,False,False
+2346,Sacramento 2 Data Center,38.5916646,-121.4880162,True,False
+2347,Albany 4 Data Center,42.735763,-73.818257,False,False
+2348,Dayton 2 Data Center,39.7601084,-84.1950655,False,False
+2349,Springfield 1 Data Center,42.1097536,-72.5764334,False,False
+2350,Lynnwood Data Center,47.8420106,-122.3016677,False,False
+2351,South Burlington 1 Data Center,44.456194,-73.1482682,False,False
+2352,Fort Worth 2 Data Center,32.7555343,-97.3216585,False,False
+2353,Digital Realty NYC1 Data Center,40.7176643,-74.0083332,False,False
+2354,Redwood City RWC1 Data Center,37.4804922,-122.2004089,True,False
+2355,Stratford 1 Data Center,36.3339188,-102.0700599,False,False
+2356,Cincinnati 4 Data Center,39.3229194,-84.4363898,False,False
+2357,Atlanta 5 Data Center,33.7284546,-84.4188258,False,False
+2358,Secaucus NYC3 Data Center,40.7861601,-74.0691201,False,False
+2359,McAllen 1 Data Center,26.2049933,-98.2291032,False,False
+2360,Emeryville 1 Data Center,37.8346747,-122.2865974,True,False
+2361,Atlanta 6 Data Center,33.7547967,-84.3587233,False,False
+2362,Hawthorne LAX1 Data Center,33.9242587,-118.3208024,True,False
+2363,zColo 165 Halsey Data Center,40.7368442,-74.1734023,False,False
+2364,Nashville 4 Data Center,36.1196357,-86.7614741,False,False
+2365,Irvine 1 Data Center,33.6441133,-117.7219886,True,False
+2366,Atlanta 4 Data Center,33.7615051,-84.3914096,False,False
+2367,Doraville 1 Data Center,33.7838313,-84.3844999,False,False
+2368,Austin Data Center,30.3850325,-97.7093399,False,False
+2369,New Orleans 1 Data Center,29.9489612,-90.0768302,False,False
+2370,Miami MIA1 Data Center,25.7738192,-80.3253011,False,False
+2371,Tampa 2 Data Center,28.0039212,-82.3582002,False,False
+2372,Memphis 2 Data Center,35.0344699,-89.8834115,False,False
+2373,Columbia 2 Data Center,33.984496,-81.037691,False,False
+2374,Herndon 1 Data Center,38.9647825,-77.3829017,False,False
+2375,Phoenix PHX1 Data Center,33.4212246,-111.8589842,False,False
+2376,Piscataway PNJ1 Data Center,40.5541465,-74.4596438,False,False
+2377,DA10 Richardson Data Center,32.9662426,-96.7154517,False,False
+2378,Laredo 1 Data Center,27.505839,-99.500883,False,False
+2379,Baltimore 4 Data Center,39.2863591,-76.6072429,False,False
+2380,Boston 1 Data Center,42.3546992,-71.0602708,False,False
+2381,Fort Worth 3 Data Center,32.7538214,-97.3314452,False,False
+2382,Harlingen 1 Data Center,26.19349,-97.690697,False,False
+2383,Buffalo 2 Data Center,42.8930489,-78.8753185,False,False
+2384,San Antonio 2 Data Center,29.4382435,-98.506458,False,False
+2385,Charlotte 4 Data Center,35.2218033,-80.921249,False,False
+2386,Miami 2 Data Center,25.782648,-80.193157,False,False
+2387,Greensboro 2 Data Center,36.0691917,-79.9512489,False,False
+2388,77 Highland Ave Data Center,40.1755126,-80.2443067,False,False
+2389,Charlotte 1 Data Center,35.1786726,-80.9281181,False,False
+2390,Charlotte 2 Data Center,35.22146,-80.835388,False,False
+2391,Chicago 3 Data Center,41.8860726,-87.633021,False,False
+2392,Chicago 4 Data Center,41.897641,-87.6433945,False,False
+2393,Honolulu 1 Data Center,21.3357026,-157.9179515,False,False
+2394,College Park 1 Data Center,33.6375708,-84.458532,False,False
+2395,Digital Realty SEA1 Data Center,47.492977,-122.2888768,False,False
+2396,Cleveland 6 Data Center,41.5050823,-81.6578667,False,False
+2397,Dallas 4 Data Center,32.7782405,-96.7985227,False,False
+2398,Tampa 4 Data Center,27.9476094,-82.4594637,False,False
+2399,Las Vegas 3 Data Center,36.077079,-115.088107,False,False
+2400,Raleigh 3 Data Center,35.8259083,-78.6095131,False,False
+2401,San Diego 3 Data Center,32.7487676,-117.1255791,True,False
+2402,Cleveland 3 Data Center,41.5016891,-81.680462,False,False
+2403,Anaheim 1 Data Center,33.8488376,-117.9708455,True,False
+2404,San Antonio 3 Data Center,29.528214,-98.492518,False,False
+2405,Bakersfield 1 Data Center,35.3778701,-119.0113036,True,False
+2406,NY12 Piscataway Data Center,40.5426655,-74.4977139,False,False
+2407,Columbus 3 Data Center,39.9676471,-82.9954277,False,False
+2408,San Francisco 1 Data Center,37.7765973,-122.3919488,True,False
+2409,Dallas Data Center,32.7802712,-96.8018114,False,False
+2410,San Diego SD01 Koll Data Center,32.904555,-117.198849,True,False
+2411,East Syracuse Data Center,43.0932247,-76.0704988,False,False
+2412,Raleigh 4 Data Center,35.9619177,-78.8711413,False,False
+2413,San Jose 1 Data Center,37.3681504,-121.9206885,True,True
+2414,Tampa 3 Data Center,27.9597664,-82.4314152,False,False
+2415,Greensboro 1 Data Center,36.0301026,-79.8003918,False,False
+2416,Fort Myers 1 Data Center,26.649086,-81.853923,False,False
+2417,Lubbock 1 Data Center,33.5816574,-101.8517283,False,False
+2418,Rochester 2 Data Center,43.1554284,-77.6127132,False,False
+2419,Houston 3 Data Center,29.7715,-95.345927,False,False
+2420,Houston 4 Data Center,29.7713345,-95.3509841,False,False
+2421,Dayton 1 Data Center,39.7458511,-84.2143347,False,False
+2422,Kansas City 3 Data Center,39.1006692,-94.5836433,False,False
+2423,New York NYC2 Data Center,40.7671519,-73.990953,False,False
+2424,Daytona Beach 1 Data Center,29.2110448,-81.0242662,False,False
+2425,Los Angeles 4 Data Center,34.0479718,-118.2565453,True,False
+2426,Cleveland 2 Data Center,41.5002408,-81.6841007,False,False
+2427,Jackson 1 Data Center,32.299981,-90.187715,False,False
+2428,Charlotte 3 Data Center,35.230983,-80.839153,False,False
+2429,Cambridge 2 Data Center,42.3621656,-71.0799965,False,False
+2430,Buffalo 3 Data Center,42.9034337,-78.8725011,False,False
+2431,Miami 3 Data Center,25.7732153,-80.1899214,False,False
+2432,Atlanta 3 Data Center,33.7615051,-84.3914096,False,False
+2433,Anaheim 2 Data Center,33.8489582,-117.9710331,True,False
+2434,Akron 1 Data Center,41.0723488,-81.5255094,False,False
+2435,Miami 1 Data Center,25.7792376,-80.1949166,False,False
+2436,Garden City 1 Data Center,40.7287136,-73.6192131,False,False
+2437,New York 2a Data Center,40.7432086,-74.0079542,False,False
+2438,524 W Broad St Data Center,38.0696761,-78.8903642,False,False
+2439,Newark 2 Data Center,40.736528,-74.1662516,False,False
+2440,Newark 1 Data Center,40.7368442,-74.1734023,False,False
+2441,Phoenix 3 Data Center,33.4407037,-112.0464261,False,False
+2442,Atlanta 2 Data Center,33.7586275,-84.3879994,False,False
+2443,Chicago Data Center,41.897642,-87.6433909,False,False
+2444,Denver 5 Data Center,39.6813614,-104.8225594,False,False
+2445,Denver 1 Data Center,39.7451193,-104.9796689,False,False
+2446,SV13 Silicon Valley Data Center,37.3999779,-121.8951265,True,True
+2447,New York 1 Data Center,40.7409573,-74.0021187,False,False
+2448,San Jose SJC1 Silicon Valley Data Center,37.4184873,-121.9429559,True,True
+2449,Nashville TN Data Center,36.1626638,-86.7816016,False,False
+2450,Raleigh 2 Data Center,35.805853,-78.6242248,False,False
+2451,3EX Hosting Data Center – Boca Raton,26.4075638,-80.0977968,False,False
+2452,800 Main St Data Center,37.4156834,-79.1425943,False,False
+2453,751 Chicago Ave Data Center,38.4590961,-78.8746664,False,False
+2454,Providence 1 Data Center,41.829468,-71.4239465,False,False
+2455,342 N Court Ave Data Center,37.7930648,-79.9966396,False,False
+2456,Reno 1 Data Center,39.525084,-119.827138,False,False
+2457,Salt Lake City 1 Data Center,40.7563009,-111.9542098,False,False
+2458,Santa Teresa 1 Data Center,31.8668076,-106.6981723,False,False
+2459,Detroit 4 Data Center,42.496342,-83.293609,False,False
+2460,1145 River Rd Data Center,38.0390496,-78.4573885,False,False
+2461,St Louis 1 Data Center,38.6303796,-90.1949493,False,False
+2462,1200 Greenbrier St Data Center,38.358212,-81.5946572,False,False
+2463,Stamford 1 Data Center,41.048996,-73.530667,False,False
+2464,211 Leon Sullivan Way Data Center,38.3482448,-81.6314643,False,False
+2465,500 Summers St Data Center,38.3527409,-81.6310083,False,False
+2466,Syracuse 1 Data Center,43.0501132,-76.1527408,False,False
+2467,Tallahassee 1 Data Center,30.436695,-84.3281559,False,False
+2468,Herndon 3 Data Center,38.966016,-77.380979,False,False
+2469,Kenai Capital Advisors Data Center,40.1579202,-105.1718362,False,False
+2470,Atlanta 1,33.7421904,-84.5963842,False,False
+2471,"401 Bielenberg Dr, Woodbury",44.9462758,-92.9526655,False,False
+2472,H5 Colo Facility,32.9213173,-96.776298,False,False
+2473,Ashburn WDC1 Data Center,39.021941,-77.453284,False,False
+2474,Boston BOS1 Watertown Data Center,42.3639126,-71.160262,False,False
+2475,DC8 Vienna Data Center,38.9314342,-77.239134,False,False
+2476,Chicago CHI1 Lisle Data Center,41.802407,-88.0946556,False,False
+2477,DC97 Herndon Data Center,38.961736,-77.377342,False,False
+2478,Dallas DAL1 Allen Data Center,33.094894,-96.68326,False,False
+2479,Dallas DAL2 Webb Chapel Data Center,32.9119147,-96.8706428,False,False
+2480,NY8 New York Data Center,40.7176643,-74.0083332,False,False
+2481,Digital Realty SFR2 Data Center,37.7886252,-122.3906859,True,False
+2482,Indianapolis 2 Data Center,39.7601075,-86.1711948,False,False
+2483,Ogden 1 Data Center,41.2385054,-111.9918392,False,False
+2484,New Haven 1 Data Center,41.2998558,-72.9261174,False,False

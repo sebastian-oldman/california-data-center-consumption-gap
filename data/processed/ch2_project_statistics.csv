@@ -1,0 +1,20 @@
+item,value,unit,source
+"Existing data center peak demand, CEC (Dec 2025)",1000.0,MW,"cec_dc_methodology_memo_2026 pp. 2, 18"
+"Existing data center average load, chapter 1 range (low)",800.0,MW,ch1_dc_load_estimates.csv (A and B)
+"Existing data center average load, chapter 1 range (high)",1065.0684931506848,MW,ch1_dc_load_estimates.csv (A and B)
+"Statewide data center electricity use 2023, EPRI",9.33,TWh,epri_powering_intelligence_2024
+Silicon Valley Power cluster 2023 (central),2.46378377245,TWh,svp_fact_sheet_2023; svp_assembly_hearing_2026_01_28
+SVP cluster share of the statewide 2023 estimate (central),26.407114388531618,%,ratio of the two rows above
+SVP cluster share of the statewide 2023 estimate (low),25.446855683494107,%,ratio
+SVP cluster share of the statewide 2023 estimate (high),28.807761151125405,%,ratio
+"Signed agreements, Dec 2025",5086.0,MW,cec_assembly_hearing_2026_01_28 p. 7
+"Active applications located in California, Dec 2025",6987.0,MW,"cec_assembly_hearing_2026_01_28 p. 7 minus VEA 2,600 MW (cec_dc_methodology_memo_2026 Table 1)"
+"Inquiries, Dec 2025",8604.0,MW,cec_assembly_hearing_2026_01_28 p. 7
+"Total requests located in California, Dec 2025",20677.0,MW,sum
+VEA applications located in Nevada (memo line),2600.0,MW,cec_dc_methodology_memo_2026 Table 1
+CAISO record instantaneous peak (Sep 6 2022),52061.0,MW,caiso_key_statistics_2026_08
+Total requests / existing data center peak,20.677,x,ratio
+Total requests / CAISO record peak,39.71687059411075,%,ratio
+Total requests / existing average load (low),19.41377491961415,x,ratio
+Total requests / existing average load (high),25.84625,x,ratio
+Largest single request in the SCE public database (Jan 2026),1000.0,MW,"cec_tn268459: active application, Active Application, Mojave, requested energization 2026"

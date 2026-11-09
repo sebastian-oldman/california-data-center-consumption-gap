@@ -1,0 +1,14 @@
+resource,elcc,basis
+Natural gas,0.95,assumption: firm resource net of forced-outage and ambient derate
+Nuclear,0.95,assumption: firm resource net of forced-outage and ambient derate
+Large hydro,0.55,assumption: summer-peak availability of hydro (CAISO NQC uses historical exceedance)
+Small hydro,0.45,assumption: summer-peak availability of hydro (CAISO NQC uses historical exceedance)
+Geothermal,0.95,assumption: firm resource net of forced-outage and ambient derate
+Biomass,0.9,assumption: firm resource net of forced-outage and ambient derate
+Wind,0.147,"CPUC/E3-Astrape 2023 MTR ELCC study, Table 1, Tranche 6 (2028): 4-hour battery, 8-hour PSH, utility solar, in-state wind"
+Solar,0.088,"CPUC/E3-Astrape 2023 MTR ELCC study, Table 1, Tranche 6 (2028): 4-hour battery, 8-hour PSH, utility solar, in-state wind"
+Batteries,0.765,"CPUC/E3-Astrape 2023 MTR ELCC study, Table 1, Tranche 6 (2028): 4-hour battery, 8-hour PSH, utility solar, in-state wind"
+Pumped storage,0.887,"CPUC/E3-Astrape 2023 MTR ELCC study, Table 1, Tranche 6 (2028): 4-hour battery, 8-hour PSH, utility solar, in-state wind"
+Coal and petcoke,0.95,assumption: firm resource net of forced-outage and ambient derate
+Oil,0.9,assumption: firm resource net of forced-outage and ambient derate
+Other,0.8,assumption: firm resource net of forced-outage and ambient derate

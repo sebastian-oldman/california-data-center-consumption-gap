@@ -1,0 +1,967 @@
+table,zone,year,mw,source
+B-9 adjustments above embedded,AE,2026,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2027,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2028,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2029,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2030,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2031,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2032,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2033,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2034,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2035,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2036,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2037,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2038,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2039,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2040,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2041,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2042,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2043,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2044,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2045,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AE,2046,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2026,18.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2027,25.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2028,43.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2029,110.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2030,176.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2031,243.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2032,307.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2033,355.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2034,355.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2035,355.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2036,355.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2037,354.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2038,354.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2039,354.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2040,354.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2041,354.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2042,354.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2043,354.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2044,354.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2045,354.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,BGE,2046,355.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2026,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2027,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2028,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2029,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2030,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2031,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2032,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2033,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2034,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2035,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2036,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2037,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2038,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2039,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2040,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2041,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2042,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2043,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2044,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2045,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DPL,2046,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2026,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2027,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2028,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2029,1.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2030,77.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2031,80.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2032,112.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2033,193.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2034,245.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2035,245.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2036,245.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2037,245.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2038,245.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2039,245.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2040,245.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2041,245.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2042,245.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2043,245.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2044,245.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2045,245.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,JCPL,2046,245.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2026,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2027,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2028,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2029,10.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2030,75.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2031,75.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2032,126.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2033,187.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2034,234.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2035,234.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2036,233.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2037,233.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2038,233.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2039,233.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2040,234.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2041,233.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2042,233.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2043,234.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2044,234.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2045,234.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,METED,2046,234.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2026,17.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2027,88.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2028,281.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2029,517.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2030,824.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2031,1146.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2032,1414.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2033,1560.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2034,1664.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2035,1698.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2036,1697.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2037,1698.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2038,1698.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2039,1698.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2040,1698.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2041,1698.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2042,1699.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2043,1699.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2044,1700.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2045,1701.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PECO,2046,1702.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2026,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2027,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2028,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2029,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2030,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2031,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2032,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2033,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2034,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2035,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2036,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2037,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2038,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2039,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2040,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2041,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2042,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2043,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2044,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2045,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PENLC,2046,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2026,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2027,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2028,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2029,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2030,142.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2031,229.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2032,437.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2033,642.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2034,799.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2035,946.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2036,1064.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2037,1064.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2038,1064.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2039,1064.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2040,1064.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2041,1064.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2042,1064.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2043,1064.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2044,1064.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2045,1064.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PEPCO,2046,1064.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2026,189.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2027,394.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2028,1274.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2029,1876.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2030,4996.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2031,5906.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2032,6241.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2033,6285.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2034,6284.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2035,6282.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2036,6279.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2037,6278.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2038,6279.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2039,6280.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2040,6281.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2041,6279.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2042,6279.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2043,6278.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2044,6281.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2045,6283.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PL,2046,6284.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2026,72.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2027,144.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2028,392.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2029,702.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2030,1194.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2031,1686.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2032,2077.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2033,2339.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2034,2358.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2035,2363.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2036,2372.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2037,2389.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2038,2394.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2039,2400.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2040,2429.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2041,2431.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2042,2426.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2043,2431.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2044,2431.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2045,2454.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PS,2046,2446.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2026,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2027,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2028,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2029,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2030,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2031,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2032,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2033,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2034,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2035,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2036,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2037,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2038,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2039,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2040,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2041,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2042,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2043,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2044,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2045,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,RECO,2046,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2026,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2027,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2028,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2029,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2030,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2031,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2032,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2033,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2034,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2035,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2036,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2037,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2038,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2039,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2040,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2041,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2042,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2043,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2044,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2045,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,UGI,2046,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2026,1913.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2027,3432.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2028,4748.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2029,6311.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2030,7918.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2031,9273.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2032,10636.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2033,12254.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2034,13892.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2035,15524.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2036,17115.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2037,19135.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2038,20019.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2039,19997.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2040,20008.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2041,19988.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2042,20005.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2043,19987.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2044,19995.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2045,19996.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,AEP,2046,20019.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2026,165.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2027,276.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2028,319.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2029,590.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2030,1213.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2031,1557.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2032,1929.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2033,2197.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2034,2610.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2035,2626.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2036,2624.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2037,2625.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2038,2624.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2039,2624.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2040,2624.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2041,2775.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2042,2775.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2043,2775.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2044,2776.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2045,2776.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,APS,2046,2776.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2026,132.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2027,165.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2028,299.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2029,431.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2030,1129.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2031,1302.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2032,1538.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2033,1823.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2034,2020.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2035,2169.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2036,2211.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2037,2210.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2038,2210.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2039,2209.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2040,2210.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2041,2209.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2042,2209.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2043,2209.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2044,2209.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2045,2210.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,ATSI,2046,2211.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2026,478.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2027,861.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2028,1663.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2029,3128.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2030,4838.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2031,6479.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2032,8144.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2033,9520.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2034,10146.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2035,10383.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2036,10405.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2037,10459.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2038,10479.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2039,10497.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2040,10512.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2041,10483.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2042,10479.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2043,10474.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2044,10483.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2045,10511.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,COMED,2046,10486.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2026,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2027,144.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2028,277.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2029,411.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2030,954.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2031,1392.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2032,1821.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2033,2144.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2034,2242.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2035,2242.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2036,2241.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2037,2241.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2038,2241.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2039,2241.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2040,2241.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2041,2241.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2042,2241.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2043,2241.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2044,2242.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2045,2243.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DAYTON,2046,2244.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2026,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2027,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2028,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2029,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2030,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2031,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2032,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2033,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2034,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2035,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2036,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2037,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2038,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2039,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2040,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2041,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2042,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2043,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2044,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2045,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DEOK,2046,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2026,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2027,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2028,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2029,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2030,46.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2031,75.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2032,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2033,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2034,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2035,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2036,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2037,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2038,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2039,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2040,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2041,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2042,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2043,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2044,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2045,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DLCO,2046,87.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2026,-10.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2027,-10.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2028,-10.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2029,-10.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2030,-10.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2031,-10.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2032,-9.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2033,-9.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2034,-9.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2035,-9.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2036,-9.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2037,-9.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2038,-8.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2039,-8.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2040,-8.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2041,-8.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2042,-8.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2043,-8.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2044,-8.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2045,-8.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,EKPC,2046,-8.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2026,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2027,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2028,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2029,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2030,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2031,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2032,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2033,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2034,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2035,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2036,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2037,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2038,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2039,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2040,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2041,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2042,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2043,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2044,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2045,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,OVEC,2046,0.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2026,3429.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2027,5266.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2028,6956.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2029,8213.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2030,10135.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2031,12044.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2032,13912.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2033,15512.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2034,16962.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2035,18651.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2036,20451.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2037,22822.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2038,24890.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2039,26408.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2040,27471.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2041,28249.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2042,29035.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2043,29743.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2044,30403.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2045,30998.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,DOM,2046,31665.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2026,6403.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2027,10785.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2028,16242.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2029,22290.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2030,33707.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2031,41477.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2032,48772.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2033,55089.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2034,59889.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2035,63796.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2036,67370.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2037,71831.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2038,74809.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2039,76329.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2040,77450.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2041,78328.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2042,79123.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2043,79813.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2044,80496.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2045,81148.0,pjm_2026_load_report_tables
+B-9 adjustments above embedded,PJM RTO,2046,81810.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2026,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2027,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2028,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2029,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2030,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2031,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2032,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2033,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2034,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2035,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2036,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2037,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2038,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2039,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2040,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2041,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2042,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2043,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2044,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2045,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AE,2046,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2026,18.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2027,25.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2028,43.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2029,110.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2030,176.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2031,243.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2032,307.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2033,355.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2034,355.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2035,355.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2036,355.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2037,354.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2038,354.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2039,354.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2040,354.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2041,354.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2042,354.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2043,354.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2044,354.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2045,354.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,BGE,2046,355.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2026,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2027,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2028,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2029,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2030,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2031,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2032,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2033,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2034,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2035,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2036,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2037,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2038,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2039,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2040,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2041,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2042,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2043,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2044,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2045,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DPL,2046,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2026,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2027,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2028,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2029,1.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2030,77.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2031,80.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2032,112.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2033,193.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2034,245.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2035,245.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2036,245.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2037,245.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2038,245.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2039,245.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2040,245.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2041,245.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2042,245.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2043,245.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2044,245.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2045,245.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,JCPL,2046,245.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2026,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2027,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2028,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2029,10.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2030,75.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2031,75.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2032,126.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2033,187.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2034,234.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2035,234.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2036,233.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2037,233.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2038,233.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2039,233.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2040,234.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2041,233.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2042,233.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2043,234.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2044,234.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2045,234.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,METED,2046,234.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2026,17.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2027,88.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2028,281.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2029,517.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2030,824.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2031,1146.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2032,1414.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2033,1560.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2034,1664.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2035,1698.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2036,1697.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2037,1698.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2038,1698.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2039,1698.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2040,1698.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2041,1698.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2042,1699.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2043,1699.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2044,1700.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2045,1701.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PECO,2046,1702.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2026,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2027,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2028,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2029,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2030,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2031,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2032,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2033,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2034,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2035,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2036,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2037,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2038,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2039,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2040,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2041,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2042,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2043,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2044,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2045,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PENLC,2046,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2026,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2027,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2028,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2029,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2030,142.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2031,229.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2032,437.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2033,642.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2034,799.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2035,946.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2036,1064.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2037,1064.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2038,1064.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2039,1064.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2040,1064.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2041,1064.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2042,1064.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2043,1064.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2044,1064.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2045,1064.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PEPCO,2046,1064.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2026,189.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2027,394.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2028,1274.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2029,1876.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2030,4996.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2031,5906.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2032,6241.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2033,6285.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2034,6284.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2035,6282.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2036,6279.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2037,6278.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2038,6279.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2039,6280.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2040,6281.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2041,6279.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2042,6279.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2043,6278.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2044,6281.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2045,6283.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PL,2046,6284.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2026,308.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2027,383.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2028,628.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2029,938.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2030,1446.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2031,1933.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2032,2322.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2033,2568.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2034,2590.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2035,2602.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2036,2608.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2037,2626.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2038,2634.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2039,2641.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2040,2677.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2041,2680.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2042,2683.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2043,2685.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2044,2686.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2045,2709.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PS,2046,2710.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2026,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2027,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2028,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2029,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2030,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2031,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2032,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2033,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2034,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2035,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2036,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2037,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2038,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2039,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2040,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2041,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2042,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2043,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2044,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2045,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,RECO,2046,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2026,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2027,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2028,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2029,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2030,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2031,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2032,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2033,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2034,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2035,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2036,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2037,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2038,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2039,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2040,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2041,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2042,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2043,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2044,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2045,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,UGI,2046,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2026,2699.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2027,4191.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2028,5496.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2029,7051.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2030,8665.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2031,10031.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2032,11393.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2033,13023.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2034,14649.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2035,16276.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2036,17894.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2037,19896.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2038,20729.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2039,20727.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2040,20725.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2041,20722.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2042,20724.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2043,20723.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2044,20724.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2045,20725.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,AEP,2046,20726.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2026,165.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2027,276.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2028,319.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2029,590.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2030,1213.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2031,1557.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2032,1929.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2033,2197.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2034,2610.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2035,2626.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2036,2624.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2037,2625.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2038,2624.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2039,2624.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2040,2624.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2041,2775.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2042,2775.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2043,2775.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2044,2776.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2045,2776.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,APS,2046,2776.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2026,132.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2027,165.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2028,299.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2029,431.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2030,1129.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2031,1302.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2032,1538.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2033,1823.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2034,2020.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2035,2169.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2036,2211.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2037,2210.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2038,2210.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2039,2209.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2040,2210.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2041,2209.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2042,2209.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2043,2209.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2044,2209.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2045,2210.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,ATSI,2046,2211.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2026,885.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2027,1275.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2028,2058.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2029,3504.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2030,5176.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2031,6850.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2032,8496.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2033,9892.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2034,10537.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2035,10789.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2036,10846.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2037,10854.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2038,10860.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2039,10866.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2040,10866.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2041,10865.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2042,10866.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2043,10865.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2044,10868.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2045,10870.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,COMED,2046,10870.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2026,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2027,144.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2028,277.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2029,411.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2030,954.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2031,1392.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2032,1821.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2033,2144.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2034,2242.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2035,2242.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2036,2241.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2037,2241.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2038,2241.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2039,2241.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2040,2241.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2041,2241.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2042,2241.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2043,2241.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2044,2242.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2045,2243.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DAYTON,2046,2244.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2026,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2027,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2028,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2029,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2030,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2031,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2032,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2033,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2034,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2035,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2036,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2037,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2038,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2039,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2040,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2041,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2042,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2043,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2044,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2045,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DEOK,2046,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2026,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2027,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2028,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2029,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2030,46.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2031,75.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2032,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2033,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2034,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2035,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2036,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2037,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2038,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2039,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2040,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2041,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2042,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2043,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2044,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2045,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DLCO,2046,87.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2026,-10.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2027,-10.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2028,-10.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2029,-10.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2030,-10.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2031,-10.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2032,-9.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2033,-9.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2034,-9.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2035,-9.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2036,-9.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2037,-9.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2038,-8.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2039,-8.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2040,-8.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2041,-8.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2042,-8.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2043,-8.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2044,-8.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2045,-8.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,EKPC,2046,-8.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2026,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2027,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2028,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2029,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2030,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2031,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2032,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2033,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2034,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2035,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2036,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2037,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2038,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2039,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2040,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2041,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2042,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2043,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2044,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2045,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,OVEC,2046,0.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2026,7066.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2027,8925.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2028,10615.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2029,11932.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2030,13896.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2031,15829.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2032,17735.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2033,19311.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2034,20734.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2035,22426.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2036,24224.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2037,26618.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2038,28724.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2039,30258.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2040,31350.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2041,32157.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2042,32957.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2043,33669.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2044,34348.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2045,35010.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,DOM,2046,35686.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2026,11469.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2027,15856.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2028,21280.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2029,27361.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2030,38805.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2031,46638.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2032,53949.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2033,60258.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2034,65041.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2035,68968.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2036,72599.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2037,77020.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2038,79974.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2039,81519.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2040,82648.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2041,83601.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2042,84408.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2043,85120.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2044,85810.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2045,86503.0,pjm_2026_load_report_tables
+B-9b total load associated with adjustments,PJM RTO,2046,87186.0,pjm_2026_load_report_tables

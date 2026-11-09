@@ -1,0 +1,22 @@
+benchmark,value,unit,source_ids,basis,caiso_value,caiso_basis
+Total electricity consumption 2025,84.473,TWh,statfin_ehk_12su_supply_2025_2026,"Statistics Finland 12su, twelve months of 2025",224.07526024934236,CAISO demand 2025 (Table 2.2)
+Total electricity generation 2025,78.912,TWh,statfin_ehk_12su_supply_2025_2026,Statistics Finland 12su,187.98423149205027,CAISO demand minus net imports 2025
+Net imports 2025,5.562,TWh,statfin_ehk_12su_supply_2025_2026,"Statistics Finland 12su (Sweden and Norway in, Estonia out)",36.091028757292094,CAISO net imports 2025 (Table 2.2)
+Wind generation 2025,22.16,TWh,statfin_ehk_12su_supply_2025_2026,Statistics Finland 12su,19.814217,CAISO wind 2025
+Nuclear generation 2025,31.328,TWh,statfin_ehk_12su_supply_2025_2026,Statistics Finland 12su,17.558394,"California nuclear generation 2025 (EIA-923, chapter 4)"
+"Average consumption, January to June 2026",10635.12891344383,MW,statfin_ehk_12su_supply_2025_2026,"Statistics Finland 12su, six months over 4,344 h; Manner's slide 4 shows 10,454 MWh/h to early July",24888.024699907663,"CAISO demand, January to June 2026 (Figure 2.9)"
+"Average generation inside Finland, January to June 2026",9761.049723756905,MW,statfin_ehk_12su_supply_2025_2026,"Statistics Finland 12su; Manner's slide 4 shows 9,609 MWh/h",16703.321510824506,"net generation inside CAISO, January to June 2026"
+"Wind generation, January to June 2026",10.515,TWh,statfin_ehk_12su_supply_2025_2026,Statistics Finland 12su,10.52167,"CAISO wind, January to June 2026"
+"Wind capacity factor, January to June 2026",25.737162259407096,%,statfin_ehk_12su_supply_2025_2026; manner2026,"Statistics Finland wind generation over 9,405 MW installed (Manner slide 8; Fingrid dataset 268 holds the series behind it) times 4,344 h; Manner's slide shows 24%",24.2468604147288,"CAISO wind over 9,994 MW nameplate (Table 2.11)"
+"Electricity price with taxes, enterprises 2,000 to 19,999 MWh a year, 2025",7.062333333333334,c/kWh,statfin_ehi_13rb_price_2025_2026,"Statistics Finland 13rb, total price, twelve-month mean",,
+"Electricity price with taxes, enterprises 20,000 to 69,999 MWh a year, 2025",4.72875,c/kWh,statfin_ehi_13rb_price_2025_2026,Statistics Finland 13rb,3.7504475424277013,"mean day-ahead price of the three DLAPs 2025, wholesale only, in cents (Table 2.5)"
+"Electricity price with taxes, enterprises 70,000 to 150,000 MWh a year, 2025",4.303166666666667,c/kWh,statfin_ehi_13rb_price_2025_2026,Statistics Finland 13rb,,
+"Electricity price with taxes, enterprises 20,000 to 69,999 MWh a year, January to June 2026",6.501333333333332,c/kWh,statfin_ehi_13rb_price_2025_2026,Statistics Finland 13rb; Manner's slide 5 gives 6.23 c/kWh with taxes as the 2025-2026 hourly mean,,
+"Electricity price with taxes, enterprises 70,000 to 150,000 MWh a year, January to June 2026",6.978333333333333,c/kWh,statfin_ehi_13rb_price_2025_2026,Statistics Finland 13rb,,
+"Energy component of that price, 2025 and January to June 2026",4.690458333333333,c/kWh,statfin_ehi_13rb_price_2025_2026,"Statistics Finland 13rb, electric energy excluding tax, 20,000 to 69,999 MWh class, mean of the two periods",,
+"Household price with taxes, 5,000 to 15,000 kWh a year, 2025",17.607666666666667,c/kWh,statfin_ehi_13rb_price_2025_2026,Statistics Finland 13rb,,not compiled (retail tariffs are outside the record)
+"CO2 factor of electricity consumed, January to June 2026 (mean)",29.0,g/kWh,fingrid_dataset_265_page; manner2026,Fingrid dataset 265 as shown on Manner's slide 6 (the data API requires a key),162.59330831186517,"CAISO consumption factor, January to September 2026 (Figure 2.11)"
+"CO2 factor of electricity produced, January to June 2026 (mean)",31.0,g/kWh,fingrid_dataset_266_page; manner2026,Fingrid dataset 266 as shown on Manner's slide 6,116.38690168159997,"in-CAISO production factor, January to September 2026 (Figure 2.11)"
+Data center capacity operating,285.0,MW,manner2026,Manner slide 9 (half of it one Google site),1000.0,"CEC, existing data center peak demand, December 2025"
+"Data center capacity registered, all phases (June 15 2026)",7777.0,MW,ek_green_investments_dashboard; manner2026,"EK dashboard as read by Manner (slide 12): 2,446 decided or dated by end-2027, 3,310 planning, 2,020 feasibility",,
+"Data center capacity registered, all phases (September 15 2026)",9275.5,MW,ek_green_investments_excel_2026_09,"EK workbook, Theme = Data center, phases feasibility study, planning and investment decision (chapter 5, EK registry table)",,

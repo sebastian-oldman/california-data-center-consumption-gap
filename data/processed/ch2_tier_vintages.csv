@@ -1,0 +1,50 @@
+vintage,label,utility,tier,mw,source,complete_tiers,note
+2024-12,Dec 2024 (2024 IEPR Update),PG&E,Agreements + applications (no inquiries),5808.0,cec_prelim_dc_forecast_2025 p.7,False,
+2024-12,Dec 2024 (2024 IEPR Update),SCE,Agreements + applications (no inquiries),963.0,cec_prelim_dc_forecast_2025 p.7,False,
+2025-08,Summer 2025 (2025 IEPR preliminary),PG&E,Agreements + applications (no inquiries),10080.0,cec_prelim_dc_forecast_2025 p.7,False,
+2025-08,Summer 2025 (2025 IEPR preliminary),PG&E,Inquiry,1588.0,cec_prelim_dc_forecast_2025 p.6 minus p.7,False,residual: utility total minus agreements + applications
+2025-08,Summer 2025 (2025 IEPR preliminary),SVP,All tiers,1375.0,cec_prelim_dc_forecast_2025 p.6,False,"workshop copy TN267165 p.7 labelled SVP as 1,382 MW; published deck says 1,375 MW"
+2025-08,Summer 2025 (2025 IEPR preliminary),Palo Alto,All tiers,85.0,cec_prelim_dc_forecast_2025 p.6,False,
+2025-08,Summer 2025 (2025 IEPR preliminary),SCE,Agreements + applications (no inquiries),143.0,cec_prelim_dc_forecast_2025 p.7,False,"workshop copy TN267165 p.8 labelled SCE 2025 as 2,492 MW; published deck says 143 MW"
+2025-08,Summer 2025 (2025 IEPR preliminary),SCE,Inquiry,5685.0,cec_prelim_dc_forecast_2025 p.6 minus p.7,False,residual: utility total minus agreements + applications
+2025-08,Summer 2025 (2025 IEPR preliminary),SDG&E,All tiers,100.0,cec_prelim_dc_forecast_2025 p.6,False,
+2025-08,Summer 2025 (2025 IEPR preliminary),Burbank,All tiers,100.0,cec_prelim_dc_forecast_2025 p.6,False,
+2025-08,Summer 2025 (2025 IEPR preliminary),VEA,All tiers,2600.0,cec_prelim_dc_forecast_2025 p.6,False,
+2025-12,Dec 2025 (2025 IEPR final),PG&E,Signed agreement,4356.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),PG&E,Active application,3617.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),PG&E,Inquiry,6774.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),SVP,Signed agreement,644.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),SVP,Active application,196.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),SVP,Inquiry,198.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),Palo Alto,Signed agreement,14.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),Palo Alto,Active application,0.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),Palo Alto,Inquiry,55.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),SCE,Signed agreement,72.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),SCE,Active application,3174.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),SCE,Inquiry,1378.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),SDG&E,Signed agreement,0.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),SDG&E,Active application,0.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),SDG&E,Inquiry,100.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),Burbank,Signed agreement,0.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),Burbank,Active application,0.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),Burbank,Inquiry,100.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),VEA,Signed agreement,0.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),VEA,Active application,2600.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-12,Dec 2025 (2025 IEPR final),VEA,Inquiry,0.0,cec_dc_methodology_memo_2026 Table 1 p.5; cec_assembly_hearing_2026_01_28 p.7,True,
+2025-08,SCE database Aug 29 2025,SCE,Signed agreement,51.0549,cec_tn266008,True,
+2025-08,SCE database Aug 29 2025,SCE,Active application,216.07750000000001,cec_tn266008,True,
+2025-08,SCE database Aug 29 2025,SCE,Inquiry,5934.25,cec_tn266008,True,
+2025-08,SCE database Aug 29 2025,SCE,Canceled,708.787825,cec_tn266008,True,
+2026-01,SCE database Jan 29 2026,SCE,Signed agreement,75.98935,cec_tn268459,True,
+2026-01,SCE database Jan 29 2026,SCE,Active application,3313.45265,cec_tn268459,True,
+2026-01,SCE database Jan 29 2026,SCE,Inquiry,1772.5,cec_tn268459,True,
+2026-01,SCE database Jan 29 2026,SCE,Canceled,3136.587825,cec_tn268459,True,
+2026-08,Aug 2026 workshop (restates Dec 2025),all,Total restated,23278.0,cec_tn272026 p.5,False,
+2026-03,PG&E earnings pipeline Mar 2026,PG&E,PG&E: application + preliminary engineering,1700.0,cec_tn272065 p.9 (PG&E Q2 2026 earnings); cec_tn272807 p.3,False,PG&E stage definitions (PES fee paid and later); no inquiries
+2026-03,PG&E earnings pipeline Mar 2026,PG&E,PG&E: final engineering (WPA signed),3110.0,cec_tn272065 p.9 (PG&E Q2 2026 earnings); cec_tn272807 p.3,False,PG&E stage definitions (PES fee paid and later); no inquiries
+2026-03,PG&E earnings pipeline Mar 2026,PG&E,PG&E: interconnection construction agreement,140.0,cec_tn272065 p.9 (PG&E Q2 2026 earnings); cec_tn272807 p.3,False,PG&E stage definitions (PES fee paid and later); no inquiries
+2026-03,PG&E earnings pipeline Mar 2026,PG&E,PG&E: construction,140.0,cec_tn272065 p.9 (PG&E Q2 2026 earnings); cec_tn272807 p.3,False,PG&E stage definitions (PES fee paid and later); no inquiries
+2026-06,PG&E earnings pipeline Jun 2026,PG&E,PG&E: application + preliminary engineering,8200.0,cec_tn272065 p.9 (PG&E Q2 2026 earnings); cec_tn272807 p.3,False,PG&E stage definitions (PES fee paid and later); no inquiries
+2026-06,PG&E earnings pipeline Jun 2026,PG&E,PG&E: final engineering (WPA signed),3880.0,cec_tn272065 p.9 (PG&E Q2 2026 earnings); cec_tn272807 p.3,False,PG&E stage definitions (PES fee paid and later); no inquiries
+2026-06,PG&E earnings pipeline Jun 2026,PG&E,PG&E: interconnection construction agreement,490.0,cec_tn272065 p.9 (PG&E Q2 2026 earnings); cec_tn272807 p.3,False,PG&E stage definitions (PES fee paid and later); no inquiries
+2026-06,PG&E earnings pipeline Jun 2026,PG&E,PG&E: construction,140.0,cec_tn272065 p.9 (PG&E Q2 2026 earnings); cec_tn272807 p.3,False,PG&E stage definitions (PES fee paid and later); no inquiries

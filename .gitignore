@@ -1,0 +1,9 @@
+# raw files come from the release archive; the manifests and SHA256SUMS are the record
+data/raw/*
+!data/raw/manifest.csv
+!data/raw/manifest_frozen_2026-09-26.csv
+data/*.zip
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

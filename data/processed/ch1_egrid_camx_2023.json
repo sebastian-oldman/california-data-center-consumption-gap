@@ -1,0 +1,9 @@
+{
+ "subregion": "CAMX",
+ "year": 2023,
+ "co2_output_rate_lb_per_MWh": 436.655,
+ "co2_output_rate_g_per_kWh": 198.06337632235,
+ "co2e_output_rate_g_per_kWh": 198.76553731111,
+ "net_generation_TWh": 216.841822331,
+ "co2_Mt": 47.342486547
+}

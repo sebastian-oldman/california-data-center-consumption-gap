@@ -1,0 +1,521 @@
+scenario,metric,year,value,source
+Planning,energy_caiso_GWh,2025,212699.679,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2026,215318.345,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2027,220054.937,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2028,227233.90600000002,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2029,235579.61200000002,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2030,244109.478,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2031,254306.64800000002,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2032,264750.972,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2033,276320.052,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2034,286649.375,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2035,296238.23699999996,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2036,304627.676,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2037,311899.395,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2038,318749.655,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2039,326106.588,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2040,333833.481,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2041,340814.901,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2042,347390.66800000006,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2043,353291.438,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2044,358550.805,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2045,363424.49199999997,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2046,367477.8,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2047,371287.453,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2048,374602.52,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2049,377559.733,cec_tn268727 Form 1.5a
+Planning,energy_caiso_GWh,2050,379905.793,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2025,263195.7089746139,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2026,266256.40894401475,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2027,271624.35752071836,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2028,279279.3976302107,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2029,288521.8901712959,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2030,298166.6609763933,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2031,309472.24592979206,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2032,321076.1238571615,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2033,333718.1356551002,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2034,345149.5361382606,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2035,355812.0722130346,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2036,365372.7696915102,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2037,373930.4180493568,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2038,382039.79812149727,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2039,390756.64961262967,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2040,399850.3795517075,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2041,408137.8665154419,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2042,415877.2046057237,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2043,422851.5649993438,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2044,429053.9880370744,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2045,434783.1912031572,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2046,439532.2325550151,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2047,444015.7683946864,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2048,447912.0511979722,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2049,451373.3190302724,cec_tn268727 Form 1.5a
+Planning,energy_statewide_GWh,2050,454096.9413228327,cec_tn268727 Form 1.5a
+Planning,peak_caiso_coincident_MW,2025,46479.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2026,46844.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2027,47360.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2028,48356.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2029,49501.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2030,50498.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2031,51882.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2032,53211.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2033,54704.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2034,56022.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2035,57350.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2036,58229.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2037,59103.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2038,59958.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2039,60866.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2040,62015.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2041,62774.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2042,63592.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2043,64414.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2044,65166.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2045,66026.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2046,66861.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2047,67386.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2048,67899.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2049,68448.0,cec_tn268727 Form 1.5b
+Planning,peak_caiso_coincident_MW,2050,68851.0,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2025,57560.00332626768,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2026,58807.42513190397,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2027,59423.262272033724,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2028,60532.417332423414,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2029,61793.563722311555,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2030,62832.026253934004,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2031,64383.05969879214,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2032,65818.81797325962,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2033,67417.05775588656,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2034,68837.12735844469,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2035,70278.70858837568,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2036,71223.67599978056,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2037,72192.00183871869,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2038,73145.0067624395,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2039,74156.31982799515,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2040,75451.53446172977,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2041,76281.71436376606,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2042,77170.97716856058,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2043,78086.95934078361,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2044,78917.98189302866,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2045,79898.77713003107,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2046,80856.80454878749,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2047,81447.33061360144,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2048,82029.81899630112,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2049,82668.78044929123,cec_tn268727 Form 1.5b
+Planning,peak_statewide_coincident_MW,2050,83138.45763459506,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2025,60342.70793424383,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2026,61453.78437061232,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2027,62157.28441077446,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2028,63156.20645329279,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2029,64382.59932078581,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2030,65522.09003390559,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2031,67054.82885825976,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2032,68512.87344197398,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2033,70071.64137694133,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2034,71451.91096165005,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2035,72809.23227163628,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2036,73853.48079463413,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2037,74852.34361501987,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2038,75772.75192682617,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2039,76806.23925141527,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2040,78208.49934265019,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2041,79318.44938455574,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2042,80401.40145499138,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2043,81447.36315505771,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2044,82312.49902230097,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2045,83365.7446349161,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2046,84380.78307820176,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2047,85192.9940684964,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2048,85963.44232877961,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2049,86542.06789232648,cec_tn268727 Form 1.5b
+Planning,peak_statewide_noncoincident_MW,2050,86967.48043977292,cec_tn268727 Form 1.5b
+Baseline,energy_caiso_GWh,2025,213493.44999999998,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2026,219578.617,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2027,226016.83000000002,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2028,236876.77399999998,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2029,248709.691,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2030,260713.993,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2031,274746.18999999994,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2032,288570.274,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2033,303060.37,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2034,315451.96400000004,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2035,325402.07499999995,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2036,332760.665,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2037,337149.201,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2038,340399.37600000005,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2039,343765.018,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2040,347160.909,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2041,350254.385,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2042,353365.597,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2043,356253.491,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2044,359005.93799999997,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2045,361586.044,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2046,364010.323,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2047,366435.775,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2048,368656.855,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2049,370713.216,cec_tn268722 Form 1.5a
+Baseline,energy_caiso_GWh,2050,372698.888,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2025,263989.47997461393,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2026,270798.0804371702,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2027,278075.95887512283,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2028,289588.1389716693,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2029,302512.15607839025,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2030,315817.84552488895,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2031,331011.21987418394,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2032,345961.1019374678,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2033,361435.6611676888,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2034,374785.77112200303,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2035,385586.3145803319,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2036,393814.8604047638,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2037,399088.088457401,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2038,403164.9431066249,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2039,407348.5584980297,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2040,411500.534261571,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2041,415286.3447627193,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2042,419068.19615472836,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2043,422577.61153620464,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2044,425919.68863320246,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2045,429040.5338002576,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2046,431962.7071133667,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2047,434881.12087342434,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2048,437548.1866475307,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2049,440026.4495219556,cec_tn268722 Form 1.5a
+Baseline,energy_statewide_GWh,2050,442413.1776548208,cec_tn268722 Form 1.5a
+Baseline,peak_caiso_coincident_MW,2025,46479.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2026,47259.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2027,47966.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2028,49113.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2029,50395.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2030,51485.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2031,52843.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2032,54025.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2033,55421.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2034,56587.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2035,57702.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2036,58353.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2037,58933.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2038,59439.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2039,59952.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2040,60589.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2041,60946.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2042,61408.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2043,61861.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2044,62295.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2045,62795.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2046,63309.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2047,63623.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2048,63957.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2049,64355.0,cec_tn268722 Form 1.5b
+Baseline,peak_caiso_coincident_MW,2050,64714.0,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2025,57560.00332626768,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2026,59297.24436904978,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2027,60170.96269790161,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2028,61492.91112067676,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2029,62959.92972811493,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2030,64194.751572710054,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2031,65734.7435110064,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2032,67077.09965775209,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2033,68653.35896911158,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2034,69999.71460446155,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2035,71303.24748805664,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2036,72099.04274515144,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2037,72832.3376554826,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2038,73499.23867022552,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2039,74179.05134485303,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2040,75012.31153355804,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2041,75502.41873276037,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2042,76114.57511408474,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2043,76714.81886704602,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2044,77283.75901956612,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2045,77928.36776989223,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2046,78588.54788657451,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2047,78981.27671169802,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2048,79398.16598982408,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2049,79911.69319278697,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_coincident_MW,2050,80372.48778779678,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2025,60342.70793424383,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2026,61958.5248723773,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2027,62921.97218788406,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2028,64133.52663089823,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2029,65538.5445700403,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2030,66874.2605778524,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2031,68384.38497115142,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2032,69818.53854797543,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2033,71350.1410999962,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2034,72630.87358026323,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2035,73819.1639534423,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2036,74641.83968737414,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2037,75347.29204655223,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2038,75920.40169982397,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2039,76465.59536148782,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2040,77173.94971767714,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2041,77674.10744142918,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2042,78222.94686156159,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2043,78758.53011472861,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2044,79231.51568801013,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2045,79833.29721533827,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2046,80450.57100856131,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2047,81002.26783891059,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2048,81542.1163418485,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2049,81982.90295497436,cec_tn268722 Form 1.5b
+Baseline,peak_statewide_noncoincident_MW,2050,82409.30949518601,cec_tn268722 Form 1.5b
+Local Reliability,energy_caiso_GWh,2025,212917.615,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2026,217579.05099999998,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2027,226429.94199999998,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2028,243513.718,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2029,263344.436,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2030,281001.576,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2031,295899.591,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2032,310614.51,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2033,324738.204,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2034,337642.638,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2035,348863.26,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2036,358062.26800000004,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2037,365662.006,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2038,372151.29000000004,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2039,378078.877,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2040,383569.61399999994,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2041,388436.429,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2042,393077.39800000004,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2043,397149.081,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2044,400666.50899999996,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2045,403977.72,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2046,406534.799,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2047,409027.686,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2048,411168.144,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2049,413224.395,cec_tn268725 Form 1.5a
+Local Reliability,energy_caiso_GWh,2050,415074.93000000005,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2025,263415.39103349816,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2026,268847.2656661958,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2027,278829.2532609634,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2028,297003.57461518707,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2029,318495.15771036793,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2030,338103.8506193163,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2031,354906.8239092945,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2032,371550.3835647544,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2033,387483.3210218758,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2034,402208.9189000795,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2035,415192.702030237,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2036,426051.69979665737,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2037,435200.8240049765,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2038,443030.61240623816,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2039,450126.6831834417,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2040,456640.19827573514,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2041,462471.50038724084,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2042,467988.4383199545,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2043,472849.1760549967,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2044,477054.82160906744,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2045,480999.8936646196,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2046,484014.1806343873,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2047,486957.00537761324,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2048,489477.78873965377,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2049,491895.9673200759,cec_tn268725 Form 1.5a
+Local Reliability,energy_statewide_GWh,2050,494077.1514321177,cec_tn268725 Form 1.5a
+Local Reliability,peak_caiso_coincident_MW,2025,46481.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2026,47075.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2027,48067.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2028,50222.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2029,52729.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2030,54839.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2031,56766.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2032,58595.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2033,60383.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2034,62022.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2035,63564.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2036,64498.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2037,65440.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2038,66297.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2039,67096.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2040,68092.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2041,68641.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2042,69273.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2043,69940.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2044,70530.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2045,71176.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2046,71762.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2047,72034.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2048,72322.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2049,72716.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_caiso_coincident_MW,2050,73069.0,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2025,57562.48014389828,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2026,59095.442307565034,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2027,60245.944760017,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2028,62583.29936359629,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2029,65285.42179942095,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2030,67609.6555014427,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2031,69752.56938379093,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2032,71792.76524983134,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2033,73789.26202679792,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2034,75640.34053962509,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2035,77407.92433778718,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2036,78475.75685106732,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2037,79543.73411248665,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2038,80513.59846428323,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2039,81415.52736539433,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2040,82566.15117085117,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2041,83177.68251069343,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2042,83876.92218930539,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2043,84633.78459510257,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2044,85303.30569508184,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2045,86062.99173455616,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2046,86750.54017091448,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2047,87057.81800918818,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2048,87384.59343338075,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2049,87856.3912765282,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_coincident_MW,2050,88282.86548647919,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2025,60342.70793424383,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2026,61760.54318953978,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2027,63032.195934450974,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2028,65316.069374833736,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2029,68117.02792992363,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2030,70564.8578982216,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2031,72779.03907325781,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2032,74909.76831827695,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2033,76935.96473648452,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2034,78822.20582078148,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2035,80580.28043400415,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2036,81865.52798485555,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2037,83189.08341877251,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2038,84329.36277299673,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2039,85363.99114933067,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2040,86635.52794535297,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2041,87577.64995283919,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2042,88527.67007273936,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2043,89462.04882922409,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2044,90164.13067152497,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2045,90951.61536587584,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2046,91618.63784472893,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2047,92089.07680881406,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2048,92549.95303250279,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2049,92891.01340163537,cec_tn268725 Form 1.5b
+Local Reliability,peak_statewide_noncoincident_MW,2050,93207.53887359123,cec_tn268725 Form 1.5b
+Local Reliability plus known,energy_caiso_GWh,2025,212917.615,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2026,224747.524,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2027,240781.33399999997,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2028,262383.836,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2029,282428.652,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2030,300227.901,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2031,315155.725,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2032,329998.264,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2033,344139.58499999996,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2034,357098.407,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2035,368318.897,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2036,377517.943,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2037,385117.6209999999,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2038,391607.01599999995,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2039,397534.46900000004,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2040,403025.372,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2041,407892.00700000004,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2042,412532.97,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2043,416604.70499999996,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2044,420122.213,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2045,423433.36399999994,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2046,425990.48199999996,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2047,428483.257,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2048,430624.05799999996,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2049,432680.017,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_caiso_GWh,2050,434530.61199999996,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2025,263415.39103349816,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2026,276015.73866619583,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2027,293180.6452609635,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2028,315873.6926151871,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2029,337579.37371036795,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2030,357330.1756193163,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2031,374162.95790929446,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2032,390934.1375647544,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2033,406884.7020218757,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2034,421664.68790007953,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2035,434648.339030237,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2036,445507.37479665736,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2037,454656.4390049764,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2038,462486.33840623806,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2039,469582.27518344176,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2040,476095.95627573517,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2041,481927.0783872409,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2042,487444.0103199544,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2043,492304.8000549966,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2044,496510.52560906747,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2045,500455.53766461957,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2046,503469.86363438726,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2047,506412.57637761324,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2048,508933.70273965376,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2049,511351.5893200759,cec_tn268726 Form 1.5a
+Local Reliability plus known,energy_statewide_GWh,2050,513532.8334321176,cec_tn268726 Form 1.5a
+Local Reliability plus known,peak_caiso_coincident_MW,2025,46481.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2026,48516.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2027,50972.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2028,54009.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2029,56562.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2030,58644.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2031,60516.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2032,62277.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2033,64069.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2034,65718.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2035,67260.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2036,68194.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2037,69136.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2038,69993.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2039,70792.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2040,71788.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2041,72337.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2042,72970.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2043,73636.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2044,74226.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2045,74872.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2046,75458.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2047,75730.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2048,76018.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2049,76412.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_caiso_coincident_MW,2050,76766.0,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2025,57562.48014389828,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2026,60536.67620029804,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2027,63149.65465774511,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2028,66363.58448642497,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2029,69111.2445557476,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2030,71395.76257925719,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2031,73470.70819402607,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2032,75423.3499433944,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2033,77424.11911809097,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2034,79285.12390174884,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2035,81052.20993456252,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2036,82121.76412072609,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2037,83204.39620396016,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2038,84175.96719789831,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2039,85078.66139904587,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2040,86229.78099398635,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2041,86844.6366769554,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2042,87546.8543553933,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2043,88303.75181261617,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2044,88973.10464055745,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2045,89733.0622569655,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2046,90419.76880425321,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2047,90728.65376467753,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2048,91056.21313490235,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2049,91526.72321132071,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_coincident_MW,2050,91953.11260078216,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2025,60342.70793424383,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2026,63265.54318953978,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2027,66077.19593445098,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2028,69299.06937483374,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2029,72150.02792992363,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2030,74626.8578982216,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2031,76847.0390732578,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2032,79005.76831827695,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2033,81034.96473648452,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2034,82932.20582078148,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2035,84690.28043400415,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2036,85976.52798485555,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2037,87236.08341877251,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2038,88374.36277299673,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2039,89409.99114933067,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2040,90682.52794535297,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2041,91621.64995283919,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2042,92572.67007273936,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2043,93507.04882922409,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2044,94210.13067152497,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2045,94995.61536587584,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2046,95664.63784472893,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2047,96133.07680881406,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2048,96594.95303250279,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2049,96936.01340163537,cec_tn268726 Form 1.5b
+Local Reliability plus known,peak_statewide_noncoincident_MW,2050,97253.53887359123,cec_tn268726 Form 1.5b

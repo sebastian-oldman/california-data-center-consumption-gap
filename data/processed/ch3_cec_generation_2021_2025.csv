@@ -1,0 +1,71 @@
+fuel,year,gwh
+Coal,2025,244.0
+Petroleum Coke,2025,
+Biomass,2025,4226.0
+Geothermal,2025,10908.0
+Nuclear,2025,17575.0
+Natural Gas,2025,73750.0
+Large Hydro,2025,24125.0
+Small Hydro,2025,3417.0
+Solar PV,2025,53642.0
+Solar Thermal,2025,1886.0
+Wind,2025,15172.0
+Waste Heat,2025,157.0
+Oil,2025,31.0
+Total,2025,205132.0
+Coal,2024,263.0
+Petroleum Coke,2024,
+Biomass,2024,6142.0
+Geothermal,2024,10453.0
+Nuclear,2024,18379.0
+Natural Gas,2024,86506.0
+Large Hydro,2024,25222.0
+Small Hydro,2024,3968.0
+Solar PV,2024,47194.0
+Solar Thermal,2024,2064.0
+Wind,2024,15761.0
+Waste Heat,2024,198.0
+Oil,2024,36.0
+Total,2024,216185.0
+Coal,2023,257.0
+Petroleum Coke,2023,
+Biomass,2023,5205.0
+Geothermal,2023,10999.0
+Nuclear,2023,17714.0
+Natural Gas,2023,94215.0
+Large Hydro,2023,27066.0
+Small Hydro,2023,4833.0
+Solar PV,2023,39304.0
+Solar Thermal,2023,1923.0
+Wind,2023,13920.0
+Waste Heat,2023,206.0
+Oil,2023,36.0
+Total,2023,215678.0
+Coal,2022,273.0
+Petroleum Coke,2022,100.0
+Biomass,2022,5592.0
+Geothermal,2022,11123.0
+Nuclear,2022,17627.0
+Natural Gas,2022,96496.0
+Large Hydro,2022,14607.0
+Small Hydro,2022,3013.0
+Solar PV,2022,37389.0
+Solar Thermal,2022,2102.0
+Wind,2022,14095.0
+Waste Heat,2022,215.0
+Oil,2022,65.0
+Total,2022,202696.0
+Coal,2021,303.0
+Petroleum Coke,2021,204.0
+Biomass,2021,5631.0
+Geothermal,2021,11116.0
+Nuclear,2021,16477.0
+Natural Gas,2021,97488.0
+Large Hydro,2021,12036.0
+Small Hydro,2021,2505.0
+Solar PV,2021,33569.0
+Solar Thermal,2021,2065.0
+Wind,2021,15339.0
+Waste Heat,2021,178.0
+Oil,2021,39.0
+Total,2021,196950.0

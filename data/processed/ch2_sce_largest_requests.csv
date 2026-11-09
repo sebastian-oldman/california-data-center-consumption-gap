@@ -1,0 +1,6 @@
+rank,requested_mw,tier,status,city,requested_energization_year,active_projects,active_mw,source
+1,1000.0,Active application,Active Application,Mojave,2026,73,5161.942,cec_tn268459
+2,400.0,Inquiry,Active Inqury,Huntington Beach,2026,73,5161.942,cec_tn268459
+3,313.0,Active application,MOS Complete,Whittier,2026,73,5161.942,cec_tn268459
+4,250.0,Active application,Pre-MOS,nan,2028,73,5161.942,cec_tn268459
+5,200.0,Inquiry,Active Inqury,Open,2029,73,5161.942,cec_tn268459

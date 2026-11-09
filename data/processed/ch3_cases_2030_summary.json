@@ -1,0 +1,40 @@
+{
+ "existing_2025_mw": 107511.59999999999,
+ "planned_through_2030_mw": 20054.0,
+ "planned_units_through_2030": 229,
+ "weighted_planned_through_2030_mw": 13220.56407620353,
+ "retirements_through_2030_mw": 6486.2,
+ "diablo_canyon_mw": 2323.0,
+ "totals": {
+  "A. Everything builds": {
+   "capacity_mw": 127565.6,
+   "energy_twh": 236.3244997822024,
+   "peak_contribution_mw": 78296.7049
+  },
+  "B. Model-weighted": {
+   "capacity_mw": 120732.16407620352,
+   "energy_twh": 230.84827199197895,
+   "peak_contribution_mw": 74467.21083254894
+  },
+  "C. Model-weighted minus retirements": {
+   "capacity_mw": 114245.96407620353,
+   "energy_twh": 204.06451138587346,
+   "peak_contribution_mw": 68305.56583254893
+  }
+ },
+ "case_C_diablo_continues": {
+  "capacity_mw": 116568.96407620353,
+  "energy_twh": 221.94971038587346,
+  "peak_contribution_mw": 70512.41583254894
+ },
+ "weighted_share_by_resource": {
+  "Batteries": 0.7064842650328846,
+  "Biomass": 0.6874843844805657,
+  "Natural gas": 0.30605466968373196,
+  "Other": 0.0314850832775509,
+  "Pumped storage": 0.1336716455125135,
+  "Small hydro": 0.6355880200431349,
+  "Solar": 0.7122892547694761,
+  "Wind": 0.7825210751977354
+ }
+}

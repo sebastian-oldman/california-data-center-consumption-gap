@@ -1,0 +1,17 @@
+item,value,unit,midday_share_pct,flexible_1gw_energy_gwh,source
+"PG&E DLAP hours with negative day-ahead price, 2024",190.0,hours,87.89473684210526,190.0,ch1_price_stats
+"PG&E DLAP hours with negative day-ahead price, 2025",218.0,hours,94.03669724770643,218.0,ch1_price_stats
+"SCE DLAP hours with negative day-ahead price, 2024",1131.0,hours,77.18832891246684,1131.0,ch1_price_stats
+"SCE DLAP hours with negative day-ahead price, 2025",877.0,hours,77.99315849486888,877.0,ch1_price_stats
+"SDG&E DLAP hours with negative day-ahead price, 2024",989.0,hours,76.84529828109201,989.0,ch1_price_stats
+"SDG&E DLAP hours with negative day-ahead price, 2025",748.0,hours,79.54545454545455,748.0,ch1_price_stats
+"NP15 hours with negative day-ahead price, 2024",271.0,hours,85.60885608856088,271.0,ch1_price_stats
+"NP15 hours with negative day-ahead price, 2025",288.0,hours,93.75,288.0,ch1_price_stats
+"SP15 hours with negative day-ahead price, 2024",1169.0,hours,76.30453378956373,1169.0,ch1_price_stats
+"SP15 hours with negative day-ahead price, 2025",976.0,hours,77.56147540983606,976.0,ch1_price_stats
+"ZP26 hours with negative day-ahead price, 2024",1151.0,hours,78.4535186794092,1151.0,ch1_price_stats
+"ZP26 hours with negative day-ahead price, 2025",952.0,hours,79.51680672268907,952.0,ch1_price_stats
+"CAISO wind and solar curtailment, 2024",3423.376,GWh,,,ch3_caiso_curtailment_annual
+"CAISO wind and solar curtailment, 2025",3766.065,GWh,,,ch3_caiso_curtailment_annual
+"CAISO wind and solar curtailment, Jan-Aug 2026",4948.794,GWh,,,ch3_caiso_curtailment_annual
+"flat load equivalent of 2025 curtailment (GWh / 8,760 h)",429.916095890411,MW,,,derived

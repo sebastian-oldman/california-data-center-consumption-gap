@@ -1,0 +1,4 @@
+size_class,projects,requested_mw,share_of_active_mw,source
+under 20 MW,28,179.64199999999997,0.03480124340800419,"cec_tn268459 (SCE public database, Jan 29 2026; groups 1-3, 73 projects, 5,162 MW)"
+20 to under 75 MW,23,1008.55,0.19538189309372325,"cec_tn268459 (SCE public database, Jan 29 2026; groups 1-3, 73 projects, 5,162 MW)"
+75 MW and over,21,3898.75,0.7552874480185946,"cec_tn268459 (SCE public database, Jan 29 2026; groups 1-3, 73 projects, 5,162 MW)"

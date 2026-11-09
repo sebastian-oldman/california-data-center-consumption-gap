@@ -1,0 +1,10 @@
+vintage,scenario,year,mw,note,source
+2024-12,2024 IEPR Update mid (Dec),2024,987,existing + forecast total data center peak demand,cec_dc_forecast_2024iepr p.9
+2024-12,2024 IEPR Update mid (Dec),2025,1190,,cec_dc_forecast_2024iepr p.9
+2024-12,2024 IEPR Update mid (Dec),2030,3294,,cec_dc_forecast_2024iepr p.9
+2024-12,2024 IEPR Update mid (Dec),2040,4507,,cec_dc_forecast_2024iepr p.9
+2025-12,2025 IEPR Planning (mid),2025,413,"incremental beyond ~1,000 MW existing",cec_dc_methodology_memo_2026 Fig. 4
+2025-12,2025 IEPR Planning (mid),2040,4855,incremental,cec_dc_methodology_memo_2026 Fig. 4
+2025-12,2025 IEPR Local Reliability (high),2025,684,incremental,cec_dc_methodology_memo_2026 Fig. 5
+2025-12,2025 IEPR Local Reliability (high),2040,7381,incremental,cec_dc_methodology_memo_2026 Fig. 5
+2025-12,Existing data center peak demand,2025,1000,as of December 2025,cec_dc_methodology_memo_2026 p.2

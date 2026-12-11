@@ -34,6 +34,13 @@ is given. Manifest ids are rows of `data/raw/manifest.csv`.
 - **Mirror.** The Duke study is the copy filed in an Illinois Commerce Commission docket
   (`duke_rethinking_load_growth_2025_mirror`).
 - **Manifest.** A source fetched twice has two rows. The code uses the latest access date.
+- **Carbon chapter (code chapter 5, report chapter 6).** Emission factors are averages: CAISO's accounting
+  intensity of demand (imports at the default factor, net of exports) and eGRID 2023 revision 1 total-output
+  rates (generation inside the area, no imports). The marginal bound is eGRID's California gas rate; it is a
+  bound, not a dispatch model. The 2030 cases are evaluated at the 2025 factor held constant. eGRID reports
+  emissions in short tons; `ch5_carbon_egrid2023.csv` and `ch1_egrid_camx_2023.json` convert them to metric
+  tons (the CAMX total is 42.9 Mt, not the 47.3 short tons printed before 2026-11-22). The hyperscale study
+  (Guidi et al. 2026) used eGRID 2023 revision 2, so its CISO rate is 168 g/kWh against 171 here.
 
 ## Numbers that appear only in the text
 
@@ -53,3 +60,7 @@ is given. Manifest ids are rows of `data/raw/manifest.csv`.
 | Completion timing: 39, 63, 82 and 87 percent of completed megawatts within one, two, four and five years; planned lead 0.9 and 1.9 years | `ch3_completion_by_years_summary.json` |
 | 13 to 19 percent of interconnection requests reaching operation | Berkeley Lab, *Queued Up* (2026 edition) |
 | 15,591 MW of applications and inquiries | 6,987 plus 8,604 MW, `ch4_ca_tiers.csv` |
+| Hyperscale study: 403 facilities, May 2024 to April 2025; 82 TWh (68 to 99); 25.7 Mt (21 to 31); 1.8 percent of US electricity; 54 percent fossil; 314 and 348 g/kWh; California 3 facilities, 0.52 TWh, 0.087 Mt at 168 g/kWh | Guidi et al. (2026), Nature Sustainability, abstract; the study's public exports `public/data_state_level.csv` and `public/data_BA_level.csv` (GitHub gianguidi/hyperscale-emissions, tag v0.3.1-round3-final); constants in `src/ch5_carbon.py` |
+| Bolivia or Denmark; about 0.5 percent of US CO2 | New York Times, 16 November 2026, opening paragraphs (article paywalled; quoted as forwarded) |
+| Within 3 percent (168 against 171 g/kWh); within 4 percent (422, 435, 437 g/kWh); a little more than half (171 of 314); less than a tenth (2.3 of 25.7 Mt) | ratios of `ch5_carbon_intensities.csv` and `ch5_carbon_existing.csv` |
+| Diablo Canyon's 17.9 TWh served by gas: 7.5 Mt; case C generates 27 TWh less than case B; 4.2 GW of gas retires in case C | 17.885 TWh (`ch3_production_projection.csv`) times 421.7 g/kWh; 230.8 minus 204.1 TWh; 4,158 MW (`ch3_cases_2030.csv`, gas retirements) |

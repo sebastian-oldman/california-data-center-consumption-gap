@@ -1,0 +1,16 @@
+group,key,factor,g_per_kwh,basis,source
+CAISO accounting,caiso_2019,"CAISO demand, 2019",256.6871894986847,"CO2 of the sources serving CAISO demand, imports at CAISO's default factor, net of exports; energy-weighted",caiso_outlook co2 and demand daily files; ch1_carbon_intensity_annual.csv
+CAISO accounting,caiso_2023,"CAISO demand, 2023",241.92551759190093,as above,as above
+CAISO accounting,caiso_2025,"CAISO demand, 2025",186.31112983735736,as above; the factor applied to the 2030 cases,as above
+CAISO accounting,caiso_flat_2025,"A flat load in CAISO, 2025",183.35983767260308,mean of the hourly accounting intensities of 2025 (chapter 4 emissions table),ch4_emissions_flat_vs_flexible.csv
+eGRID 2023 total output,egrid_ciso,CISO balancing authority,171.32546688796003,CO2 of the plants inside the area over their net generation; no imports,"epa_egrid2023_rev1, sheet BA23"
+eGRID 2023 total output,egrid_ca,California,181.97127981186,as above,"epa_egrid2023_rev1, sheet ST23"
+eGRID 2023 total output,egrid_camx,CAMX subregion,198.06337632235,as above,"epa_egrid2023_rev1, sheet SRL23"
+eGRID 2023 total output,egrid_us,United States,349.95694607951003,as above,"epa_egrid2023_rev1, sheet US23"
+Gas and marginal bounds,egrid_ca_gas,California natural gas plants,421.71389823640004,CO2 of gas plants over their generation; the bound applied to the 2030 cases and the supply cases,"epa_egrid2023_rev1, sheet ST23"
+Gas and marginal bounds,egrid_ca_nonbaseload,California non-baseload plants,434.69072234973,eGRID's rate for the plants that follow load,"epa_egrid2023_rev1, sheet ST23"
+Gas and marginal bounds,caiso_gas_2025,"Gas in CAISO's accounting, 2025",436.9126119245454,CAISO's gas CO2 over its gas generation,caiso_outlook co2 and fuelsource; ch1_carbon_intensity_annual.csv
+Yardsticks,guidi_ciso,CISO in the hyperscale study,167.5,eGRID2023 rev2 total-output rate used by Guidi et al. (2026),"guidi2026repo, public/data_BA_level.csv"
+Yardsticks,guidi_hdc,The 403 largest US data centers,314.0,electricity-weighted total-output intensity of the balancing authorities serving them,"guidi2026, abstract"
+Yardsticks,guidi_us,United States in the hyperscale study,348.0,eGRID2023 rev2 total-output average,"guidi2026, abstract"
+Yardsticks,finland_2026,"Finland, January to June 2026",29.0,Fingrid consumption factor as shown by Manner (2026),manner2026; chapter 1 Finnish benchmarks

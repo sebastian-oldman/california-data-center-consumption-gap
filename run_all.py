@@ -14,6 +14,7 @@ STEPS = [
     "assemble_cbre_series.py", "run_chapter2.py", "make_ch2_tables.py",
     "run_chapter3.py", "make_ch3_tables.py", "make_ch3_completion_tables.py",
     "run_chapter4.py", "make_ch4_tables.py",
+    "run_chapter5.py", "make_ch5_tables.py",
     "make_provenance_appendix.py", "make_assumption_register.py",
 ]
 

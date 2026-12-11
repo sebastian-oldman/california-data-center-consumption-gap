@@ -1,0 +1,25 @@
+\begin{tabular}{p{4.2cm}rp{6.4cm}p{4.6cm}}
+\toprule
+Factor & g CO$_2$/kWh & Basis & Source \\
+\midrule
+\multicolumn{4}{l}{\textit{CAISO accounting}} \\
+CAISO demand, 2019 & 257 & CO2 of the sources serving CAISO demand, imports at CAISO's default factor, net of exports; energy-weighted & caiso\_\allowbreak{}outlook co2 and demand daily files; ch1\_\allowbreak{}carbon\_\allowbreak{}intensity\_\allowbreak{}annual.csv \\
+CAISO demand, 2023 & 242 & as above & as above \\
+CAISO demand, 2025 & 186 & as above; the factor applied to the 2030 cases & as above \\
+A flat load in CAISO, 2025 & 183 & mean of the hourly accounting intensities of 2025 (chapter 4 emissions table) & ch4\_\allowbreak{}emissions\_\allowbreak{}flat\_\allowbreak{}vs\_\allowbreak{}flexible.csv \\
+\multicolumn{4}{l}{\textit{eGRID 2023 total output}} \\
+CISO balancing authority & 171 & CO2 of the plants inside the area over their net generation; no imports & epa\_\allowbreak{}egrid2023\_\allowbreak{}rev1, sheet BA23 \\
+California & 182 & as above & epa\_\allowbreak{}egrid2023\_\allowbreak{}rev1, sheet ST23 \\
+CAMX subregion & 198 & as above & epa\_\allowbreak{}egrid2023\_\allowbreak{}rev1, sheet SRL23 \\
+United States & 350 & as above & epa\_\allowbreak{}egrid2023\_\allowbreak{}rev1, sheet US23 \\
+\multicolumn{4}{l}{\textit{Gas and marginal bounds}} \\
+California natural gas plants & 422 & CO2 of gas plants over their generation; the bound applied to the 2030 cases and the supply cases & epa\_\allowbreak{}egrid2023\_\allowbreak{}rev1, sheet ST23 \\
+California non-baseload plants & 435 & eGRID's rate for the plants that follow load & epa\_\allowbreak{}egrid2023\_\allowbreak{}rev1, sheet ST23 \\
+Gas in CAISO's accounting, 2025 & 437 & CAISO's gas CO2 over its gas generation & caiso\_\allowbreak{}outlook co2 and fuelsource; ch1\_\allowbreak{}carbon\_\allowbreak{}intensity\_\allowbreak{}annual.csv \\
+\multicolumn{4}{l}{\textit{Yardsticks}} \\
+CISO in the hyperscale study & 168 & eGRID2023 rev2 total-output rate used by Guidi et al. (2026) & guidi2026repo, public/\allowbreak{}data\_\allowbreak{}BA\_\allowbreak{}level.csv \\
+The 403 largest US data centers & 314 & electricity-weighted total-output intensity of the balancing authorities serving them & guidi2026, abstract \\
+United States in the hyperscale study & 348 & eGRID2023 rev2 total-output average & guidi2026, abstract \\
+Finland, January to June 2026 & 29 & Fingrid consumption factor as shown by Manner (2026) & manner2026; chapter 1 Finnish benchmarks \\
+\bottomrule
+\end{tabular}

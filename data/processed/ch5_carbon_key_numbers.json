@@ -1,0 +1,28 @@
+{
+ "factor_accounting_2025_g_per_kwh": 186.31112983735736,
+ "factor_gas_bound_g_per_kwh": 421.71389823640004,
+ "caiso_co2_2025_mt": 38.841611916666665,
+ "egrid_2023_california_co2_mt": 38.56651182899465,
+ "guidi": {
+  "facilities": 403,
+  "twh_central": 82.0,
+  "twh_low": 68.0,
+  "twh_high": 99.0,
+  "co2_mt_central": 25.7,
+  "co2_mt_low": 21.0,
+  "co2_mt_high": 31.0,
+  "share_us_electricity_pct": 1.8,
+  "fossil_share_pct": 54.0,
+  "ci_hdc_g_per_kwh": 314.0,
+  "ci_us_g_per_kwh": 348.0,
+  "ca_facilities": 3,
+  "ca_twh": 0.52,
+  "ca_co2_mt": 0.087,
+  "ci_ciso_g_per_kwh": 167.5
+ },
+ "mc_median_dc_co2_mt": {
+  "co2_mt_accounting_2025": 3.2781720815817557,
+  "co2_mt_gas_bound": 7.4201188561327704
+ },
+ "gap_median_co2_mt_gas_bound": 20.941347182244236
+}

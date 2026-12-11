@@ -1,6 +1,6 @@
 PY ?= python
 
-.PHONY: all data ch1 ch2 ch3 ch4 appendix
+.PHONY: all data ch1 ch2 ch3 ch4 ch5 appendix
 
 all:            ## everything, in order
 	$(PY) run_all.py
@@ -19,6 +19,9 @@ ch3: data       ## generation, capacity, retirements, completion model, 2030 sup
 
 ch4: data       ## demand cases, Monte Carlo gap, sensitivity, headroom, counting regimes (report chapter 5)
 	$(PY) scripts/run_chapter4.py && $(PY) scripts/make_ch4_tables.py
+
+ch5: data       ## carbon emissions of data center electricity: emission factors, existing load, 2030 cases, supply cases (report chapter 6)
+	$(PY) scripts/run_chapter5.py && $(PY) scripts/make_ch5_tables.py
 
 appendix:       ## provenance tables and the assumption register (report appendix)
 	$(PY) scripts/make_provenance_appendix.py && $(PY) scripts/make_assumption_register.py

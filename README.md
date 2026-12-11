@@ -17,7 +17,7 @@ python run_all.py
 
 `run_all.py` downloads the raw files on first use (1.15 GB, 8,769 files), checks each one against
 `SHA256SUMS`, and writes `data/processed/`, `figures/` and `tables/`. It takes about ten minutes. To run
-one chapter, use `make ch1`, `make ch2`, `make ch3` or `make ch4`, in that order. The notebooks also need
+one chapter, use `make ch1`, `make ch2`, `make ch3`, `make ch4` or `make ch5`, in that order. The notebooks also need
 `pip install jupyterlab`.
 
 ## Layout
@@ -33,7 +33,7 @@ one chapter, use `make ch1`, `make ch2`, `make ch3` or `make ch4`, in that order
 | `figures/`, `tables/` | the report's figures and LaTeX tables |
 | `docs/DATA_NOTES.md` | limits of the data; sources of numbers quoted only in the text |
 
-The code's chapters 1 to 4 are the report's chapters 2 to 5.
+The code's chapters 1 to 5 are the report's chapters 2 to 6; chapter 5 (carbon emissions) reads the outputs of chapters 1, 3 and 4 and the eGRID workbook.
 
 ## Data
 

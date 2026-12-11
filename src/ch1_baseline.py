@@ -383,7 +383,8 @@ def egrid_camx() -> dict:
     return {"subregion": "CAMX", "year": 2023, "co2_output_rate_lb_per_MWh": float(r["SRCO2RTA"]),
             "co2_output_rate_g_per_kWh": float(r["SRCO2RTA"]) * 0.45359237,
             "co2e_output_rate_g_per_kWh": float(r["SRC2ERTA"]) * 0.45359237,
-            "net_generation_TWh": float(r["SRNGENAN"]) / 1e6, "co2_Mt": float(r["SRCO2AN"]) / 1e6}
+            "net_generation_TWh": float(r["SRNGENAN"]) / 1e6,
+            "co2_Mt": float(r["SRCO2AN"]) * 0.90718474 / 1e6, "co2_short_tons": float(r["SRCO2AN"])}  # eGRID emissions are short tons
 
 
 # --------------------------------------------------------------------------------------

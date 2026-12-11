@@ -4,8 +4,8 @@ caiso_curtailments_monthly_csv,fig3_02 fig4_04,CAISO,2026-09-21,8a283e4d5ab5b7c0
 caiso_dam_lmp_monthly_dlap,fig1_05 fig1_06 fig1_10 fig4_04,CAISO OASIS,2026-09-21,55e58dd29ca16a7689fb80f59c957325f60653499e60505127c616632ab2d52b,https://oasis.caiso.com/oasisapi/SingleZip?queryname=PRC_LMP&market_run_id=DAM&version=12,71304599
 caiso_dam_lmp_monthly_hubs,fig1_05 fig1_06 fig1_10 fig4_04,CAISO OASIS,2026-09-21,1ece080a200c4dc2ee90e30eac19ef51d169ba60a8a227a3a8299dbe1c829188,https://oasis.caiso.com/oasisapi/SingleZip?queryname=PRC_LMP&market_run_id=DAM&version=12,75238912
 caiso_key_statistics_2026_08,fig2_04 fig2_05,CAISO,2026-09-21,b1c98ee0da955a75ff9a78daa4e4692d710f4d8fe5cb30e76b5dba8584aff570,https://www.caiso.com/documents/key-statistics-aug-2026.pdf,614487
-caiso_outlook_co2,fig1_07 fig1_11 fig4_06,CAISO,2026-09-21,f4f6aeda05d431bd66ee81f6754459327de1d188bf24deaa2bd8b25a80f00723,https://www.caiso.com/outlook/history/YYYYMMDD/co2.csv,25804953
-caiso_outlook_demand,fig1_01 fig1_07 fig1_09 fig1_11 fig4_06,CAISO,2026-09-21,76bf6c866f0782a261c219c16106cca79ab15963c64c27785e8ece7802121444,https://www.caiso.com/outlook/history/YYYYMMDD/demand.csv,22949511
+caiso_outlook_co2,fig1_07 fig1_11 fig4_06 fig5_01 fig5_02,CAISO,2026-09-21,f4f6aeda05d431bd66ee81f6754459327de1d188bf24deaa2bd8b25a80f00723,https://www.caiso.com/outlook/history/YYYYMMDD/co2.csv,25804953
+caiso_outlook_demand,fig1_01 fig1_07 fig1_09 fig1_11 fig4_06 fig5_01 fig5_02,CAISO,2026-09-21,76bf6c866f0782a261c219c16106cca79ab15963c64c27785e8ece7802121444,https://www.caiso.com/outlook/history/YYYYMMDD/demand.csv,22949511
 caiso_outlook_fuelsource,fig1_01 fig1_02 fig1_09 fig1_11,CAISO,2026-09-21,8c8dced65ca701f01345fc3daf91e87a02e18f73c1b492541fabb8467f29bcad,https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv,54594520
 cbre_h1_2023_overview_infogram_fig1,fig2_03,CBRE (Infogram embed),2026-09-21,dc992936275ca740e2555b6d6dcc0870a7d9ca7c7815c18a1ffea419a6974ffb,https://e.infogram.com/0bf12807-e98f-428c-b61b-d61dacecec5d,51436
 cbre_h1_2023_overview_infogram_fig2,fig2_03,CBRE (Infogram embed),2026-09-21,2b0406f3226a99c3b90b80884def35eaeabf2ea22c22975a6fa622d458de0b2c,https://e.infogram.com/c0ccc1ff-de44-4ee1-b56b-719be19b3dbb,64883
@@ -57,19 +57,19 @@ cbre_h2_2025_silicon_valley_infogram_fig2,fig2_03,CBRE (Infogram embed),2026-09-
 cbre_h2_2025_silicon_valley_infogram_fig3,fig2_03,CBRE (Infogram embed),2026-09-21,647f7e2f817866e90b4f378a03a0f6417ae748d25c19f4a9dca5aa939805684f,https://e.infogram.com/b76fd5cb-ef36-4337-858e-3eda1a10082e,49100
 cbre_h2_2025_silicon_valley_infogram_fig4,fig2_03,CBRE (Infogram embed),2026-09-21,ccbd899645008b8d7cef54c0e4548550aa09a2169f386ba89af0eddbc5ea1e18,https://e.infogram.com/a6acf1d3-54d0-49d4-a7b5-9cce7044b696,42871
 cbre_h2_2025_silicon_valley_infogram_fig5,fig2_03,CBRE (Infogram embed),2026-09-21,339110e85583e89b4d7477d212c7c2b4ee5b61516ef952622ebedfd071c23b65,https://e.infogram.com/9ab3b5fb-6661-48f7-9a7f-317181a9a3ac,38480
-cec_assembly_hearing_2026_01_28,fig2_04 fig2_05 fig2_06 fig4_01 fig4_07 fig4_08,CEC / CA Assembly,2026-09-21,79ba096ebff86a7a8b7df63cbeb18ce71b157c5ae2302c1441464a492de83258,https://autl.assembly.ca.gov/media/1402,4307407
+cec_assembly_hearing_2026_01_28,fig2_04 fig2_05 fig2_06 fig4_01 fig4_07 fig4_08 fig5_02,CEC / CA Assembly,2026-09-21,79ba096ebff86a7a8b7df63cbeb18ce71b157c5ae2302c1441464a492de83258,https://autl.assembly.ca.gov/media/1402,4307407
 cec_dc_forecast_2024iepr,fig2_04,CEC,2026-09-21,5b673761ad741f676a06d4f763fcf0876756fae156628a647b44aa7c3ce07005,https://www.energy.ca.gov/sites/default/files/2025-03/Data_Center_Forecast_Final_ada.pdf,401216
-cec_dc_methodology_memo_2026,fig1_08 fig2_04 fig2_05 fig2_06 fig4_01 fig4_07 fig4_08,CEC,2026-09-21,06b6449e84f2281a25eaf92a099e3a22e08943c0f2ba23c0354a5747b10a2842,https://www.energy.ca.gov/sites/default/files/2026-04/Data_Center_Methodology_Memo_ada.pdf,355239
+cec_dc_methodology_memo_2026,fig1_08 fig2_04 fig2_05 fig2_06 fig4_01 fig4_07 fig4_08 fig5_02,CEC,2026-09-21,06b6449e84f2281a25eaf92a099e3a22e08943c0f2ba23c0354a5747b10a2842,https://www.energy.ca.gov/sites/default/files/2026-04/Data_Center_Methodology_Memo_ada.pdf,355239
 cec_elec_energy_generation_page,fig3_01 fig4_02 fig4_03,CEC,2026-09-21,fdfb018724c6ad4929c26cdb6305cefb96774e83417d3762de75f9ed9544ef07,https://www.energy.ca.gov/data-reports/energy-almanac/california-electricity-data/california-electrical-energy-generation,81469
 cec_prelim_dc_forecast_2025,fig2_04,CEC,2026-09-21,b99ff97ba18f4fe861a81fac35a964bf38fda26ded16c2081657587575bc1e09,https://www.energy.ca.gov/sites/default/files/2025-11/2025_IEPR_Preliminary_Data_Center_Forecast_ada.pdf,390504
 cec_tn266008,fig2_04,CEC,2026-09-21,7ca6289050a6e4c7ad6666a6a196af2585d476833952b18c5d140f723f7755a8,https://efiling.energy.ca.gov/GetDocument.aspx?tn=266008,29254
-cec_tn268124,fig4_01 fig4_02 fig4_03 fig4_08,CEC,2026-09-21,acaf3499f8587856b99193a27c9acb654fc82b98098bb6ac78fc01cd857892d3,https://efiling.energy.ca.gov/GetDocument.aspx?tn=268124,22662243
+cec_tn268124,fig4_01 fig4_02 fig4_03 fig4_08 fig5_02,CEC,2026-09-21,acaf3499f8587856b99193a27c9acb654fc82b98098bb6ac78fc01cd857892d3,https://efiling.energy.ca.gov/GetDocument.aspx?tn=268124,22662243
 cec_tn268459,fig2_04 fig2_05 fig2_06 fig4_07,CEC,2026-09-21,510bffd2b60aadfda29bff96b2b4e5bd52a5231515ca73c5af2345bb76fad6e2,https://efiling.energy.ca.gov/GetDocument.aspx?tn=268459,34580
-cec_tn268722,fig4_01 fig4_02 fig4_03,CEC,2026-09-21,5dc8fc49111e5f9e9ecd25f73feabc04bb51282a3919fc12b5021b2f4024a7b6,https://efiling.energy.ca.gov/GetDocument.aspx?tn=268722,189159
-cec_tn268725,fig4_01 fig4_02 fig4_03 fig4_08,CEC,2026-09-21,dba48fac672f4eb0c6a4cfb8151642c5ce4e30909649342bada9c9abd5e5b982,https://efiling.energy.ca.gov/GetDocument.aspx?tn=268725,192662
-cec_tn268726,fig4_01 fig4_02 fig4_03,CEC,2026-09-21,541f24a159fab2915b3072d93334cc26766576d8aaa778df4bf3d12114e3294e,https://efiling.energy.ca.gov/GetDocument.aspx?tn=268726,189505
-cec_tn268727,fig4_01 fig4_02 fig4_03 fig4_08,CEC,2026-09-21,3a0c449e322f9af8ccab07b5bc5a4d3aa17c784d6dcf679ba8f39cd065371708,https://efiling.energy.ca.gov/GetDocument.aspx?tn=268727,192895
-cec_tn268824,fig4_01 fig4_02 fig4_03 fig4_08,CEC,2026-09-21,aa1720541d2ea08f5beeda8e7de7aed50269aee24ca9be9d32c4b17ee4cfb1c2,https://efiling.energy.ca.gov/GetDocument.aspx?tn=268824,42460
+cec_tn268722,fig4_01 fig4_02 fig4_03 fig5_02,CEC,2026-09-21,5dc8fc49111e5f9e9ecd25f73feabc04bb51282a3919fc12b5021b2f4024a7b6,https://efiling.energy.ca.gov/GetDocument.aspx?tn=268722,189159
+cec_tn268725,fig4_01 fig4_02 fig4_03 fig4_08 fig5_02,CEC,2026-09-21,dba48fac672f4eb0c6a4cfb8151642c5ce4e30909649342bada9c9abd5e5b982,https://efiling.energy.ca.gov/GetDocument.aspx?tn=268725,192662
+cec_tn268726,fig4_01 fig4_02 fig4_03 fig5_02,CEC,2026-09-21,541f24a159fab2915b3072d93334cc26766576d8aaa778df4bf3d12114e3294e,https://efiling.energy.ca.gov/GetDocument.aspx?tn=268726,189505
+cec_tn268727,fig4_01 fig4_02 fig4_03 fig4_08 fig5_02,CEC,2026-09-21,3a0c449e322f9af8ccab07b5bc5a4d3aa17c784d6dcf679ba8f39cd065371708,https://efiling.energy.ca.gov/GetDocument.aspx?tn=268727,192895
+cec_tn268824,fig4_01 fig4_02 fig4_03 fig4_08 fig5_02,CEC,2026-09-21,aa1720541d2ea08f5beeda8e7de7aed50269aee24ca9be9d32c4b17ee4cfb1c2,https://efiling.energy.ca.gov/GetDocument.aspx?tn=268824,42460
 cec_tn272026,fig2_04 fig4_07,CEC,2026-09-21,4694d5083fa4ffcf360aff27e6a26ef8ed6252ff17c0126723ace86ee44b9aa2,https://efiling.energy.ca.gov/GetDocument.aspx?tn=272026,1166038
 cec_tn272065,fig2_04,CEC,2026-09-21,31a5b03608270931466274b8137f2a7ce9275d495ed2d8a2d50e8cffbf1d6d45,https://efiling.energy.ca.gov/GetDocument.aspx?tn=272065,899141
 cec_tn272807,fig2_04,CEC,2026-09-21,2ed53e0e679c8390eb494db72784024e75d2011c8d2f7679e18071c88d45cb8d,https://efiling.energy.ca.gov/GetDocument.aspx?tn=272807,1076482
@@ -155,7 +155,7 @@ eia930_interchange_2026_jan_jun,fig1_12,EIA,2026-09-21,c0337a3b4c94060e9a3ee6b4b
 eia930_interchange_2026_jul_dec,fig1_12,EIA,2026-09-21,e3039f26a14dc3eb2905aa3bedcf030ddf5e61dc80fa1497bd7f44cfa67eae43,https://www.eia.gov/electricity/gridmonitor/sixMonthFiles/EIA930_INTERCHANGE_2026_Jul_Dec.csv,45822823
 eia_press585_dc_pilot_surveys,fig4_07,EIA,2026-09-21,44f8ab9e696e6bb3befc0d50c7c11a1fa889d8749e4918be1db7a8da6861ddb9,https://www.eia.gov/pressroom/releases/press585.php,52898
 ek_green_investments_dashboard,fig4_07,EK,2026-09-26,9972c9c71d0af2d29d11cb0da8517523238b468310a697394267d66cbd10d4cd,https://ek.fi/en/green-investments-in-finland/,43957
-epa_egrid2023_rev1,fig1_07,U.S. EPA,2026-09-21,e79bca56148facb7edd02ed4eac0af36e713f4d72d79c02954b5cc24b34e7846,https://www.epa.gov/system/files/documents/2025-01/egrid2023_data_rev1.xlsx,21191399
+epa_egrid2023_rev1,fig1_07 fig5_01 fig5_02,U.S. EPA,2026-09-21,e79bca56148facb7edd02ed4eac0af36e713f4d72d79c02954b5cc24b34e7846,https://www.epa.gov/system/files/documents/2025-01/egrid2023_data_rev1.xlsx,21191399
 epoch_data_center_timelines,fig2_03,Epoch AI,2026-09-22,5686736861be146be622a6b54b16a81b3ceb5d45f1371bcb36794dcdce891b8d,https://epoch.ai/data/data_centers/data_center_timelines.csv,172951
 epoch_data_centers,fig1_08 fig2_03,Epoch AI,2026-09-22,d4bf18991d2c363eb80374fffedff48e66084c74e0af764f20450ba18a0c0a0c,https://epoch.ai/data/data_centers/data_centers.csv,65890
 epri_powering_intelligence_2024,fig1_08 fig2_05 fig2_06 fig4_08,EPRI,2026-09-21,e76ef302125574cf473fbc028970dc0a6c22a4a65986c9b6690a6f34dedd66e4,https://restservice.epri.com/publicdownload/000000003002028905/0/Product,3524487

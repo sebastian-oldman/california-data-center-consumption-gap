@@ -1,0 +1,17 @@
+block,case,energy_twh,co2_mt_accounting_2025,co2_mt_gas_bound
+counting rule,"Upper bound: every MW builds, flat load",181.13052,33.74663182922805,76.38525767878622
+counting rule,Upper bound at CEC utilization,106.794554592,19.897014126512858,45.03674792741236
+counting rule,"CEC central (Planning forecast, published)",12.078098704628887,2.25028421594653,5.093502088013062
+counting rule,"CEC central, replicated from parameters",11.939190946216662,2.224404154533574,5.034922755717762
+counting rule,"CEC high (Local Reliability, published)",30.33037179010938,5.65088583660239,12.790739322566365
+counting rule,"CEC high, replicated from parameters",30.031306192692437,5.595166587252154,12.66461920365127
+counting rule,ERCOT-calibrated stock-flow,12.506088454834572,2.33002346986616,5.2739913139775245
+counting rule,"ERCOT-calibrated, ERCOT observed utilization",11.907139519305565,2.218432616972868,5.021406223531044
+counting rule,PJM-style: firm only (signed agreements),27.444869760000003,5.113284693224723,11.573883013079895
+counting rule,PJM-style: firm plus half of non-firm from 2030,69.51063504000001,12.950604950014604,29.31360087160611
+Monte Carlo,"Monte Carlo data center energy, 5th percentile",10.614586788679064,1.9776156573554833,4.476318772822439
+Monte Carlo,"Monte Carlo data center energy, median",17.595148955639296,3.2781720815817557,7.4201188561327704
+Monte Carlo,"Monte Carlo data center energy, 95th percentile",27.40788968186567,5.106394893086041,11.558288000172777
+energy gap,"Energy gap, 5th percentile",19.222947048509752,3.5814489834115455,8.106583935418948
+energy gap,"Energy gap, median",49.6577117088637,9.251784373616164,20.941347182244236
+energy gap,"Energy gap, 95th percentile",78.08782583202267,14.548631057306924,32.93072143642734
